@@ -37,6 +37,9 @@ export function Story() {
       <div className={styles.atmosphere} aria-hidden="true">
         <span className={`${styles.atmosWord} ${styles.atmosWordOne}`}>Inside</span>
         <span className={`${styles.atmosWord} ${styles.atmosWordTwo}`}>Out</span>
+        <KramanitiOrb state="shaping" size={64} paused={!isVisible} className={`${styles.atmosOrb} ${styles.atmosOrbOne}`} />
+        <KramanitiOrb state="working" size={64} paused={!isVisible} className={`${styles.atmosOrb} ${styles.atmosOrbTwo}`} />
+        <KramanitiOrb state="composing" size={64} paused={!isVisible} className={`${styles.atmosOrb} ${styles.atmosOrbThree}`} />
       </div>
       <div className={styles.container}>
         <div className={`${styles.header} ${isVisible ? styles.visible : ''}`}>
@@ -76,7 +79,7 @@ export function Story() {
                 <span className={styles.layerNumber}>{layer.number}</span>
                 <KramanitiOrb
                   state={layer.orbState}
-                  size={20}
+                  size={64}
                   paused={!isVisible}
                   className={styles.layerOrb}
                 />
