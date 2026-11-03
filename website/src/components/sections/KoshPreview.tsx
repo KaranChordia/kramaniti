@@ -16,36 +16,28 @@ const KOSH_SHELF = [
 
 const ECOSYSTEM_SURFACES = [
   {
-    code: '[01/DIAGNOSE]',
-    name: 'Clarity Engine',
-    role: 'Interactive workflow diagnostic',
-    copy: 'Turns scattered operational friction into a structured six-part workflow brief before any tool or build is chosen.',
-    href: '/clarity-engine',
-    cta: 'Open Clarity Engine',
+    code: '[01/PARTNER]',
+    name: 'Kramaniti',
+    role: 'Clarity-to-systems partner',
+    copy: 'Understand where the work gets stuck, build what genuinely helps, and make the value easier to explain.',
+    href: '#services',
+    cta: 'See how we work',
   },
   {
-    code: '[02/STANDARDIZE]',
-    name: 'Kramaniti Kosh',
-    role: 'Context-adaptable AI library',
-    copy: '25+ governed starter patterns across agents, skills, plugin evaluations, and human review gates—adaptable to your private operating context.',
+    code: '[02/PATTERN]',
+    name: 'Kosh',
+    role: 'Practical working library',
+    copy: 'Find a useful guide, checklist or AI setup for the problem in front of you—and adapt it to the way you work.',
     href: KOSH_URL,
     cta: 'Explore Kosh',
   },
   {
-    code: '[03/OPERATE]',
-    name: 'Kramaniti Spasht',
-    role: 'Founder & builder clarity workspace',
-    copy: 'Ongoing workspace combining structured project instructions, five guided operating loops, task execution, and persistent context memory.',
+    code: '[03/NEXT MOVE]',
+    name: 'Spasht',
+    role: 'Private clarity workspace',
+    copy: 'Bring an unfinished idea or project, work through the context, and keep the next useful move in sight.',
     href: SPASHT_URL,
-    cta: 'Enter Spasht',
-  },
-  {
-    code: '[04/TRANSFORM]',
-    name: 'Systems & Lifecycle Partner',
-    role: 'Strategy, systems and story',
-    copy: 'High-touch workflow audits, custom internal AI tools, and cinematic brand story that uncover the next generation of repeatable patterns.',
-    href: '#services',
-    cta: 'View Service Architecture',
+    cta: 'Make a next move clearer',
   },
 ];
 
@@ -56,12 +48,12 @@ export function KoshPreview() {
     <section className={styles.kosh} id="kosh" ref={ref as React.RefObject<HTMLDivElement>}>
       <div className={styles.container}>
         <div className={styles.content}>
-          <span className="micro-label">The Kramaniti Ecosystem · Products &amp; Systems</span>
+          <span className="micro-label">One family · Three ways to begin</span>
           <AnimatedHeading isVisible={isVisible}>
-            Where bespoke workflow engineering compounds into usable software.
+            Start with the kind of clarity you need.
           </AnimatedHeading>
           <p className="text-secondary">
-            Kramaniti pairs high-conviction workflow and AI systems consulting with proprietary product surfaces. Real operational bottlenecks uncovered in client work are codified into governed tools—so founders and teams can diagnose friction, adapt proven patterns in <strong>Kosh</strong>, and run ongoing clarity loops in <strong>Spasht</strong>.
+            Kramaniti is the partner behind the system. <strong>Kosh</strong> gives you a useful pattern for the work in front of you. <strong>Spasht</strong> gives you a private place to turn an unfinished idea into a clearer next move.
           </p>
           <div className={styles.primaryActions}>
             <Link href={KOSH_URL} className={styles.link}>
@@ -95,9 +87,9 @@ export function KoshPreview() {
 
       <div className={styles.flywheelContainer}>
         <div className={styles.flywheelHeader}>
-          <span className="micro-label">Services-to-Software Flywheel</span>
+          <span className="micro-label">The Kramaniti family</span>
           <p className={styles.flywheelLead}>
-            One connected architecture from first workflow diagnosis to daily operating memory.
+            One belief, expressed at three levels: understand the work, use a useful pattern, and move forward with more clarity.
           </p>
         </div>
 
@@ -118,20 +110,6 @@ export function KoshPreview() {
           ))}
         </ul>
 
-        <div className={styles.moatBanner} aria-label="Structured context and governance moat">
-          <div className={styles.moatCopy}>
-            <span className="micro-label">The Context &amp; Governance Moat</span>
-            <h4>Why Kramaniti systems compound instead of commoditizing</h4>
-            <p className="text-secondary caption">
-              Generic AI wrappers fail in daily operations because they lack business context and clear decision boundaries. Across <strong>Kosh</strong>, <strong>Spasht</strong>, and custom system builds, Kramaniti structures the underlying workflow context, explicit ownership, and human-led review gates—creating durable operational memory that improves with real use.
-            </p>
-          </div>
-          <div className={styles.moatPills} aria-label="Ecosystem defensibility pillars">
-            <span>Context-adapted patterns</span>
-            <span>Persistent project &amp; loop memory</span>
-            <span>Explicit human review gates</span>
-          </div>
-        </div>
       </div>
     </section>
   );
