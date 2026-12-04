@@ -1,0 +1,63 @@
+.navigation { --nav-motion:220ms; flex:0 0 auto; margin:18px 28px 0; position:relative; z-index:45; background:#eeefe7; border:1px solid #d8ddcf; border-radius:16px; color:var(--spasht-text); min-width:0; }
+.bar { display:flex; align-items:center; gap:24px; padding:10px 16px; min-height:72px; }
+.navigation button { font:inherit; cursor:pointer; color:inherit; }
+.brand { display:flex; align-items:center; gap:9px; flex:0 0 auto; padding:6px 0; min-height:44px; border:0; background:transparent; font-size:19px!important; font-weight:600!important; }
+.context { display:flex; align-items:center; gap:12px; border:0; border-left:1px solid #cbd2c1; padding:4px 14px 4px 24px; background:transparent; min-width:0; width: min(330px,30vw); text-align:left; min-height:48px; }
+.context > span:nth-child(2) { min-width:0; flex:1; }
+.context small { display:block; color:#68715f; font-size:10px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:5px; }
+.context strong { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:13px; font-weight:500; }
+.context > svg { flex-shrink:0; transition:transform var(--nav-motion); }
+.context[aria-expanded='true'] > svg { transform:rotate(180deg); }
+.contextDot { flex:0 0 auto; width:6px; height:6px; border-radius:50%; background:#728267; }
+.destinations { display:flex; gap:4px; margin-left:auto; align-items:center; }
+.destinations nav { display:flex; gap:4px; }
+.destinations button { display:flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 14px; border:1px solid transparent; border-radius:9px; background:transparent; font-size:13px; white-space:nowrap; }
+.destinations button[aria-pressed='true'] { background:#fff; border-color:#d5dbcc; }
+.destinations button:hover,.context:hover { background:#e4e8da; border-radius:8px; }
+.account { flex:0 0 auto; border-left:1px solid #cbd2c1; padding-left:12px; }
+.account summary { display:flex; align-items:center; justify-content:center; min-width:44px; min-height:44px; padding:8px!important; }
+.account summary > span { display:none; }
+.account details { position:relative; }
+.account details > div { top:calc(100% + 16px)!important; bottom:auto!important; right:0!important; left:auto!important; background:#fff; max-height:60dvh; overflow:auto; }
+.tagline { margin-left:auto; color:#68715f; font-size:12px; }
+.expansion { padding:24px 30px 26px; border-top:1px solid #d5dbcc; max-height: min(580px,65dvh); overflow:auto; animation:unfold var(--nav-motion) cubic-bezier(.22,1,.36,1); }
+.expansionTop { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:22px; }
+.eyebrow { font-size:10px; text-transform:uppercase; letter-spacing:.12em; color:#766438; }
+.expansionTop h2 { margin:7px 0 0; font-size:24px; font-weight:500; }
+.close { display:grid; place-items:center; width:44px; min-height:44px; border:1px solid #d4dacb; border-radius:50%; background:transparent; flex-shrink:0; }
+.switcherBody { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:36px; }
+.projectPicker { min-width:0; }
+.search { display:flex; align-items:center; gap:10px; background:#fff; border:1px solid #cfd7c6; padding:0 14px; border-radius:9px; }
+.search:focus-within { outline:2px solid #80601d; outline-offset:2px; }
+.search input { min-width:0; width:100%; padding:14px 0; border:0!important; background:transparent!important; box-shadow:none!important; outline:none!important; font:inherit; font-size:14px; }
+.search button { display:grid; place-items:center; background:transparent; border:0; min-width:36px; min-height:44px; }
+.projectList { margin-top:12px; }
+.projectList > button,.shortcuts > button { display:flex; align-items:center; gap:14px; padding:15px 8px; width:100%; border:0; border-bottom:1px solid #d8ddcf; background:transparent; text-align:left; }
+.projectList button > span,.shortcuts button > span { flex:1; min-width:0; }
+.projectList svg,.shortcuts svg { flex-shrink:0; color:#7c704b; }
+.projectList strong,.shortcuts strong { display:block; font-size:14px; font-weight:500; line-height:1.4; }
+.projectList small,.shortcuts small { display:block; margin-top:4px; font-size:12px; color:#67715f; line-height:1.5; }
+.projectList small { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.projectList button:hover,.projectList button[aria-current],.shortcuts button:hover { background:#e3e8d9; border-radius:8px; }
+.browse { display:flex; align-items:center; gap:14px; background:transparent; border:0; padding:14px 8px 0; min-height:44px; font-size:12px!important; color:#766438!important; }
+.shortcuts { border-left:1px solid #cfd7c6; padding-left:32px; }
+.shortcuts > p,.empty { font-size:12px; color:#67715f; line-height:1.7; margin:20px 0 0; }
+.navigation button:focus-visible,.navigation summary:focus-visible { outline:2px solid #80601d; outline-offset:3px; }
+@keyframes unfold { from { opacity:.5; transform:translateY(-8px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:1000px) { .bar { gap:12px; } .context { padding-left:14px; } .contextDot { display:none; } .destinations button { padding:10px; } }
+@media(max-width:760px) {
+ .navigation { margin:10px 10px 0; border-radius:12px; }
+ .bar { display:grid; grid-template-columns:auto minmax(0,1fr) 44px; gap:8px 12px; padding:8px 12px; }
+ .brand { font-size:16px!important; gap:6px; } .brand img { width:26px; height:26px; }
+ .context { grid-column:2; grid-row:1; width:100%; padding:3px 0 3px 12px; gap:8px; }
+ .context small { font-size:9px; } .context strong { font-size:12px; }
+ .account { grid-column:3; grid-row:1; padding:0; border:0; }
+ .destinations { grid-column:1 / -1; width:100%; padding-top:6px; border-top:1px solid #d5dbcc; }
+ .destinations nav { flex:2; display:grid; grid-template-columns:1fr 1fr; } .destinations > button { flex:1; }
+ .tagline { grid-column:2 / -1; text-align:right; font-size:10px; }
+ .expansion { padding:18px 16px; max-height:calc(100dvh - 184px); }
+ .expansionTop { margin-bottom:18px; position:sticky; top:-18px; background:#eeefe7; z-index:1; padding:8px 0; } .expansionTop h2 { font-size:20px; }
+ .switcherBody { grid-template-columns:1fr; gap:24px; }
+ .shortcuts { padding:18px 0 0; border-left:0; border-top:1px solid #cfd7c6; }
+}
+@media(prefers-reduced-motion:reduce) { .expansion { animation:none; } .context > svg { transition:none; } }

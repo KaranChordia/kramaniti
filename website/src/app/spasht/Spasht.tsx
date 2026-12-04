@@ -33,7 +33,6 @@ import {
   ShieldCheck,
   Trash2,
   Users,
-  Wrench,
   UserRound,
 } from 'lucide-react';
 import type { User } from '@supabase/supabase-js';
@@ -56,6 +55,7 @@ import { SpashtConversation } from './SpashtConversation';
 import experience from './SpashtExperience.module.css';
 import { ProjectWorkspace } from './ProjectWorkspace';
 import { WorkspaceTools } from './WorkspaceTools';
+import { WorkspaceNavigation } from './WorkspaceNavigation';
 import { workspaceStorageKey, handoffStorageKey, legacyWorkspaceKeys, defaultThreadId, normalizeThreadId, readCompatibleStorage, clearCompatibleStorage } from '@/lib/spasht/compatibility';
 import { parseWorkspaceView, workspaceViewUrl, workspaceToolGroups, isSupportingView, type WorkspaceView } from '@/lib/spasht/navigation';
 import { isSpashtActionData } from '@/lib/spasht/actions';
@@ -363,14 +363,6 @@ const STEPS: Array<{ id: StepId; label: string; detail: string }> = [
   { id: 'intent', label: 'Intent', detail: 'Capture the signal' },
   { id: 'context', label: 'Context', detail: 'Save and develop' },
 ];
-
-const MENU_ITEMS: Array<{ id: MenuId; label: string; icon: typeof CircleDot }> = [
-  { id: 'home', label: 'Home', icon: Activity },
-  { id: 'projects', label: 'Projects', icon: FolderOpen },
-
-];
-
-const MOBILE_PRIMARY_ITEMS = MENU_ITEMS;
 
 const TOOL_VIEWS: readonly WorkspaceView[] = workspaceToolGroups.flatMap(group => group.items.map(item => item.id));
 
@@ -751,6 +743,7 @@ export function Spasht() {
   const [clarityBriefProjectId, setClarityBriefProjectId] = useState<string | null>(null);
   const [activeMenu, setActiveMenu] = useState<MenuId>('start');
   const [toolPickerOpen, setToolPickerOpen] = useState(false);
+  const [workspaceSwitcherOpen, setWorkspaceSwitcherOpen] = useState(false);
   const [ideaExpanded, setIdeaExpanded] = useState(true);
   const toolsButtonRef = useRef<HTMLButtonElement>(null);
   const toolOriginRef = useRef<MenuId>('home');
@@ -1026,6 +1019,7 @@ export function Spasht() {
     setIsAssistantBusy(false);
     setIsProjectAssistantBusy(false);
     setToolPickerOpen(false);
+    setWorkspaceSwitcherOpen(false);
     toolOriginRef.current = 'home';
     clearSpashtLocalStorage();
   }, [setAuthUsername, setAssistantSettings, setPrivacyProjectId]);
@@ -4237,61 +4231,16 @@ export function Spasht() {
   return (
     <main className={`spasht-route ${styles.page} ${experience.experience}`}>
       <section className={`spasht-shell ${styles.shell}`} aria-label="Kramaniti Spasht">
-        <header
-          className={`spasht-rail ${styles.rail}`}
-          aria-label="Spasht navigation"
-        >
-          <button
-            type="button"
-            className={`${styles.productLabel} ${activeMenu === 'home' ? styles.productLabelActive : ''}`}
-            onClick={() => openMenu(authUser ? 'home' : 'start')}
-            aria-label="Open Spasht home"
-            aria-pressed={activeMenu === 'home'}
-          >
-            <Image
-              src="/assets/brand/spasht-mark-gold.png"
-              alt=""
-              width={34}
-              height={34}
-              className={styles.productLogo}
-              priority
-            />
-            <span>Spasht</span>
-          </button>
-
-          <nav className={`spasht-menu ${styles.menu}`} aria-label="Spasht sections">
-            {(authUser ? MENU_ITEMS : []).map((item) => {
-              const Icon = item.icon;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={activeMenu === item.id ? styles.menuActive : ''}
-                  onClick={() => openMenu(item.id)}
-                  aria-label={item.label}
-                  aria-pressed={activeMenu === item.id}
-                  title={item.label}
-                >
-                  <Icon size={16} aria-hidden="true" />
-                  <span>{item.label}</span>
-                </button>
-              );
-            })}
-          </nav>
-
-          {authUser && <button ref={toolsButtonRef} type="button" className={simple.toolsButton} aria-pressed={toolIsActive} aria-expanded={toolIsActive && (toolPickerOpen || activeMenu === 'more')} aria-controls={toolIsActive ? 'workspace-tools' : undefined} onClick={() => {
+        <WorkspaceNavigation key={authUser?.id ?? 'signed-out'} active={activeMenu} expanded={workspaceSwitcherOpen} setExpanded={setWorkspaceSwitcherOpen}
+          contextLabel={selectedProject && new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '').get('project') === selectedProject.id ? selectedProject.title : 'Your workspace'}
+          selectedId={selectedProject && new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '').get('project') === selectedProject.id ? selectedProject.id : undefined}
+          projects={projects.filter(project => project.status === 'active')} openSteps={openTaskCount}
+          onNavigate={openMenu} onProject={id => { const project = projects.find(item => item.id === id); if (project) openProject(project); }}
+          toolsRef={toolsButtonRef} toolsActive={toolIsActive} toolsExpanded={toolIsActive && !workspaceSwitcherOpen && (toolPickerOpen || activeMenu === 'more')}
+          onTools={() => {
             if (toolIsActive) { if (activeMenu === 'more') exitTools(); else setToolPickerOpen(current => !current); }
             else { toolOriginRef.current = activeMenu; setToolPickerOpen(true); openMenu('more'); }
-          }}><Wrench size={17} aria-hidden="true" /><span>Tools</span></button>}
-
-          {authUser && <div className={experience.quickNav} aria-label="Workspace shortcuts">
-            <span>Keep moving</span>
-            <button aria-current={activeMenu === 'tasks' ? 'page' : undefined} onClick={() => openMenu('tasks')}><CheckCircle2 size={17} aria-hidden="true" />Next steps <small>{openTaskCount}</small></button>
-            <button aria-current={activeMenu === 'loops' ? 'page' : undefined} onClick={() => openMenu('loops')}><Repeat2 size={17} aria-hidden="true" />Review progress</button>
-            <button aria-current={activeMenu === 'memory' ? 'page' : undefined} onClick={() => { setPrivacyProjectId(null); openMenu('memory'); }}><Database size={17} aria-hidden="true" />Saved knowledge</button>
-          </div>}
-          <p className={experience.railNote}>A little clarity.<br />A useful next move.</p>
-          {authUser && <details className={`${simple.accountMenu} ${simple.options}`} onKeyDown={(event) => { if (event.key === 'Escape') { event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}>
+          }} account={authUser ? <details className={`${simple.accountMenu} ${simple.options}`} onKeyDown={(event) => { if (event.key === 'Escape') { event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}>
             <summary aria-label="Account menu"><UserRound size={20} aria-hidden="true" /><span className={experience.accountLabel}>Your account</span></summary>
             <div><strong>{displayUsername || displayEmail}</strong>
               <button onClick={(event) => { openMenu('profile'); event.currentTarget.closest('details')?.removeAttribute('open'); }}>Account overview</button>
@@ -4299,19 +4248,19 @@ export function Spasht() {
               <button onClick={(event) => { setPrivacyProjectId(null); openMenu('memory'); event.currentTarget.closest('details')?.removeAttribute('open'); }}>Privacy & remembered information</button>
               <button onClick={() => void signOut()}>Sign out</button>
             </div>
-          </details>}
-        </header>
+          </details> : null} />
 
         <section
           ref={stageRef}
-          className={`${styles.stage} ${activeMenu === 'home' || activeMenu === 'projects' || activeMenu === 'more' ? simple.simpleStage : ''} ${activeMenu === 'start' ? styles.entryStage : ''} ${
+          tabIndex={-1}
+          className={`${styles.stage} ${activeMenu === 'home' || activeMenu === 'projects' || activeMenu === 'more' ? simple.simpleStage : ''} ${activeMenu === 'start' ? `${styles.entryStage} ${experience.authStage}` : ''} ${
             (activeMenu === 'assistant' || activeMenu === 'home') ? styles.assistantStage : ''
           } ${activeMenu === 'projects' ? styles.projectsStage : ''
           } ${isSupportingView(activeMenu) ? simple.supportingStage : ''
           } spasht-stage`}
         >
 
-          {authUser && toolIsActive && <WorkspaceTools active={activeMenu as WorkspaceView} expanded={toolPickerOpen || activeMenu === 'more'}
+          {authUser && toolIsActive && <WorkspaceTools active={activeMenu as WorkspaceView} expanded={!workspaceSwitcherOpen && (toolPickerOpen || activeMenu === 'more')}
             contextLabel={selectedProject && new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '').get('project') === selectedProject.id ? selectedProject.title : 'All projects'}
             counts={{ tasks: openTaskCount, files: projects.filter(project => project.status === 'active').length, memory: assistantMemories.filter(memory => memory.status === 'active').length }}
             onExpand={() => setToolPickerOpen(true)} onCollapse={() => activeMenu === 'more' ? exitTools() : setToolPickerOpen(false)} onSelect={chooseTool} onExit={exitTools} />}
@@ -4570,16 +4519,18 @@ export function Spasht() {
 
           {activeMenu === 'start' && (
             <div className={experience.entryLayout}>
-              <div className={experience.entryStory}><span className={experience.kicker}>Spasht by Kramaniti</span><h2>Give your thinking<br />somewhere to go.</h2><p>A private place to work through ideas, build a plan, and keep the next step in sight.</p><div className={experience.entrySteps}><div><span>01</span>Bring the idea, even if it’s unfinished.</div><div><span>02</span>Work it through with context.</div><div><span>03</span>Review, save, and move forward.</div></div></div>
-            <section className={`${styles.screen} ${styles.entryScreen}`} aria-labelledby="entry-title">
+
+            <section className={`${styles.screen} ${styles.entryScreen} ${experience.entryCard}`} aria-labelledby="entry-title">
+              <span className={experience.kicker}>Your private workspace</span>
               <h1 id="entry-title">Make room for your next clear move.</h1>
               <p className={styles.lead}>
                 Your ideas, projects and next steps. One private workspace.
               </p>
 
-              <div className={styles.authTabs} aria-label="Authentication mode">
+              <div className={`${styles.authTabs} ${experience.entryModes}`} aria-label="Authentication mode">
                 <button
                   type="button"
+                  aria-pressed={authView === 'signup-email' || authView === 'signup-credentials'}
                   className={authView === 'signup-email' || authView === 'signup-credentials' ? styles.authTabActive : ''}
                   onClick={() => {
                     setSessionMode('signup');
@@ -4591,33 +4542,34 @@ export function Spasht() {
                 </button>
                 <button
                   type="button"
+                  aria-pressed={authView === 'signin'}
                   className={authView === 'signin' ? styles.authTabActive : ''}
                   onClick={() => {
                     setSessionMode('signin');
                     setAuthView('signin');
-                    setStatus('Sign in with your username and password.');
+                    setStatus('Sign in with your email or username and password.');
                   }}
                 >
                   Sign in
                 </button>
               </div>
 
-              <p className={styles.authStatus} aria-live="polite">
+              <p className={`${styles.authStatus} ${experience.entryStatus}`} aria-live="polite">
                 {status ||
                   (authView === 'signin'
-                    ? 'Enter your username and password to continue.'
+                    ? 'Enter your email or username and password to continue.'
                     : 'Your ideas, projects, and next steps stay private to your account.')}
               </p>
 
               {(authView === 'signup-email' || authView === 'signup-credentials') && (
-                <form className={styles.entryActions} onSubmit={(event) => { event.preventDefault(); void createAccount(); }}>
+                <form className={`${styles.entryActions} ${experience.entryFields}`} onSubmit={(event) => { event.preventDefault(); void createAccount(); }}>
                   <label className={styles.authField}><span>Email</span><input type="email" value={authEmail} onChange={(event) => setAuthEmail(event.target.value)} autoComplete="email" placeholder="you@company.com" disabled={isAuthBusy} required /></label>
                   <label className={styles.authField}><span>Password</span><input type="password" value={authPassword} onChange={(event) => setAuthPassword(event.target.value)} autoComplete="new-password" minLength={8} placeholder="At least 8 characters" disabled={isAuthBusy} required /></label>
-                  <button className={styles.primaryButton} disabled={isAuthBusy}>{isAuthBusy ? 'Creating…' : 'Create account'}</button>
+                  <button className={`${styles.primaryButton} ${experience.entrySubmit}`} disabled={isAuthBusy}>{isAuthBusy ? 'Creating…' : 'Create account'}</button>
                 </form>
               )}
               {authView === 'signin' && (
-                <div className={styles.entryActions}>
+                <form className={`${styles.entryActions} ${experience.entryFields}`} onSubmit={event => { event.preventDefault(); void signIn(); }}>
                   <label className={styles.authField}>
                     <span>Email or username</span>
                     <input
@@ -4640,34 +4592,33 @@ export function Spasht() {
                     />
                   </label>
                   <button
-                    type="button"
-                    className={styles.primaryButton}
-                    onClick={() => void signIn()}
+                    type="submit"
+                    className={`${styles.primaryButton} ${experience.entrySubmit}`}
                     disabled={isAuthBusy}
                   >
                     {isAuthBusy ? 'Signing in...' : 'Sign in'}
                     <ArrowRight size={17} aria-hidden="true" />
                   </button>
-                </div>
+                </form>
               )}
               {authView === 'signin' && (
                 <button type="button" className={styles.textButton} onClick={() => { setAuthView('recover'); setStatus('Enter your account email to reset your password.'); }}>Forgot password?</button>
               )}
               {authView === 'recover' && (
-                <form className={styles.entryActions} onSubmit={(event) => { event.preventDefault(); void recoverAccount(); }}>
+                <form className={`${styles.entryActions} ${experience.entryFields}`} onSubmit={(event) => { event.preventDefault(); void recoverAccount(); }}>
                   <label className={styles.authField}><span>Account email</span><input type="email" autoComplete="email" value={authEmail} onChange={(event) => setAuthEmail(event.target.value)} required /></label>
-                  <button className={styles.primaryButton} disabled={isAuthBusy}>{isAuthBusy ? 'Requesting...' : 'Send reset link'}</button>
+                  <button className={`${styles.primaryButton} ${experience.entrySubmit}`} disabled={isAuthBusy}>{isAuthBusy ? 'Requesting...' : 'Send reset link'}</button>
                   <button type="button" className={styles.textButton} onClick={() => { setAuthView('signin'); setStatus('Sign in with your email or username.'); }}>Back to sign in</button>
                 </form>
               )}
               {authView === 'reset-password' && (
-                <form className={styles.entryActions} onSubmit={(event) => { event.preventDefault(); void resetPassword(); }}>
+                <form className={`${styles.entryActions} ${experience.entryFields}`} onSubmit={(event) => { event.preventDefault(); void resetPassword(); }}>
                   <label className={styles.authField}><span>New password</span><input type="password" autoComplete="new-password" minLength={8} value={authPassword} onChange={(event) => setAuthPassword(event.target.value)} required /></label>
-                  <button className={styles.primaryButton} disabled={isAuthBusy}>{isAuthBusy ? 'Updating...' : 'Update password'}</button>
+                  <button className={`${styles.primaryButton} ${experience.entrySubmit}`} disabled={isAuthBusy}>{isAuthBusy ? 'Updating...' : 'Update password'}</button>
                 </form>
               )}
               {authView === 'confirm-email' && (
-                <div className={styles.entryActions}>
+                <div className={`${styles.entryActions} ${experience.entryFields}`}>
                   <p>Confirm your email to keep your workspace private. Once confirmed, return here to sign in.</p>
                   <label className={styles.authField}><span>Account email</span><input type="email" autoComplete="email" value={authEmail} onChange={(event) => setAuthEmail(event.target.value)} /></label>
                   <button type="button" className={styles.secondaryButton} disabled={isAuthBusy} onClick={() => void resendConfirmation()}>Resend confirmation</button>
@@ -6512,25 +6463,7 @@ export function Spasht() {
           )}
         </section>
 
-        <nav className={styles.mobileTabBar} aria-label="Primary Spasht navigation" hidden={!authUser}>
-          {(authUser ? MOBILE_PRIMARY_ITEMS : []).map((item) => {
-            const Icon = item.icon;
-            const isCurrent = activeMenu === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                className={isCurrent ? styles.mobileTabActive : ''}
-                onClick={() => openMenu(item.id)}
-                aria-label={item.label}
-                aria-pressed={isCurrent}
-              >
-                <Icon size={18} aria-hidden="true" />
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
-        </nav>
+
       </section>
     </main>
   );

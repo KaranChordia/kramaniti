@@ -87,6 +87,22 @@ try {
  assert.equal(await page.getByLabel('Your idea',{exact:true}).isVisible(),false);
  await page.getByRole('button',{name:/Start with an idea/}).click();
  assert.equal(await page.getByLabel('Your idea',{exact:true}).inputValue(),'An unfinished thought');
+ const switcher=page.getByRole('button',{name:'Switch workspace',exact:true});
+ await switcher.click();
+ await page.getByRole('textbox',{name:'Find a project',exact:true}).waitFor();
+ assert.equal(await page.getByRole('textbox',{name:'Find a project',exact:true}).evaluate(el=>el===document.activeElement),true);
+ await page.getByRole('textbox',{name:'Find a project',exact:true}).fill('does not exist');
+ await page.getByText('No projects match this search.',{exact:false}).waitFor();
+ await page.keyboard.press('Escape');
+ assert.equal(await page.getByRole('textbox',{name:'Find a project',exact:true}).count(),0);
+ assert.equal(await switcher.evaluate(el=>el===document.activeElement),true);
+ assert.equal(await page.getByLabel('Your idea',{exact:true}).inputValue(),'An unfinished thought');
+ await switcher.click();assert.equal(await page.getByRole('textbox',{name:'Find a project',exact:true}).inputValue(),'does not exist');
+ await page.getByRole('button',{name:'Clear project search',exact:true}).click();
+ await page.screenshot({path:`${output}/workspace-switcher-1440.png`});
+ await page.getByLabel('Account menu').click();assert.equal(await switcher.getAttribute('aria-expanded'),'false');
+ await switcher.click();assert.equal(await page.getByRole('button',{name:'Sign out',exact:true}).isVisible(),false);
+ await page.getByRole('button',{name:'Close workspace switcher',exact:true}).click();
  await page.getByLabel('Your idea',{exact:true}).fill('');
 
  await page.getByLabel('Recent projects').getByRole('button').filter({hasText:'Fixture project'}).click();
@@ -255,6 +271,13 @@ try {
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   const bottom=page.getByRole('navigation',{name:'Primary Spasht navigation',exact:true});assert.ok(await bottom.isVisible()||await page.getByRole('navigation',{name:'Spasht sections',exact:true}).isVisible(),`Primary navigation missing at ${width}`);if(await bottom.isVisible())assert.deepEqual(await bottom.getByRole('button').allTextContents(),['Home','Projects']);
   await page.screenshot({path:`${output}/tools-${width}.png`});
+  await switcher.click();await page.getByRole('textbox',{name:'Find a project',exact:true}).waitFor();
+  assert.equal(await page.getByRole('textbox',{name:'Find a tool',exact:true}).count(),0);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  const closeBounds=await page.getByRole('button',{name:'Close workspace switcher',exact:true}).boundingBox();assert.ok(closeBounds.y>=0&&closeBounds.y+closeBounds.height<=844);
+  await page.screenshot({path:`${output}/workspace-switcher-${width}.png`});
+  await page.keyboard.press('Escape');await page.getByRole('textbox',{name:'Find a tool',exact:true}).waitFor();
+
   for(const [label,,visible] of restored){
    await tools();await page.getByRole('button',{name:new RegExp('^'+label)}).click();await visible().waitFor();
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`Overflow in ${label} at ${width}`);
@@ -274,15 +297,21 @@ try {
  // Separate project drafts must survive switching without crossing ownership.
  await page.getByRole('tab',{name:'Details',exact:true}).click();
  await page.getByLabel('Project summary',{exact:true}).fill('Draft owned by the new project');
- await page.getByRole('button',{name:'All projects',exact:true}).click();
- await page.getByLabel('Project list').getByRole('button').filter({hasText:'Fixture project'}).click();
+ await switcher.click();
+ await page.getByRole('textbox',{name:'Find a project',exact:true}).fill('Fixture');
+ await page.getByRole('region',{name:'Switch workspace',exact:true}).getByRole('button').filter({hasText:'Fixture project'}).click();
+ assert.equal(await switcher.getAttribute('aria-expanded'),'false');
+ assert.ok((await switcher.innerText()).includes('Fixture project'));
  await page.getByRole('tab',{name:'Details',exact:true}).click();
  assert.notEqual(await page.getByLabel('Project summary',{exact:true}).inputValue(),'Draft owned by the new project');
  await page.getByLabel('Project summary',{exact:true}).fill('Draft owned by the original project');
- await page.getByRole('button',{name:'All projects',exact:true}).click();
- await page.getByLabel('Project list').getByRole('button').filter({hasText:'My first real project'}).click();
+ await switcher.click();await page.getByRole('textbox',{name:'Find a project',exact:true}).fill('My first');
+ await page.getByRole('region',{name:'Switch workspace',exact:true}).getByRole('button').filter({hasText:'My first real project'}).click();
+ assert.ok((await switcher.innerText()).includes('My first real project'));
  await page.getByRole('tab',{name:'Details',exact:true}).click();
  assert.equal(await page.getByLabel('Project summary',{exact:true}).inputValue(),'Draft owned by the new project');
+ for(let i=0;i<6;i++) await switcher.click();
+ assert.equal(await page.getByRole('textbox',{name:'Find a project',exact:true}).count(),0);
  await page.getByRole('tab',{name:'Conversation',exact:true}).click();
  // Same two destinations, visible conversation input and no overflow on small screens.
  for(const width of [820,390,320]) {
@@ -291,16 +320,38 @@ try {
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   await page.screenshot({path:`${output}/simple-project-${width}.png`});
  }
- await page.getByRole('navigation',{name:'Primary Spasht navigation',exact:true}).getByRole('button',{name:'Home',exact:true}).click();await page.screenshot({path:`${output}/home-320.png`});
+ await open('Home');await page.screenshot({path:`${output}/home-320.png`});
  await page.getByLabel('Account menu').click();await page.getByRole('button',{name:'Sign out',exact:true}).click();await page.getByRole('heading',{name:'Make room for your next clear move.',exact:true}).waitFor();assert.ok(!(await page.locator('main').innerText()).includes('My first real project'));
  await page.reload({waitUntil:'networkidle'});assert.ok(!(await page.locator('main').innerText()).includes('My first real project'));
  await page.screenshot({path:`${output}/entry-320.png`});
  await page.setViewportSize({width:1440,height:900});await page.screenshot({path:`${output}/entry-1440.png`});
+ // Entry modes share a centred card and aligned form edges, including the former 1100px breakpoint.
+ const entryCard=page.getByRole('region',{name:'Make room for your next clear move.',exact:true});
+ for(const width of [1440,1080,820,747,390,320]) {
+  await page.setViewportSize({width,height:900});
+  for(const mode of ['signup','signin','recover']) {
+   if(mode==='signin') await page.getByLabel('Authentication mode').getByRole('button',{name:'Sign in',exact:true}).click();
+   if(mode==='recover') await page.getByRole('button',{name:'Forgot password?',exact:true}).click();
+   const box=await entryCard.boundingBox();assert.ok(Math.abs(box.x+box.width/2-width/2)<3,`Entry ${mode} not centred at ${width}`);
+   const field=entryCard.locator('input').first();const inputBox=await field.boundingBox();
+   const submit=entryCard.getByRole('button',{name:mode==='signup'?'Create account':mode==='signin'?'Sign in':'Send reset link',exact:true}).last();const submitBox=await submit.boundingBox();
+   assert.ok(Math.abs(inputBox.x-submitBox.x)<2&&Math.abs(inputBox.width-submitBox.width)<2,`Misaligned form ${mode} at ${width}`);
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   assert.ok(box.y>=0,`Clipped entry ${mode} at ${width}`);
+   await page.screenshot({path:`${output}/entry-${mode}-${width}.png`});
+  }
+  await page.getByLabel('Authentication mode').getByRole('button',{name:'Create account',exact:true}).click();
+ }
+ await page.setViewportSize({width:390,height:480});
+ await entryCard.getByRole('button',{name:'Create account',exact:true}).last().scrollIntoViewIfNeeded();
+ const shortSubmit=await entryCard.getByRole('button',{name:'Create account',exact:true}).last().boundingBox();assert.ok(shortSubmit.y>=0&&shortSubmit.y+shortSubmit.height<=480);
+ await page.screenshot({path:`${output}/entry-short-viewport.png`});
+ await page.setViewportSize({width:1440,height:900});await page.locator('.spasht-stage').evaluate(el=>el.scrollTo(0,0));
  assert.equal(await page.getByLabel('Username',{exact:true}).count(),0);
  await page.getByLabel('Email',{exact:true}).fill(user.email);await page.getByLabel('Password',{exact:true}).fill('fixture-password');await page.getByRole('button',{name:'Create account',exact:true}).last().click();await page.getByRole('button',{name:'Resend confirmation',exact:true}).waitFor();await page.getByRole('button',{name:'Resend confirmation',exact:true}).click();await page.getByText('If this account needs confirmation, a new link is on its way.').waitFor();
  await page.goto(`${origin}/spasht/?recovery-fixture=1#access_token=${token}&refresh_token=fixture-refresh&expires_in=3600&token_type=bearer&type=recovery`,{waitUntil:'networkidle'});await page.getByLabel('New password',{exact:true}).waitFor();await page.getByLabel('New password',{exact:true}).fill('new-fixture-password');await page.getByRole('button',{name:'Update password',exact:true}).click();await page.getByRole('status').filter({hasText:'Password updated.'}).waitFor();
  assert.deepEqual(errors,[]);
- const report={passed:true,checks:['Home composer disclosure preserves input','desktop rail and mobile navigation','task-led tools directory','summary drafts survive modes and tools','failed summary saves retain input','slow saves preserve newer edits','summary drafts isolated by project','two primary destinations','canonical project opening','keyboard project tabs','native back and reload','failed saves preserve state','task completion persists','editable project details','memory editing','draft reload','stale draft rejection','one-time approval','failed snapshot blocks provider','archive and restore without data loss','idea to reviewed project','no automatic folders','responsive workspace','sign-out clears private state','email/password signup','confirmation retry','password recovery','all former feature areas reachable','tool URLs reload','five loops and actual project scan','cross-project task updates','explicit folder creation','project organiser URL continuity','local community preview','project-tab return continuity','secondary mobile tools','account overview','saved review preference','palette search and empty state','Escape and focus return','draft survives tool switching','Exit returns to selected project','rapid toggles leave one surface','system light preference','reduced motion'],operations:operations.length};
+ const report={passed:true,checks:['centred signup/signin/recovery at six widths','aligned form fields and actions','short viewport submit reachable','switching projects preserves separate drafts and updates context','rapid switcher toggles leave no hidden controls','workspace switcher search and empty state','Escape returns focus and preserves draft','account and switcher exclusion','tool and switcher exclusion','Home composer disclosure preserves input','adaptive top navigation at desktop and mobile widths','task-led tools directory','summary drafts survive modes and tools','failed summary saves retain input','slow saves preserve newer edits','summary drafts isolated by project','two primary destinations','canonical project opening','keyboard project tabs','native back and reload','failed saves preserve state','task completion persists','editable project details','memory editing','draft reload','stale draft rejection','one-time approval','failed snapshot blocks provider','archive and restore without data loss','idea to reviewed project','no automatic folders','responsive workspace','sign-out clears private state','email/password signup','confirmation retry','password recovery','all former feature areas reachable','tool URLs reload','five loops and actual project scan','cross-project task updates','explicit folder creation','project organiser URL continuity','local community preview','project-tab return continuity','secondary mobile tools','account overview','saved review preference','palette search and empty state','Escape and focus return','draft survives tool switching','Exit returns to selected project','rapid toggles leave one surface','system light preference','reduced motion'],operations:operations.length};
  await writeFile(`${output}/verification.json`,JSON.stringify(report,null,2));console.log(JSON.stringify(report));
 } catch(error) { await page.screenshot({path:`${output}/failure.png`}); throw error; }
 finally {await browser.close();}
