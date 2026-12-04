@@ -13,6 +13,8 @@ When a new task or request is received, the Master Coordinator evaluates the pri
 
 | Task Intent / Category | Lead Agent | Supporting Agents | Triggering Keywords / Scenarios |
 | :--- | :--- | :--- | :--- |
+| **SVG Motion Graphics** | SVG Motion Graphics Agent | Brand Identity Agent, Content Director, Asset Librarian, Proof and Governance Auditor | "cinematic SVG animation", "3D SVG motion graphics", "animated brand graphics", "SVG motion design" |
+| **Brand Image Generation** | Image Generation Agent | Brand Identity Agent, Content Director, Asset Librarian, Proof and Governance Auditor | "generate a Kramaniti image", "create a Kosh visual", "create a Spasht visual", "brand image generation" |
 | **Digital Presence Orchestration** | Digital Presence Orchestrator | Brand Strategist, Brand Identity Agent, Content Director, Website Steward, Distribution & Analytics Agent, Proof and Governance Auditor | "digital presence", "brand design kit", "public presence", "campaign plan", "content calendar", "brand system", "distribution plan" |
 | **Brand Identity System** | Brand Identity Agent | Brand Strategist, Asset Librarian, Website Steward | "brand kit", "logo usage", "visual identity", "typography", "color palette", "design consistency" |
 | **Website & Public Copy** | Website Steward | Brand Strategist, Narrative Editor, Proof and Governance Auditor | "update homepage", "SEO update", "change CTA", "new landing page" |
@@ -38,3 +40,7 @@ For “content team”, “content agents”, “what is currently published”,
 - If a task spans more than 3 categories, the Master Coordinator must break it down into smaller sequential tasks before routing.
 - If a task spans brand identity, strategy, content, website, distribution, assets, and proof, route it to the Digital Presence Orchestrator as the lead rather than treating it as a generic marketing task.
 - Any public-facing task must involve the Proof and Governance Auditor.
+
+For image production within a broader content campaign, the Content Director retains editorial ownership and may use the Image Generation Agent for the visual. Follow the publication-aware workflow and the parent-logo rule; the role is on demand and does not publish.
+
+For motion work within a broader content campaign, the Content Director retains editorial ownership; website work follows `website/AGENTS.md`. Use the appropriate target runtime or actual video export and verify reduced motion.

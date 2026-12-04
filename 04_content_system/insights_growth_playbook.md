@@ -23,7 +23,7 @@ Use meaningful anchor text inside the body, not naked URLs or generic text. Pref
 
 Good internal route candidates:
 
-- `/` for the overall Kramaniti method when the article explains strategy before tools, systems before scale, or content after clarity.
+- `/` for the overall Kramaniti method when the article explains strategy before tools, systems before scale, or story after clarity.
 - `/#method` for method, sequence, or operating philosophy.
 - `/#services` for Foundation Strategy, Systems Engineering, or Complete Lifecycle Retainer.
 - `/#workflows` for process, diagnosis, implementation, adoption, and continuous improvement.
@@ -76,7 +76,7 @@ Cluster article requirements:
 - It should link to 3-5 existing Insights with descriptive anchor text.
 - It should have a distinct title, thesis, and category.
 - It should preserve source discipline by reusing verified source context or adding new verified primary sources where needed.
-- It should help readers understand a larger Kramaniti theme such as workflow alignment, adoption support, proof routing, operating documentation, or content after clarity.
+- It should help readers understand a larger Kramaniti theme such as workflow alignment, adoption support, proof routing, operating documentation, or story after clarity.
 
 Cluster posts should count as normal Insights publish runs and must pass the same validation, SEO, commit, and push contract.
 
@@ -95,4 +95,4 @@ After a successful publish, record these fields in the automation memory in addi
 - Do not add client names, testimonials, metrics, logos, or project outcomes unless proof and permission are cleared.
 - Do not overload a post with links. Useful reader pathways matter more than link count.
 - Do not replace `sourceLinks`; inline links and internal links are additive.
-- Do not let SEO goals override Kramaniti's core sequence: strategy before tools, systems before scale, content after clarity.
+- Do not let SEO goals override Kramaniti's core sequence: strategy before tools, systems before scale, story after clarity.

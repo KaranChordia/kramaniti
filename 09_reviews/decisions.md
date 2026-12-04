@@ -41,7 +41,7 @@ This log registers the major strategic and structural decisions made during the 
 *   **Status:** Implemented (`[Recommendation]`)
 *   **Decision:** Use local `AGENTS.md` files and a company-style agent roster to make the Kramaniti workspace easier for future agents to navigate, update, and govern.
 *   **Rationale:** Kramaniti now needs a durable operating structure, not only isolated strategy documents. Local agent rules clarify ownership by folder, while the roster models agents like early company hires with roles, memory, goals, recurring tasks, outputs, escalation triggers, and hard constraints.
-*   **Source or Evidence:** Founder request to future-proof the project with agents for crucial operations; foundation positioning that Kramaniti connects strategy, systems, and content.
+*   **Source or Evidence:** Founder request to future-proof the project with agents for crucial operations; foundation positioning that Kramaniti connects strategy, systems, and story.
 *   **Affected Files:**
     *   `AGENTS.md`
     *   `02_founder_context/AGENTS.md`
@@ -172,7 +172,7 @@ This log registers the major strategic and structural decisions made during the 
 *   **Area:** Agent operating system, brand presence, content operations, governance
 *   **Status:** Implemented (`[Recommendation]`)
 *   **Decision:** Create the Digital Presence Orchestrator as the master growth agent for Kramaniti's public presence, supported by recurring specialist sub-agents for brand identity and distribution analytics plus the existing Brand Strategist, Content Director, Narrative Editor, Website Steward, Asset Librarian, and Proof and Governance Auditor.
-*   **Rationale:** Kramaniti needs the role a company would normally hire for when starting a serious digital presence: someone responsible for brand system, strategy, content, website direction, distribution, asset hygiene, performance review, and governance. The role should not be a generic marketing agent because Kramaniti's positioning requires strategy before tools, systems before scale, and content after clarity.
+*   **Rationale:** Kramaniti needs the role a company would normally hire for when starting a serious digital presence: someone responsible for brand system, strategy, story, website direction, distribution, asset hygiene, performance review, and governance. The role should not be a generic marketing agent because Kramaniti's positioning requires strategy before tools, systems before scale, and story after clarity.
 *   **Source or Evidence:** Founder direction on 2026-06-11 to create a master Digital Presence Orchestrator with sub-agent delegation; existing master context and root `AGENTS.md` positioning.
 *   **Affected Files:**
     *   `03_brand_strategy/AGENTS.md`
@@ -383,7 +383,7 @@ This log registers the major strategic and structural decisions made during the 
     4.  *Making the tool a public marketing page:* Rejected because this is an internal production workbench, not a first-impression public sales surface.
 *   **Guardrails:**
     *   Do not invent public claims, client names, metrics, testimonials, or proof while creating scenes.
-    *   Keep scene language aligned with strategy before tools, systems before scale, and content after clarity.
+    *   Keep scene language aligned with strategy before tools, systems before scale, and story after clarity.
     *   Make scene designs diverse according to the user's query instead of repeating one visual template.
     *   Keep generated video exports under `08_brand_assets/exports/` unless explicitly serving them from the website.
     *   Do not store secrets, client data, or private source files in scene definitions.
@@ -418,7 +418,7 @@ This log registers the major strategic and structural decisions made during the 
     2.  *Waiting for Groq integration before building the UX:* Rejected because the interactive experience, question architecture, and local synthesis can be useful before provider-backed generation is wired.
     3.  *Making it a marketing landing page:* Rejected because the requested value is an interactive working tool, not a static pitch.
 *   **Guardrails:**
-    *   Keep the tool business-first and aligned to strategy before tools, systems before scale, and content after clarity.
+    *   Keep the tool business-first and aligned to strategy before tools, systems before scale, and story after clarity.
     *   Do not invent client names, testimonials, metrics, case studies, or permission-sensitive proof.
     *   Keep AI as an assistance layer with explicit human judgment gates.
     *   Treat future Groq calls as a generation layer behind the existing intake and blueprint model, not as the product experience itself.
@@ -500,7 +500,7 @@ This log registers the major strategic and structural decisions made during the 
 *   **Guardrails:**
     *   Keep `GROQ_API_KEY` server-side only.
     *   Default to `openai/gpt-oss-120b`, with `GROQ_CHAT_MODEL` available as an override.
-    *   Keep public-facing answers business-first and aligned to strategy before tools, systems before scale, and content after clarity.
+    *   Keep public-facing answers business-first and aligned to strategy before tools, systems before scale, and story after clarity.
     *   Treat vague, greeting-like, or low-signal visitor prompts as a reason to ask one concise clarifying question instead of giving a full method explanation.
     *   Do not invent claims, metrics, testimonials, client permissions, pricing, or project outcomes.
     *   Do not reveal secrets, environment variables, raw internal file dumps, or private implementation details.
@@ -683,7 +683,7 @@ This log registers the major strategic and structural decisions made during the 
     *   Do not claim traffic, backlink, ranking, lead, revenue, or conversion impact unless analytics evidence is inspected.
     *   Do not add client proof, logos, testimonials, metrics, or case-study outcomes without proof and permission clearance.
     *   Do not add internal links for density alone; every link must improve reader navigation or context.
-    *   Source links, inline citations, internal links, and cluster posts must preserve Kramaniti's core sequence: strategy before tools, systems before scale, content after clarity.
+    *   Source links, inline citations, internal links, and cluster posts must preserve Kramaniti's core sequence: strategy before tools, systems before scale, story after clarity.
 
 ### Decision 22: Clarity Square Early-Journey and Community Quality Guardrails
 *   **Date:** 2026-07-13
@@ -924,7 +924,7 @@ This log registers the major strategic and structural decisions made during the 
 * **Area:** Homepage messaging
 * **Status:** [Fact] Founder-approved copy and publication.
 * **Decision:** Use the headline “Your business deserves better than scattered work and an untold story.” with the subheading “We untangle your workflows, build useful AI systems, and turn what makes your business valuable into messaging and content people can connect with.”
-* **Rationale:** Make the operational and communication offer more concrete while adding a measured emotional connection for founders. Preserve the strategy, systems, and content sequence and existing workflow-audit CTA.
+* **Rationale:** Make the operational and communication offer more concrete while adding a measured emotional connection for founders. Preserve the strategy, systems, and story sequence and existing workflow-audit CTA.
 * **Source:** KC explicitly selected this exact wording and requested commit, push, and publication in the homepage-copy task.
 * **Affected files:** `website/src/components/sections/Hero.tsx`.
 * **Alternatives rejected:** Retaining the abstract “clearer inside and out” hero; the other proposed headline variations were not selected.
@@ -1031,3 +1031,23 @@ This log registers the major strategic and structural decisions made during the 
 * **Rationale:** Kosh and Spasht currently share the active `website/` application while using distinct product routes and integrations. Hostname-aware routing provides independent product URLs without prematurely splitting code, deployment, authentication, and release infrastructure. A later split remains possible if independent release ownership, scaling, access control, or operational needs justify it.
 * **Guardrails:** Legacy `/kosh/...` and `/spasht/...` routes remain available during migration; DNS, Vercel domain attachment, Supabase/Auth configuration, OAuth/MCP changes, and production cutover require separate verification and explicit approval. No database split is implied by this decision.
 * **Source or Evidence:** `docs/product-domain-migration-plan.md`; `docs/product-domain-migration-inventory.md`; KC approval in conversation on 2026-11-03.
+
+### Decision 44: Treat Kramaniti, Kosh and Spasht as one connected clarity-to-systems family
+
+* **Date:** 2026-11-03
+* **Area:** Collective identity and digital presence
+* **Status:** Founder-aligned working direction (`[Recommendation]`)
+* **Decision:** Position Kramaniti as the parent clarity-to-systems practice; Kosh as the practical public library; and Spasht as the private clarity workspace. Use a connected content loop in which Kramaniti explains the system-level problem, Kosh offers a useful pattern, Spasht helps someone clarify their own next move, and Kramaniti remains the route for deeper business support.
+* **Rationale:** Audience analysis showed that the three surfaces are individually understandable but can appear disconnected when encountered together. A shared architecture preserves distinct product roles while making the relationship legible.
+* **Source or Evidence:** KC aligned with the audience analysis in conversation on 2026-11-03. Detailed working guidance is in `03_brand_strategy/brand_system/collective_identity_and_presence_strategy.md`.
+* **Guardrails:** Do not treat the three brands as equal social channels by default; confirm account identity and publication evidence first. Preserve the mandatory Kramaniti parent-logo rule on finished Kosh and Spasht content. No public deployment, account creation, scheduling or posting is authorised by this decision.
+
+### Decision 45: Month 1 digital-presence launch plan and channel model
+
+* **Date:** 2026-11-04
+* **Area:** Digital presence, content operations
+* **Status:** [Fact] KC approved the plan document in conversation on 2026-11-04. Channel details are the plan's recommended defaults pending account URLs.
+* **Decision:** Start social publishing with a small weekly routine instead of more planning. KC's personal LinkedIn is the main voice and the Kramaniti company page reshares. Use one Kramaniti Instagram account; no separate Kosh/Spasht accounts yet. Post 3 times a week, with one monthly theme told through all three brands (Kramaniti problem → Kosh pattern → Spasht next move → Kramaniti support). Month 1 theme: "The follow-up that never happened". A single founder family-introduction post replaces the separate Kosh/Spasht introduction images. Five recurring series replace the legacy `content_pillars.md` examples for social planning.
+* **Rationale:** The strategy (Decision 44), the workflow and 8 generated assets already exist, but there are no verified social posts. A founder-led profile builds trust faster than a new company page, and three new accounts with no followers would split effort.
+* **Source or Evidence:** `04_content_system/month_01_launch_plan.md`; run record `04_content_system/runs/2026-11-04-month-1-launch-plan.md`.
+* **Guardrails:** Approving the plan is not approval to publish. Each post needs creative review and per-revision, per-channel/account publication approval. Account URLs, a possible Kosh audience lean (small Indian business owners) and any already-published posts are still open. No scheduling, account creation or automation is authorised.

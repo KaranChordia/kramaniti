@@ -12,8 +12,7 @@ export function KoshAuth() {
   if (!isKoshSupabaseConfigured())
     return (
       <p className={styles.notice}>
-        Member features are not configured in this preview. You can still read,
-        edit and download resources.
+        Member features are not configured in this preview. You can still read, edit and download resources.
       </p>
     );
   async function submit(event: React.FormEvent) {
@@ -75,17 +74,17 @@ export function KoshAuth() {
         <p className={styles.eyebrow}>Private library</p>
         <h2>
           {mode === "reset"
-            ? "Recover your account"
+              ? "Recover your account"
             : mode === "sign-up"
               ? "Create your Kosh account"
               : "Sign in to your library"}
         </h2>
         <p className={styles.authPanelSubcopy}>
           {mode === "reset"
-            ? "Enter your email and we’ll send a time-limited recovery link."
+            ? "Enter your email for a recovery link."
             : mode === "sign-up"
-              ? "Create a private place for the resources you want to keep working on."
-              : "Pick up where you left off in your private library."}
+              ? "Save resources and working copies privately."
+              : "Return to your private library."}
         </p>
       </div>
       {mode === "sign-up" && (

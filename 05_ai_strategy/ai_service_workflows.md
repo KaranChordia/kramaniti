@@ -53,7 +53,7 @@ graph TD
 
 ## 3. AI-Powered Content Repurposing Workflow
 
-*   **Objective:** Convert raw, unedited video assets (Loom, Zoom recordings) into structured, multi-platform written campaigns with AI-assisted drafting and human editorial review.
+*   **Objective:** Convert raw, unedited video assets (Loom, Zoom recordings) into a structured story system with AI-assisted drafting and human editorial review.
 
 ```mermaid
 sequenceDiagram

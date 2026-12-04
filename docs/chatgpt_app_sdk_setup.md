@@ -8,7 +8,7 @@ The app follows the Kramaniti sequence:
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 ## What The MCP Server Is
 

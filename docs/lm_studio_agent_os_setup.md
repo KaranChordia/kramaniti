@@ -84,7 +84,7 @@ curl http://127.0.0.1:1234/v1/chat/completions \
     "messages": [
       {
         "role": "system",
-        "content": "You are the Kramaniti Digital Presence Orchestrator. Strategy before tools. Systems before scale. Content after clarity."
+        "content": "You are the Kramaniti Digital Presence Orchestrator. Strategy before tools. Systems before scale. Story after clarity."
       },
       {
         "role": "user",

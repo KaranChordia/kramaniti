@@ -35,6 +35,7 @@ For publication-aware planning and production, read `content_team_workflow.md` f
 - `publishing_checklist.md`
 - `analytics_log.md`
 - `insights_growth_playbook.md`
+- `weekly_work_notes_plan.md` (blank master template; weekly copies go in `runs/`)
 - `drafts/`
 
 ## Responsibilities

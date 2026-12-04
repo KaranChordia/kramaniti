@@ -1,5 +1,19 @@
 # Publication baseline
 
+## Refresh: 4 November 2026, 22:05 IST (website only)
+
+Direct HTTPS checks by the coordinator. Social coverage is unchanged: **LinkedIn and Instagram account URLs have still not been supplied, so there are 0 verified social publications.** This is not evidence that nothing was posted.
+
+- [Fact] https://www.kramaniti.com/ returns 200, title "Kramaniti | Make Your Business Easier to Run". No LinkedIn or Instagram links were found in the homepage HTML.
+- [Fact] `/kosh/` now 308-redirects to https://kosh.kramaniti.com/ and `/spasht/` to https://spasht.kramaniti.com/. A tested resource path kept its UTM query string through the redirect. Older captions and the `kramaniti.com/kosh` image footer still resolve.
+- [Fact] The Kosh catalogue showed **36 resources** (25 on 15 Oct). The newest was "Plan what to post each week from real work" (2 Nov). The October resources lean towards small-business operations (WhatsApp assistant facts, review replies, invoices, vendor quotes, checking replies in Kannada/Hindi/Tamil).
+- [Fact] The Insights listing showed **47** unique article links. The latest displayed date was 20 Oct 2026. `content_calendar.md` records later website articles (28 Oct, 3 Nov) that did not show a date on the listing in this check.
+- [Fact] The Spasht landing page reads "A private place to work through ideas, build a plan, and keep the next step in sight", with account creation and sign-in. Authenticated behaviour was not tested.
+
+The 15 October snapshot below is kept as history.
+
+---
+
 Checked 15 October 2026. This is a bounded snapshot, not continuous monitoring.
 
 ## Coverage

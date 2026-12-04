@@ -1,7 +1,7 @@
 "use client";
-import { useId, useMemo, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Search, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Search, X } from "lucide-react";
 import { ResourceTile } from "./ResourceTile";
 import {
   defaultLibrarySort,
@@ -16,6 +16,99 @@ import {
 import { resourceDetails } from "@/lib/library/resourceDetails";
 import styles from "./editorial.module.css";
 import discovery from "./discovery.module.css";
+
+function FilterMenu({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: string;
+  options: Array<{ value: string; label: string }>;
+  onChange: (value: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(() => Math.max(0, options.findIndex((option) => option.value === value)));
+  const menuRef = useRef<HTMLDivElement>(null);
+  const buttonId = useId();
+  const listId = useId();
+  const selected = options.find((option) => option.value === value) ?? options[0];
+
+  useEffect(() => {
+    function close(event: PointerEvent) {
+      if (!menuRef.current?.contains(event.target as Node)) setOpen(false);
+    }
+    document.addEventListener("pointerdown", close);
+    return () => document.removeEventListener("pointerdown", close);
+  }, []);
+
+  function choose(nextValue: string) {
+    setActiveIndex(Math.max(0, options.findIndex((option) => option.value === nextValue)));
+    onChange(nextValue);
+    setOpen(false);
+  }
+
+  function handleKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
+    if (event.key === "Escape") {
+      setOpen(false);
+      return;
+    }
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      setOpen(true);
+      setActiveIndex((index) => (index + (event.key === "ArrowDown" ? 1 : -1) + options.length) % options.length);
+      return;
+    }
+    if (event.key === "Home" || event.key === "End") {
+      event.preventDefault();
+      setOpen(true);
+      setActiveIndex(event.key === "Home" ? 0 : options.length - 1);
+      return;
+    }
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      if (open) choose(options[activeIndex].value);
+      else setOpen(true);
+    }
+  }
+
+  return (
+    <div className={discovery.filterMenu} ref={menuRef}>
+      <span className={discovery.filterLabel}>{label}</span>
+      <button
+        id={buttonId}
+        type="button"
+        className={discovery.filterTrigger}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-controls={listId}
+        onClick={() => setOpen((current) => !current)}
+        onKeyDown={handleKeyDown}
+      >
+        <span>{selected.label}</span>
+        <ChevronDown size={15} aria-hidden="true" />
+      </button>
+      {open && (
+        <div id={listId} className={discovery.filterOptions} role="listbox" aria-labelledby={buttonId}>
+          {options.map((option, index) => (
+            <button
+              key={option.value}
+              type="button"
+              role="option"
+              aria-selected={option.value === value}
+              className={index === activeIndex ? discovery.filterOptionActive : discovery.filterOption}
+              onMouseEnter={() => setActiveIndex(index)}
+              onClick={() => choose(option.value)}
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export function ResourceCatalogue({
   initialQuery = "",
@@ -33,7 +126,6 @@ export function ResourceCatalogue({
   const categories = Array.from(new Set(libraryItems.map((item) => item.category)));
   const search = useRef<HTMLInputElement>(null);
   const searchId = useId();
-  const sortId = useId();
   function changeSort(value: string) {
     const next = parseLibrarySort(value);
     setSort(next);
@@ -91,25 +183,24 @@ export function ResourceCatalogue({
         </div>
       </div>
       <div className={discovery.filters}>
-        <label>Format
-          <select value={kind} onChange={(event) => setKind(event.target.value)}>
-            <option value="All">All formats</option>
-            {libraryKinds.map((value) => <option key={value} value={value}>{kindLabels[value]}</option>)}
-          </select>
-        </label>
-        <label>Category
-          <select value={category} onChange={(event) => setCategory(event.target.value)}>
-            <option value="All">All categories</option>
-            {categories.map((value) => <option key={value}>{value}</option>)}
-          </select>
-        </label>
-        <label htmlFor={sortId}>Sort by
-          <select id={sortId} value={sort} onChange={(event) => changeSort(event.target.value)}>
-            {librarySortOptions.map((option) => (
-              <option key={option.value} value={option.value}>{option.label}</option>
-            ))}
-          </select>
-        </label>
+        <FilterMenu
+          label="Format"
+          value={kind}
+          options={[{ value: "All", label: "All formats" }, ...libraryKinds.map((value) => ({ value, label: kindLabels[value] }))]}
+          onChange={setKind}
+        />
+        <FilterMenu
+          label="Category"
+          value={category}
+          options={[{ value: "All", label: "All categories" }, ...categories.map((value) => ({ value, label: value }))]}
+          onChange={setCategory}
+        />
+        <FilterMenu
+          label="Sort by"
+          value={sort}
+          options={librarySortOptions.map((option) => ({ value: option.value, label: option.label }))}
+          onChange={changeSort}
+        />
       </div>
       <div className={discovery.resultStatus}>
         <p role="status" aria-atomic="true">

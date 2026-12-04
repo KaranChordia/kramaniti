@@ -14,6 +14,14 @@ export function productUrl(origin: string, path = '/') {
   return new URL(path, `${origin}/`).toString();
 }
 
+export function koshUrl(path = '/') {
+  return productUrl(KOSH_URL, path);
+}
+
+export function spashtUrl(path = '/') {
+  return productUrl(SPASHT_URL, path);
+}
+
 export function stripInlineMarkup(value: string) {
   return value
     .replace(/<h3>|<\/h3>|<gold>|<\/gold>/g, '')

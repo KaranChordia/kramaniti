@@ -132,7 +132,7 @@ export function createMockStudioPlan(intake: StudioIntake): StudioPlan {
         },
         {
           title: 'Operating Pipeline Story',
-          angle: 'A narrative showing how strategy, systems, and content become one connected growth pipeline.',
+          angle: 'A narrative showing how strategy, systems, and story become one connected growth pipeline.',
           formats: ['website section', 'proposal page', 'brand film outline'],
           proofNeeded: 'Permission-cleared experience or category-level credibility only.',
         },

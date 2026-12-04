@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "updated_at": "2026-10-15",
+  "updated_at": "2026-11-04",
   "coverage": {
     "linkedin": {
       "account_url": null,
       "status": "account_required",
       "checked_at": null,
       "window": null,
-      "limit": "KC confirmed platform; exact account and publication history not yet established."
+      "limit": "KC confirmed platform and approved the channel model on 2026-11-04 (personal LinkedIn primary + company page; one Kramaniti Instagram). Exact account URLs and publication history still not supplied."
     },
     "instagram": {
       "account_url": null,
       "status": "account_required",
       "checked_at": null,
       "window": null,
-      "limit": "KC confirmed platform; exact account and publication history not yet established."
+      "limit": "KC confirmed platform and approved the channel model on 2026-11-04 (personal LinkedIn primary + company page; one Kramaniti Instagram). Exact account URLs and publication history still not supplied."
     },
     "website": {
       "account_url": "https://www.kramaniti.com/",
       "status": "partial",
-      "checked_at": "2026-10-15",
-      "window": "Current public listing and selected product/resource pages",
-      "limit": "Not an exhaustive article-body or authenticated product audit."
+      "checked_at": "2026-11-04",
+      "window": "Homepage, Insights listing (47 links, latest displayed 20 Oct 2026), Kosh catalogue (36 resources) and Spasht landing; product subdomains",
+      "limit": "Not an exhaustive article-body or authenticated product audit. Kosh/Spasht now served from kosh./spasht.kramaniti.com; legacy paths 308-redirect with query strings preserved."
     }
   },
   "items": [
@@ -48,7 +48,8 @@
         "status": "needs_update",
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Earlier text-only asset predates KC mandatory-logo instruction; do not publish until logo insertion is complete."
-      }
+      },
+      "note": "Parked 2026-11-04: Month 1 family post replaces separate introductions; needs parent-logo update before any use."
     },
     {
       "id": "SPASHT-INTRO-01",
@@ -73,7 +74,8 @@
         "status": "needs_update",
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Earlier text-only asset predates KC mandatory-logo instruction; do not publish until logo insertion is complete."
-      }
+      },
+      "note": "Parked 2026-11-04: Month 1 family post replaces separate introductions; needs parent-logo update before any use."
     },
     {
       "id": "KOSH-FOLLOW-01",
@@ -98,7 +100,8 @@
         "status": "needs_update",
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Earlier text-only asset predates KC mandatory-logo instruction; do not publish until logo insertion is complete."
-      }
+      },
+      "note": "Parked 2026-11-04: Month 1 family post replaces separate introductions; needs parent-logo update before any use."
     },
     {
       "id": "SPASHT-FOLLOW-01",
@@ -123,7 +126,8 @@
         "status": "needs_update",
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Earlier text-only asset predates KC mandatory-logo instruction; do not publish until logo insertion is complete."
-      }
+      },
+      "note": "Parked 2026-11-04: Month 1 family post replaces separate introductions; needs parent-logo update before any use."
     },
     {
       "id": "KOSH-USE-01",
@@ -146,7 +150,7 @@
     {
       "id": "KOSH-CONTEXT-01",
       "brand": "Kosh",
-      "revision": 2,
+      "revision": 3,
       "stage": "generated",
       "title": "Before the reminder, check the context.",
       "channels": [
@@ -161,12 +165,13 @@
         "evidence": null
       },
       "publication_approvals": [],
-      "source": "https://www.kramaniti.com/kosh/invoice-follow-up-brief/",
+      "source": "https://kosh.kramaniti.com/invoice-follow-up-brief/",
       "parent_logo": {
         "status": "visually_checked",
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Supplied mark included in lower-left product endorsement using built-in image editing; visually inspected."
-      }
+      },
+      "note": "Rev 3 = caption revision for Month 1 Week 1 (continuity opening, subdomain link, m1_followup UTM). Image unchanged from rev 2. See drafts/content_team/week_01_package.md."
     },
     {
       "id": "SPASHT-QUESTION-01",
@@ -192,6 +197,56 @@
         "source": "website/public/assets/brand/kramaniti-mark-gold.png",
         "note": "Supplied mark included in lower-left product endorsement using built-in image editing; visually inspected."
       }
+    },
+    {
+      "id": "KRAMANITI-FAMILY-01",
+      "brand": "Kramaniti",
+      "revision": 1,
+      "stage": "generated",
+      "title": "Clearer work. A useful place to begin.",
+      "channels": [
+        "linkedin",
+        "instagram"
+      ],
+      "asset_paths": [
+        "work/marketing-presence-2026-10-14/assets/01-kramaniti-family.png"
+      ],
+      "creative_review": {
+        "status": "pending",
+        "evidence": null
+      },
+      "publication_approvals": [],
+      "source": "Month 1 Week 1 founder intro; copy in drafts/content_team/week_01_package.md. Asset from 14 Oct pack.",
+      "parent_logo": {
+        "status": "visually_checked",
+        "source": "website/public/assets/brand/kramaniti-mark-gold.png",
+        "note": "Rendered by work/marketing-presence-2026-10-14/source/render.py pasting the supplied mark; inspected 2026-11-04."
+      }
+    },
+    {
+      "id": "KRAMANITI-STUCK-01",
+      "brand": "Kramaniti",
+      "revision": 1,
+      "stage": "generated",
+      "title": "A missed follow-up is usually a handoff problem.",
+      "channels": [
+        "linkedin",
+        "instagram"
+      ],
+      "asset_paths": [
+        "work/content-2026-11/assets/kramaniti-stuck-followup-handoff-v1.png"
+      ],
+      "creative_review": {
+        "status": "pending",
+        "evidence": null
+      },
+      "publication_approvals": [],
+      "source": "https://www.kramaniti.com/insights/handoff-debt-shows-up-as-ai-drift/",
+      "parent_logo": {
+        "status": "visually_checked",
+        "source": "website/public/assets/brand/kramaniti-mark-gold.png",
+        "note": "Rendered by work/content-2026-11/source/render_week01.py pasting the supplied mark; inspected 2026-11-04."
+      }
     }
   ],
   "publications": [
@@ -201,10 +256,10 @@
       "channel": "website",
       "account_url": "https://www.kramaniti.com/",
       "status": "verified",
-      "url": "https://www.kramaniti.com/spasht/",
+      "url": "https://spasht.kramaniti.com/",
       "title": "Spasht public entry",
       "published_at": null,
-      "observed_at": "2026-10-15",
+      "observed_at": "2026-11-04",
       "evidence": "Direct public HTTPS response, rendered HTML/title or catalogue date; see published_baseline.md.",
       "metrics": null
     },
@@ -214,10 +269,10 @@
       "channel": "website",
       "account_url": "https://www.kramaniti.com/",
       "status": "verified",
-      "url": "https://www.kramaniti.com/kosh/",
+      "url": "https://kosh.kramaniti.com/",
       "title": "Kosh public catalogue",
       "published_at": null,
-      "observed_at": "2026-10-15",
+      "observed_at": "2026-11-04",
       "evidence": "Direct public HTTPS response, rendered HTML/title or catalogue date; see published_baseline.md.",
       "metrics": null
     },
@@ -230,7 +285,7 @@
       "url": "https://www.kramaniti.com/insights/",
       "title": "Insights public listing",
       "published_at": null,
-      "observed_at": "2026-10-15",
+      "observed_at": "2026-11-04",
       "evidence": "Direct public HTTPS response, rendered HTML/title or catalogue date; see published_baseline.md.",
       "metrics": null
     },

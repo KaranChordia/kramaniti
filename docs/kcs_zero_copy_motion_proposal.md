@@ -52,9 +52,9 @@ The video should feel like a CEO-level strategic idea made visible through motio
    - Transition: approved paths merge into one operating line.
 
 4. **Connected growth system**
-   - Role: show strategy, systems, and content working together.
+   - Role: show strategy, systems, and story working together.
    - Visual: three stacked layers connected by vertical handoffs.
-   - Motion: movement begins in strategy, passes through systems, then outputs into content.
+   - Motion: movement begins in strategy, passes through systems, then becomes story.
    - Transition: the layers rotate into a single loop.
 
 5. **Repeatable rhythm**

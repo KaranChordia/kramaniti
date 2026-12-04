@@ -9,6 +9,14 @@ export type ResourceDetail = {
 
 export const RESOURCE_VERSION = "1.1";
 export const resourceDetails: Record<string, ResourceDetail> = {
+  "cinematic-motion-graphics": {
+    outcome: "A short animated video, editable source and a record of the checks performed.",
+    question: "What should viewers understand, and where will they see the video?",
+    requires: ["A concise message and intended platform", "Approved text, source assets and any licensed audio", "Access to animation and video-export tools"],
+    check: "The exported video is legible, correctly timed and formatted; supplied marks remain accurate; claims and asset rights are reviewed.",
+    limit: "The guide does not provide animation software, licensed assets or automatic publishing. Layered 2D motion can suggest depth but is not native 3D.",
+    related: ["premium-ui", "source-checking-skill"],
+  },
   "research-synthesis-agent": {
     outcome:
       "A research brief with evidence you can trace and a decision someone can own.",

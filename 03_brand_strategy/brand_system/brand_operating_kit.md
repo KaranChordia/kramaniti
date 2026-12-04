@@ -2,7 +2,7 @@
 
 **Purpose:** Give the Digital Presence Orchestrator one practical brand kit for Kramaniti's public presence across website, content, campaigns, decks, and assets.
 
-**Key Findings:** [Fact] Kramaniti's public presence must follow the sequence: strategy before tools, systems before scale, content after clarity. [Recommendation] Brand work should be managed as one connected growth system instead of separate design, copy, and content tasks.
+**Key Findings:** [Fact] Kramaniti's public presence must follow the sequence: strategy before tools, systems before scale, story after clarity. [Recommendation] Brand work should be managed as one connected growth system instead of separate design, copy, and content tasks.
 
 **Evidence:** `06_ai_agent_context/system_prompts/master_context.md`, `03_brand_strategy/positioning/brand_identity_guidelines.md`, `03_brand_strategy/positioning/positioning_analysis.md`, `03_brand_strategy/brand_narrative.md`, `04_content_system/content_pillars.md`, and `09_reviews/decisions.md`.
 
@@ -24,7 +24,7 @@ Every digital presence task must pass this sequence:
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 ## 2. Digital Presence Team
 
@@ -87,7 +87,7 @@ The Digital Presence Orchestrator may draft, structure, audit, and recommend. It
 
 Before public-facing output leaves draft status, confirm:
 
-- The work supports Kramaniti's strategy, systems, and content sequence.
+- The work supports Kramaniti's strategy, systems, and story sequence.
 - The language is specific to Kramaniti, not generic AI-agency copy.
 - Claims are labeled or softened.
 - Proof-sensitive material is registered in `09_reviews/proof_register.md`.

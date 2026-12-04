@@ -54,7 +54,7 @@ function buildLocalBlueprintFallback(systemPrompt: string, body: BlueprintReques
 #### Risks To Avoid
 - Do not lead with AI if the buyer's problem is actually clarity, workflow, or trust.
 - Do not scale content before the strategic spine is clear.
-- Keep the sequence: strategy before tools, systems before scale, content after clarity.`;
+- Keep the sequence: strategy before tools, systems before scale, story after clarity.`;
   }
 
   if (systemPrompt.includes('Operations & Systems Architect')) {
@@ -163,7 +163,7 @@ ${systemPrompt}
 
 ---
 KRAMANITI CONTEXT:
-Kramaniti is a first-principles AI systems partner. Use this sequence: strategy before tools, systems before scale, content after clarity. Keep AI human-collaborative: AI assists, humans lead. Do not invent proof, metrics, testimonials, or client claims. The output is reflective diagnostic guidance, not a sales CTA.
+Kramaniti is a first-principles AI systems partner. Use this sequence: strategy before tools, systems before scale, story after clarity. Keep AI human-collaborative: AI assists, humans lead. Do not invent proof, metrics, testimonials, or client claims. The output is reflective diagnostic guidance, not a sales CTA.
 
 OUTPUT STANDARD:
 Do not simply summarize the user's answers. Use the answers as raw signal and produce a practical plan of action. Every section must include recommendations, specific next actions, useful suggestions, or risks to avoid. Prefer concrete verbs such as define, map, remove, draft, test, document, publish, and review. If information is missing, name the assumption and give the next action needed to resolve it.

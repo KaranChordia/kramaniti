@@ -18,7 +18,7 @@ The default sequence is:
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 Kramaniti should communicate that a brand does not need automation everywhere. It needs better thinking, better workflows, and better systems in the right places.
 
@@ -26,7 +26,7 @@ Kramaniti should also communicate that AI adoption is a human-collaborative desi
 
 ## 3. What Kramaniti Does
 
-Kramaniti works across three layers:
+Kramaniti works across three connected layers:
 
 ### Layer 1: Strategy
 
@@ -59,7 +59,7 @@ Possible deliverables:
 - AI Enablement & Adoption guidance
 - Usage documentation, override rules, and human review checkpoints
 
-### Layer 3: Content
+### Layer 3: Story
 
 Outcome: trust and distribution.
 
@@ -88,7 +88,7 @@ Public service architecture should center on:
    - Typical outputs: custom workflows, practical AI tools, CRM/process integrations, internal systems, team handoff documentation, adoption guidance, override rules, and human review checkpoints.
 
 3. Complete Lifecycle Retainer
-   - For brands that want strategy, systems, and content working together continuously.
+   - For brands that want strategy, systems, and story working together continuously.
    - Typical outputs: system maintenance, adoption support, content production, monthly optimization, workflow improvements, brand communication support.
 
 AI Enablement & Adoption should be treated as a capability layer inside the service architecture rather than a replacement for the three public offers. Its purpose is to help teams understand how to use intelligent systems, when to rely on AI, when to override it, and how to bring the ecosystem into daily operations with clarity.

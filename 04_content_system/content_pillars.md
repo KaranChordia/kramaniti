@@ -1,5 +1,7 @@
 # Content Pillars & Distribution System
 
+> **Superseded for social planning (4 Nov 2026, Decision 45).** Use the five recurring series in `month_01_launch_plan.md` §3, derived from `03_brand_strategy/brand_system/collective_identity_and_presence_strategy.md` §7. The examples below are kept as historical ideas only. Several contain client names or numbers ("1/10th the cost", "400%", WeWork/Hyatt case studies, trading framing) that are **not cleared claims** and must not be published without proof-register evidence and permission.
+
 This document outlines the strategic content pillars designed to establish thought leadership, generate inbound leads, and position Karan Chordia as a premium B2B AI consultant.
 
 Current editorial principle: Kramaniti content should not frame full automation as the default aspiration. The strongest point of view is human-collaborative system design: AI should assist, humans should lead, and workflows should define what is automated, assisted, reviewed, or kept human-led.

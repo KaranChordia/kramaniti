@@ -11,7 +11,7 @@ Current positioning note: Kramaniti does not sell blind automation as the defaul
 ```
                       ▲
                       │  [Tier 4: Monthly Retainer]
-                      │  AI-Powered Content Engine (₹1.2L - ₹2.5L/mo)
+                      │  Story & Alignment Partnership (₹1.2L - ₹2.5L/mo)
                       │
                       │  [Tier 3: Premium Build]
                       │  Intelligence System Build (₹3L - ₹6L build)
@@ -69,7 +69,7 @@ Current positioning note: Kramaniti does not sell blind automation as the defaul
 *   **Timeline:** 6 – 8 weeks.
 
 ### Tier 4: AI-Assisted Content & Alignment Retainer (Monthly Retainer)
-*   **Purpose:** Long-term recurring revenue. Karan’s practice acts as an external strategy, systems, and content partner, helping the brand keep its operating systems and communication aligned.
+*   **Purpose:** Long-term recurring revenue. Karan’s practice acts as an external strategy, systems, and story partner, helping the brand keep its operating systems and communication aligned.
 *   **Target Client:** Premium co-working networks, prop-tech platforms, agency partners.
 *   **Scope:**
     *   Ongoing content strategy, video editing direction, and script coaching.

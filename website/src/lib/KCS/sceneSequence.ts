@@ -58,7 +58,7 @@ export const kcsSceneSequence: KcsRenderedScene[] = [
     id: 'connected-layers',
     number: '04',
     kicker: 'The Kramaniti method',
-    headline: 'Strategy, systems, and content start moving together.',
+    headline: 'Strategy, systems, and story start moving together.',
     support:
       'Clarity turns into infrastructure. Infrastructure turns into a more coherent public presence.',
     microCopy: ['Strategy', 'Systems', 'Content'],

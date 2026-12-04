@@ -37,6 +37,10 @@ LinkedIn and Instagram are KC-confirmed primary channels. The rolling proposal l
 
 | Date | Channel | Format | Working Title | Pillar | Campaign | Draft Owner | Proof Status | Approval Status | Publish Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 06 Nov 2026 | Website | Insights Article | The 38% Realization Trap: Why Paving Legacy Workflows Breaks AI ROI | Strategy | Workflow Architecture | Content Director | Governance reviewed | Founder requested | Published | Added to website/src/data/insights.ts |
+| 05 Nov 2026 | Website | Insights Article | The 70% Abandonment Trap: Why Forward-Deployed AI Fails Without an Internal Operating System | Strategy | AI Systems Delivery | Content Director | Governance reviewed | Founder requested | Published | Added to website/src/data/insights.ts |
+| 03 Nov 2026 | Website | Insights Article | The GenAI Divide: Why Workflow Redesign Beats Model Capability | Strategy | Workflow Architecture | Content Director | Governance reviewed | Founder requested | Published | Added to website/src/data/insights.ts |
+| 28 Oct 2026 | Website | Insights Article | The Pilot Trap: Why AI Experiments Fail to Become Operating Systems | Strategy | Operating Infrastructure | Content Director | Governance reviewed | Founder requested | Published | Added to website/src/data/insights.ts |
 | 17 Jul 2026 | Website | Insights Cluster Article | Alignment Turns Scattered Intelligence Into Systems | Strategy | Alignment Route | Content Director | Governance reviewed | Approved | Published | Added to website/src/data/insights.ts |
 | 04 Jul 2026 | Website | Insights Article | Keep the Note Beside the Workflow | Systems | Operating Documentation | Content Director | Governance reviewed | Approved | Published | Added to website/src/data/insights.ts |
 | 03 Jul 2026 | Website | Insights Article | The Multi-Agent Coordination Tax: Why Orchestration Beats Automation | Systems & Risk | Agentic Orchestration | Content Director | Governance reviewed | Approved | Published | Added to website/src/data/insights.ts |

@@ -86,6 +86,37 @@
 .atmosWordOne { top: 18%; left: -2%; }
 .atmosWordTwo { bottom: 22%; right: -2%; animation-delay: -5s; }
 
+.atmosOrb {
+  position: absolute;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 900ms ease, transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.stageVisible .atmosOrb { opacity: 0.76; }
+
+.atmosOrbOne {
+  top: 18%;
+  right: 19%;
+  transform: translate3d(0, 12px, 0) scale(1.12);
+}
+
+.atmosOrbTwo {
+  top: 48%;
+  left: 7%;
+  transform: translate3d(0, -8px, 0) scale(1.48);
+}
+
+.atmosOrbThree {
+  bottom: 12%;
+  right: 9%;
+  transform: translate3d(0, 10px, 0) scale(1.04);
+}
+
+.stageVisible .atmosOrbOne { transform: translate3d(0, 0, 0) scale(1.12); transition-delay: 220ms; }
+.stageVisible .atmosOrbTwo { transform: translate3d(0, 0, 0) scale(1.48); transition-delay: 420ms; }
+.stageVisible .atmosOrbThree { transform: translate3d(0, 0, 0) scale(1.04); transition-delay: 620ms; }
+
 :global(html[data-theme='light']) .atmosWord {
   -webkit-text-stroke: 2px rgba(201, 168, 76, 0.6);
   text-shadow: 0 0 18px rgba(201, 168, 76, 0.2);
@@ -513,7 +544,7 @@
 }
 
 .layerOrb {
-  margin-top: 1px;
+  margin-top: -4px;
 }
 
 .layerContent {
@@ -576,6 +607,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .atmosWord,
+  .atmosOrb,
   .atmosphere::before,
   .atmosphere::after,
   .corePulse,
@@ -626,6 +658,7 @@
   .story { padding: 80px 0; }
 
   .atmosWord,
+  .atmosOrb,
   .atmosphere::before,
   .atmosphere::after,
   .corePulse,
@@ -641,6 +674,14 @@
   .header p { font-size: 15px; }
 
   .orbitVisual { max-width: 280px; }
+
+  .atmosOrbOne { top: 20%; right: 8%; transform: translate3d(0, 8px, 0) scale(0.9); }
+  .atmosOrbTwo { top: 50%; left: 2%; transform: translate3d(0, -6px, 0) scale(1.08); }
+  .atmosOrbThree { bottom: 8%; right: 3%; transform: translate3d(0, 8px, 0) scale(0.84); }
+
+  .stageVisible .atmosOrbOne { transform: translate3d(0, 0, 0) scale(0.9); }
+  .stageVisible .atmosOrbTwo { transform: translate3d(0, 0, 0) scale(1.08); }
+  .stageVisible .atmosOrbThree { transform: translate3d(0, 0, 0) scale(0.84); }
 
   .ringLabel { font-size: 9px; }
 

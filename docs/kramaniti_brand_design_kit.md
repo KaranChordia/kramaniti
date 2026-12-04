@@ -192,7 +192,7 @@ Include this CSS module block to implement the flow lines system on secondary pa
 Every piece of copy must be framed in accordance with Kramaniti's core sequence:
 1.  **Strategy before tools**: Diagnose the workflow before deploying software.
 2.  **Systems before scale**: Establish reliable internal processes before buying traffic.
-3.  **Content after clarity**: Polish public messaging only after operational clarity is achieved.
+3.  **Story after clarity**: Shape the public narrative only after operational clarity is achieved.
 
 ### 5.2 Voice Attributes
 *   **Direct & Unhedged**: Avoid empty fluff and conditional modifiers. Ground copy in direct verbs.

@@ -102,6 +102,19 @@ export function sortLibraryItems<T extends Pick<LibraryItem, 'id' | 'created' | 
 
 export const libraryItems: LibraryItem[] = [
   {
+    id: 'cinematic-motion-graphics',
+    category: 'Workflow design',
+    kind: 'Skill',
+    title: 'Make a short cinematic motion graphic',
+    summary: 'Turn one idea into a short animated visual, with an editable source and a video you can review.',
+    useWhen: 'You want to turn a short message into a visual for a social post, presentation or title sequence.',
+    includes: ['Creative brief', 'Motion sequence', 'Export checks', 'Human review'],
+    format: 'Markdown',
+    download: '/kosh/cinematic-motion-graphics.md',
+    status: 'Starter template',
+    created: '2026-11-24',
+  },
+  {
     id: 'research-synthesis-agent',
     category: 'Research & evidence',
     kind: 'Agent',

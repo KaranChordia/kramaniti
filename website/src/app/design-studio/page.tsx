@@ -76,7 +76,7 @@ export default function SceneBuilderPage() {
     `Reference scene: ${currentScene ? `${currentScene.title} (${currentScene.template})` : 'None (Empty Canvas)'}`,
     '',
     'Work inside website/src/data/scenes.ts and the existing design-studio templates.',
-    'Keep the positioning business-first: strategy before tools, systems before scale, content after clarity.',
+    'Keep the positioning business-first: strategy before tools, systems before scale, story after clarity.',
     'Avoid invented claims, client names, testimonials, or unsupported metrics.',
     'After editing scenes, run npm run lint, npx tsc --noEmit, npm run build, then preview /design-studio.',
   ].join('\n');

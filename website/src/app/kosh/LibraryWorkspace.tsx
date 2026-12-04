@@ -59,7 +59,7 @@ export function LibraryWorkspace() {
       .catch(() => {
         if (alive) {
           setLoading(false);
-          setMessage("Could not load your session. Please sign in again.");
+          setMessage("Could not load your session. Sign in again.");
         }
       });
     const {
@@ -96,24 +96,24 @@ export function LibraryWorkspace() {
           if (!alive) return;
           if (profile.error || !profile.data)
             setMessage(
-              "Your profile could not be loaded. Reload before editing saved context.",
+              "Profile unavailable. Reload before editing context.",
             );
           else {
             setContext(parseKoshContext(profile.data.context));
             setProfileReady(true);
           }
           if (saved.error)
-            setMessage("Your favourites could not be loaded. Please reload.");
+            setMessage("Favourites unavailable. Reload to try again.");
           else setBookmarks((saved.data ?? []).map((row) => row.template_id));
           if (drafts.error)
             setCopyMessage(
-              "Saved working copies are unavailable in this environment. Originals and downloads are still available.",
+              "Saved copies are unavailable here. Originals and downloads remain available.",
             );
           else setCopies(drafts.data ?? []);
         })
         .catch(() => {
           if (alive)
-            setMessage("Could not connect to your library. Please reload.");
+            setMessage("Could not connect to your library. Reload to try again.");
         });
     return () => {
       alive = false;
@@ -137,10 +137,10 @@ export function LibraryWorkspace() {
         .single();
       if (error || !data)
         throw new Error(
-          "Context could not be saved. Your edits are still here.",
+          "Context could not be saved. Your edits remain here.",
         );
       setMessage(
-        "Context saved privately. You choose when and where it is used.",
+        "Context saved privately.",
       );
     } catch (error) {
       setMessage(
@@ -168,15 +168,15 @@ export function LibraryWorkspace() {
     <main className={styles.page} data-disable-global-shockwave="true">
       <header className={styles.resourceHero}>
         <p className={styles.eyebrow}>My Kosh</p>
-        <h1>{user ? "Your saved work and context." : "Make Kosh yours."}</h1>
+        <h1>{user ? "Your Kosh" : "Make Kosh yours."}</h1>
         <p>
           {user
-            ? "Keep templates you return to, continue private working copies, and set the context you choose to use."
-            : "Sign in to save templates, keep private working copies and provide context when you choose to adapt a resource."}
+            ? "Save templates, working copies and context."
+            : "Sign in to save templates, working copies and context."}
         </p>
         {!user && (
           <Link className={styles.textLink} href="/kosh#catalogue">
-          Explore without an account <ArrowUpRight size={15} aria-hidden="true" />
+          Browse without an account <ArrowUpRight size={15} aria-hidden="true" />
           </Link>
         )}
       </header>
@@ -211,8 +211,7 @@ export function LibraryWorkspace() {
                 </div>
               ) : (
                 <p>
-                  No favourites yet. Open a resource and choose “Save to
-                  favourites.”
+                  No favourites yet. Save a resource to see it here.
                 </p>
               )}
               <h2 style={{ marginTop: 50 }}>Your working copies</h2>
@@ -220,8 +219,7 @@ export function LibraryWorkspace() {
                 <p role="status">{copyMessage}</p>
               ) : !copies.length ? (
                 <p>
-                  No saved copies yet. Edit a resource and save it privately to
-                  return to it here.
+                  No saved copies yet. Save an edited resource to return to it here.
                 </p>
               ) : (
                 <ul className={styles.copyList}>
@@ -243,12 +241,8 @@ export function LibraryWorkspace() {
           )}
           {view === "Context" && (
             <section className={styles.workbench}>
-              <h2>The context you choose.</h2>
-              <p>
-                Personal and professional profiles stay separate. A saved
-                profile is sent to Groq only when you explicitly choose it for
-                an adaptation.
-              </p>
+              <h2>Your context</h2>
+              <p>Personal and professional profiles stay separate and are used only when you choose them.</p>
               <form className={styles.form} onSubmit={saveContext}>
                 <label>
                   Personal context

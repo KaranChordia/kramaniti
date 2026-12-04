@@ -36,7 +36,7 @@ Before changing framework behavior, read the local Next.js docs in `node_modules
 
 - The first impression must explain the business value in simple language.
 - Do not lead with technical jargon such as LLMs, RAG, prompt engineering, APIs, agents, or agentic systems.
-- Use the public narrative: strategy before tools, systems before scale, content after clarity.
+- Use the public narrative: strategy before tools, systems before scale, story after clarity.
 - Primary CTA should point to the AI workflow audit or contact section unless a verified booking system is wired.
 - Secondary CTA should help visitors understand the method.
 

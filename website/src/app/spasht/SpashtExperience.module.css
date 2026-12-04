@@ -8,7 +8,7 @@
  --spasht-pane:#fff; --spasht-pane-soft:#f4f5ef; --spasht-row:#f8f9f5; --spasht-row-strong:#eef1e9;
  --spasht-card-sheen:none; --spasht-card-hover-sheen:none; --spasht-hero-sheen:none; --spasht-hero-fill:#fff;
  --spasht-shell-sheen:none; --spasht-shell-shadow:none; --spasht-control-shadow:none; --spasht-button-shadow:none; --spasht-primary-shadow:none; --spasht-card-shadow:0 8px 25px #2635280a;
- padding:0; background:#f6f5f0; height:100dvh; color:var(--spasht-text); font-family:Arial,Helvetica,sans-serif;
+ padding:0; background:#f6f5f0; height:100dvh; color:var(--spasht-text); font-family:var(--font-comfortaa),system-ui,-apple-system,sans-serif;
 }
 .experience :global(.spasht-shell) { display:grid; grid-template-columns:218px minmax(0,1fr); grid-template-rows:minmax(0,1fr); height:100%; border:0; border-radius:0; background:transparent; box-shadow:none; overflow:hidden; }
 .experience :global(.spasht-rail) { display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; gap:12px; padding:28px 18px; border:0; border-right:1px solid #d8ddd3; background:#edf0e7; backdrop-filter:none; box-shadow:none; min-width:0; }

@@ -458,15 +458,14 @@ export function ResourceWorkbench({
       <p className={styles.eyebrow}>Your working copy</p>
       <h2 id="workbench-heading">Make it fit the work.</h2>
       <p>
-        Edit the original yourself, or sign in to adapt it with your context.
-        The canonical resource stays unchanged.
+        Edit the original or sign in to adapt it. The canonical resource stays unchanged.
       </p>
       {loading ? (
         <p role="status">Checking your account…</p>
       ) : !user ? (
         focused ? (
           <details>
-            <summary>Sign in for private copies and adaptation</summary>
+            <summary>Sign in to save and adapt</summary>
             <KoshAuth />
           </details>
         ) : (
@@ -503,28 +502,24 @@ export function ResourceWorkbench({
                 maxLength={4000}
                 disabled={busy}
                 onChange={(e) => setContext(e.target.value)}
-                placeholder="Include your goal, approved inputs, constraints and the person who reviews the result."
+                placeholder="Goal, approved inputs, constraints and reviewer."
               />
             </label>
           ) : (
             <>
               <p className={styles.notice}>
                 {selectedContext ||
-                  "This saved profile is empty. Choose context for this resource or add a profile in Settings."}
+                  "This profile is empty. Choose resource context or add one in Settings."}
               </p>
               <Link href="/kosh/workspace">Manage saved context <ArrowRight size={15} aria-hidden="true" /></Link>
             </>
           )}
           <p className={styles.caption}>
-            Only the context shown here and the working template are sent to
-            Groq when you request an adaptation. Context entered here is not
-            saved as a profile. Up to 10 attempts per day, resetting at 00:00
-            UTC; failed attempts also count.
+            Only the selected context and working template are sent when you request an adaptation. This context is not saved as a profile. Up to 10 attempts per day; failed attempts count.
           </p>
           {dirty && (
             <p className={styles.caption}>
-              Save or download your current edits before generating another
-              draft.
+              Save or download your edits before generating another draft.
             </p>
           )}
           <div className={styles.actions}>

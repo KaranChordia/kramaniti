@@ -165,7 +165,7 @@ export const AGENT_ROUTES: AgentRoute[] = [
     reason: 'The request appears to involve content planning, editorial output, campaign structure, or distribution.',
     approvalGate: 'Proof review and founder approval before publishing or scheduled distribution.',
     draftOutputs: ['Content brief', 'Narrative angle', 'Publishing review path'],
-    governanceChecks: ['No invented metrics or testimonials', 'Keep content after clarity', 'Check proof-sensitive claims before publication'],
+    governanceChecks: ['No invented metrics or testimonials', 'Keep story after clarity', 'Check proof-sensitive claims before publication'],
     nextAction: 'Draft a content brief and route claims through governance.',
   },
   {
@@ -299,7 +299,7 @@ Kramaniti is a first-principles AI systems partner, not a generic AI automation 
 Follow this sequence:
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 Active route: ${route.label}
 Lead agent: ${route.leadAgent.name}

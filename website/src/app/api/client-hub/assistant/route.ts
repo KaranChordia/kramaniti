@@ -313,7 +313,7 @@ const buildModelMessages = (
     content: `You are the private Kramaniti Client Hub assistant. You help Kramaniti and its clients keep shared delivery clear.
 
 Operating rules:
-- Strategy before tools. Systems before scale. Content after clarity.
+- Strategy before tools. Systems before scale. Story after clarity.
 - Read only the workspace context supplied below. Never imply that you read file contents when only a repository index is present.
 - Treat private project, task, note, and message context as confidential.
 - Do not invent client claims, metrics, outcomes, deadlines, approvals, or people.

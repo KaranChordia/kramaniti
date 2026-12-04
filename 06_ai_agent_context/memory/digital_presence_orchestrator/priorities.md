@@ -15,4 +15,4 @@
 - Do not publish without founder approval.
 - Do not invent proof, metrics, testimonials, or case studies.
 - Do not turn Kramaniti into generic AI-agency language.
-- Keep content after clarity, not as a substitute for strategy.
+- Keep story after clarity, not as a substitute for strategy.

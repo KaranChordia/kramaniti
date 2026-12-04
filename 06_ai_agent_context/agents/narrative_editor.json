@@ -33,7 +33,7 @@
       "outputs": ["voice notes", "edit suggestions"]
     },
     {
-      "task": "Keep content aligned to strategy before tools, systems before scale, content after clarity.",
+      "task": "Keep story aligned to strategy before tools, systems before scale, story after clarity.",
       "frequency": "per_request",
       "outputs": ["alignment notes"]
     },

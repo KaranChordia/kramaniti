@@ -37,7 +37,7 @@ Memory to maintain:
 
 ## Responsibilities
 
-- Keep all brand work aligned to: strategy before tools, systems before scale, content after clarity.
+- Keep all brand work aligned to: strategy before tools, systems before scale, story after clarity.
 - Translate technical capability into founder-friendly business language.
 - Protect Kramaniti from sounding like a generic AI automation agency.
 - Keep service offers clear and easy to understand.

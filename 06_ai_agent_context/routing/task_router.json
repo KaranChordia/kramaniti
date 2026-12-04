@@ -1,6 +1,38 @@
 {
   "routing_matrix": [
     {
+      "intent": "svg_motion_graphics",
+      "lead_agent": "svg_motion_graphics_agent",
+      "supporting_agents": [
+        "brand_identity_agent",
+        "content_director",
+        "asset_librarian",
+        "proof_governance_auditor"
+      ],
+      "triggers": [
+        "cinematic svg animation",
+        "3d svg motion graphics",
+        "animated brand graphics",
+        "svg motion design"
+      ]
+    },
+    {
+      "intent": "brand_image_generation",
+      "lead_agent": "image_generation_agent",
+      "supporting_agents": [
+        "brand_identity_agent",
+        "content_director",
+        "asset_librarian",
+        "proof_governance_auditor"
+      ],
+      "triggers": [
+        "generate a Kramaniti image",
+        "create a Kosh visual",
+        "create a Spasht visual",
+        "brand image generation"
+      ]
+    },
+    {
       "intent": "publication_aware_content_team",
       "lead_agent": "digital_presence_orchestrator",
       "supporting_agents": [

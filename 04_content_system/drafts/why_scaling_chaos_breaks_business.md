@@ -28,7 +28,7 @@ Scale requires stable infrastructure. A robust business architecture isn't built
 
 If you try to scale before your internal systems are rock solid, the friction will compound, and your customer experience will fracture.
 
-### Content After Clarity
+### Story After Clarity
 
 Only when your strategy is defined and your systems are operating smoothly should you turn your attention to the megaphone. 
 

@@ -7,7 +7,7 @@ We connect strategy, operational infrastructure, and cinematic content into one 
 Our Default Narrative Sequence:
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 AI should assist. Humans should lead. Kramaniti does not default to full automation; it designs workflows where automation, AI assistance, and human judgment each have a clear role.
 
@@ -19,7 +19,7 @@ Most brands do not have an AI problem. They have a workflow alignment problem. O
 - **Disconnected Presence**: Content keeps moving, but the message no longer reflects how the business actually creates value.
 
 ## 3. The 3-Layer Method
-Kramaniti aligns three connected layers so every system, tool, and piece of communication is tied back to how the business actually creates value.
+Kramaniti aligns three connected layers—strategy, systems, and story—so every tool and piece of communication is tied back to how the business actually creates value.
 - **Operations (Layer 1)**: Understand how the business actually works: workflows, handoffs, bottlenecks, decisions, people, and priorities.
 - **Intelligence (Layer 2)**: Design practical systems, AI support, internal tools, documentation, and decision loops around the work that matters.
 - **Presence (Layer 3)**: Translate the brand’s internal clarity into content, narrative, and communication that accurately reflects its value.

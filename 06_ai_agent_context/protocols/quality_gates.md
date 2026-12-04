@@ -3,7 +3,7 @@
 Before an agent considers a task "Done" and hands it off or presents it for human review, the work must pass these quality gates.
 
 ## 1. The Strategy Gate
-- [ ] Does this align with "Strategy before tools, systems before scale, content after clarity"?
+- [ ] Does this align with "Strategy before tools, systems before scale, story after clarity"?
 - [ ] Is it consistent with the latest files in `03_brand_strategy/`?
 
 ## 2. The Voice Gate

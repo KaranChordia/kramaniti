@@ -29,7 +29,7 @@ The default narrative sequence is:
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 Kramaniti finds where work gets stuck, fixes the workflow that matters most, uses AI where it genuinely helps, and keeps people in control. Communication comes from the resulting clarity.
 

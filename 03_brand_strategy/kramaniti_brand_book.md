@@ -65,7 +65,7 @@ LEDE: The book moves from business meaning to repeatable execution.
 <!-- layout: divider | theme: dark | section: 01 -->
 ## Foundation
 KICKER: 01 / WHAT KRAMANITI MEANS
-LEDE: Strategy before tools. Systems before scale. Content after clarity.
+LEDE: Strategy before tools. Systems before scale. Story after clarity.
 NOTE: Brand meaning begins with the way the business works, not with decoration.
 
 ---
@@ -173,7 +173,7 @@ Understand the business, map the workflow, and define the problem before choosin
 ### 02 / Systems before scale
 Create repeatable processes, ownership, and review rules before expanding output or reach.
 
-### 03 / Content after clarity
+### 03 / Story after clarity
 Translate genuine operating value into useful communication, founder narrative, and cinematic content.
 
 ### Public-language note
@@ -1261,7 +1261,7 @@ KICKER: BEFORE AN ASSET LEAVES DRAFT
 LEDE: The final check is strategic, verbal, visual, technical, and evidentiary.
 
 ### Strategy
-Does the work follow strategy before tools, systems before scale, and content after clarity?
+Does the work follow strategy before tools, systems before scale, and story after clarity?
 
 ### Voice
 Is it specific, business-first, useful, and free of generic AI-agency language?
@@ -1314,7 +1314,7 @@ LEDE: Use this page as the final check before creating a new branded asset.
 First-principles AI systems partner.
 
 ### Sequence
-Strategy before tools. Systems before scale. Content after clarity.
+Strategy before tools. Systems before scale. Story after clarity.
 
 ### Promise
 Simplify how your business works, uses AI, and communicates.

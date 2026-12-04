@@ -66,8 +66,8 @@ export function TemplateGuide() {
       <div className={styles.heading}>
         <div>
           <p className={styles.eyebrow}>Kosh Assistant</p>
-          <h2 id={`${id}-heading`}>Tell me what you’re trying to do.</h2>
-          <p>I’ll help you choose a template and a useful place to start.</p>
+          <h2 id={`${id}-heading`}>What are you trying to do?</h2>
+          <p>Find a useful template to start with.</p>
         </div>
       </div>
       <div id={`${id}-assistant`}>
@@ -77,7 +77,7 @@ export function TemplateGuide() {
             <div className={styles.answer}>
               <span>Kosh Assistant</span>
               <p>{turn.answer.reply}</p>
-              {turn.answer.mode === "catalogue" && <p className={styles.fallback}>Catalogue suggestions · conversational guidance is unavailable right now.</p>}
+              {turn.answer.mode === "catalogue" && <p className={styles.fallback}>Showing catalogue suggestions.</p>}
               <ol className={styles.recommendations}>
                 {turn.answer.recommendations.map(({ id: templateId, reason }, order) => {
                   const item = libraryItems.find((entry) => entry.id === templateId);
@@ -96,7 +96,7 @@ export function TemplateGuide() {
           </div>)}
         </div>}
         <div ref={result} tabIndex={-1} className={styles.result} role="status" aria-live="polite" aria-atomic="true">
-          {pending ? "Finding a useful starting point…" : latest ? `${latest.reply} ${latest.recommendations.length} template suggestions available above.` : ""}
+          {pending ? "Finding a starting point…" : latest ? `${latest.reply} Suggestions are above.` : ""}
         </div>
         {pending && <p className={styles.loading}><LoaderCircle size={16} aria-hidden="true" />Finding a useful starting point…</p>}
         {error && <p role="alert" className={styles.error}>{error}</p>}
@@ -115,7 +115,7 @@ export function TemplateGuide() {
           </div>
         </> : <p className={styles.limit}>Ready for a different task? Start a new conversation, or open a suggested template.</p>}
         <div className={styles.bottom}>
-          <p>Your messages are sent to our AI provider to suggest public templates. Avoid private or sensitive details. This conversation stays in this tab while you browse Kosh and clears on refresh.</p>
+          <p>Messages go to our AI provider. Avoid private or sensitive details. This conversation clears on refresh.</p>
           {turns.length > 0 && <button type="button" className={styles.quiet} disabled={Boolean(pending)} onClick={reset}>Start over</button>}
         </div>
       </div>

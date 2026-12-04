@@ -90,7 +90,7 @@ The website has been refined around the foundation document's central positionin
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 The primary conversion path is "Book an AI Workflow Audit." All major homepage CTAs point to the contact/audit section rather than assuming a live Calendly or backend webhook.
 
@@ -134,7 +134,7 @@ Updated homepage:
 
 - Hero: Rewritten with the approved headline, foundation-document subheading, primary audit CTA, and secondary method CTA.
 - Problem: Added a new section replacing the client marquee. It explains that most brands have a workflow clarity problem, not an AI problem.
-- Method: Reframed the old story/lifecycle section around Strategy, Systems, and Content.
+- Method: Reframed the old story/lifecycle section around Strategy, Systems, and Story.
 - Services: Rebuilt the offer cards around Foundation Strategy, Systems Engineering, and Complete Lifecycle Retainer. Public pricing remains removed. AI Enablement & Adoption now appears as a supporting layer beneath the three-card architecture, not as a fourth primary card.
 - How It Works: Rewrote the old pipeline section into a six-step process: Diagnose, Design, Build, Train, Communicate, Improve. The adoption step now clarifies usage, edge cases, override points, handoffs, and human-led review.
 - Credibility: Removed from the homepage in the later selected-work cleanup. Public proof should now be handled through dedicated Work pages and approved assets, not a homepage Proof section.
@@ -369,7 +369,7 @@ Related files:
 - A server route at `/api/clarity-engine/chat` for Groq-backed streaming when `GROQ_API_KEY` is configured.
 - A local fallback synthesis path so the interaction still works when the server route is unavailable.
 
-[Constraint] The tool must preserve the Kramaniti operating sequence: strategy before tools, systems before scale, and content after clarity. It should not lead with technical language, generic AI agency claims, fake metrics, client logos, testimonials, or unsupported proof.
+[Constraint] The tool must preserve the Kramaniti operating sequence: strategy before tools, systems before scale, and story after clarity. It should not lead with technical language, generic AI agency claims, fake metrics, client logos, testimonials, or unsupported proof.
 
 Related files:
 
@@ -514,7 +514,7 @@ Related files:
 
 [Fact] The opening film now:
 
-- Builds Strategy, Systems, and Content one at a time as three close, concentric square signal layers with sharp, deliberately disconnected corners around one shared focal point.
+- Builds Strategy, Systems, and Story one at a time as three close, concentric square signal layers with sharp, deliberately disconnected corners around one shared focal point.
 - Uses the approved Obsidian, Graphite, Burnished Gold, Ice White, and Silver Mist palette with Outfit and JetBrains Mono.
 - Reveals the Kramaniti mark without a surrounding container, then resolves into the line "One connected growth system" before the standard homepage appears.
 - Includes a visible skip control and a shortened static resolution for visitors who prefer reduced motion.

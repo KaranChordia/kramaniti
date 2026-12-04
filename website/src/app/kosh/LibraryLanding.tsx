@@ -24,8 +24,8 @@ export function LibraryLanding({
         aria-labelledby="catalogue-heading"
       >
         <div className={discovery.catalogueHeading}>
-          <p className={discovery.eyebrow}>Browse the collection</p>
-          <h2 id="catalogue-heading">Templates for clearer decisions, better handoffs and useful systems.</h2>
+          <p className={discovery.eyebrow}>Library</p>
+          <h2 id="catalogue-heading">Clear templates for better systems.</h2>
         </div>
         <ResourceCatalogue
           key={`${initialQuery}:${initialSort}`}

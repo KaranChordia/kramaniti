@@ -1,5 +1,22 @@
 # Rolling content plan and production queue
 
+## Current: Month 1, "The follow-up that never happened" (approved plan, 4 Nov 2026)
+
+KC approved `month_01_launch_plan.md` on 4 Nov 2026 (Decision 45). Working direction: KC personal LinkedIn as the main voice, with the Kramaniti page resharing; one Kramaniti Instagram account; 3 posts a week (Mon Kramaniti/founder · Wed Kosh · Fri Spasht/founder, order adjusted in Week 1 so it moves from introduction to problem to pattern). Week numbers are relative; no dates or publication approval are implied. Account URLs remain unknown.
+
+| Wk | Mon | Wed | Fri |
+|---|---|---|---|
+| 1 | KRAMANITI-FAMILY-01 · founder intro (existing family graphic) | KRAMANITI-STUCK-01 · missed follow-up = handoff problem (new card) | KOSH-CONTEXT-01 · rev 3 caption (existing image) |
+| 2 | Founder POV: conditional founder review (from Insights) | Kosh pattern: write decisions down where the work happens | SPASHT-QUESTION-01 (existing image) |
+| 3 | Human review point: when a customer chat goes to a person (Kosh) | KOSH-USE-01 invoice carousel (copy exists; images not generated) | Behind the build: cinematic work → systems (text, no client names) |
+| 4 | KRAMANITI-ROUTE-01: Kosh or Spasht, where to start | Kosh pattern: that week's newest resource | Month 1 reflection from real comments only, otherwise one design decision → workflow audit CTA |
+
+Week 1 package (ready for KC review): `drafts/content_team/week_01_package.md`. KOSH-INTRO-01, SPASHT-INTRO-01, KOSH-FOLLOW-01 and SPASHT-FOLLOW-01 are parked: the family post replaces separate introductions, and those four images would need the parent logo added before any use.
+
+---
+
+## History: 15 October 2026 proposal (superseded by the Month 1 plan above)
+
 Status: proposed, conditional on LinkedIn/Instagram inventory. No dated posting schedule or publication approval. Primary channels confirmed by KC: LinkedIn and Instagram. Content Director owns planning; Orchestrator owns integration.
 
 ## Ready assets: resolve publication first

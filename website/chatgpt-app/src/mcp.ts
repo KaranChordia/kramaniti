@@ -172,7 +172,7 @@ function buildOperatingMap(input: {
   return {
     mode: "operating_map",
     title: `Build the operating map for ${goal}.`,
-    summary: `Kramaniti would treat ${clarityGap} as the lead problem. The practical outcome is ${desiredOutcome}, with strategy, systems, and content sequenced in that order.`,
+    summary: `Kramaniti would treat ${clarityGap} as the lead problem. The practical outcome is ${desiredOutcome}, with strategy, systems, and story sequenced in that order.`,
     memoryBoundary:
       "This map uses only confirmed or conversation-provided context. It should not be treated as a permanent profile or a substitute for user approval.",
     contextSignals: asItems(
@@ -221,7 +221,7 @@ function buildOperatingMap(input: {
     guardrails: [
       "Strategy before tools.",
       "Systems before scale.",
-      "Content after clarity.",
+      "Story after clarity.",
       "No unsupported proof or automation-first promise.",
     ],
   };
@@ -310,7 +310,7 @@ export function createKramanitiMcpServer(): McpServer {
     {
       title: "Create Operating Map",
       description:
-        "Create a Kramaniti operating map from confirmed context: strategy before tools, systems before scale, and content after clarity. Use after the user confirms the goal or context.",
+      "Create a Kramaniti operating map from confirmed context: strategy before tools, systems before scale, and story after clarity. Use after the user confirms the goal or context.",
       inputSchema: {
         statedGoal: z.string().describe("The confirmed goal, project, decision, or workflow to map."),
         confirmedContext: z

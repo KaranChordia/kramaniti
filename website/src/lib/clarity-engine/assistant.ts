@@ -276,7 +276,7 @@ export const buildFallbackResponse = (input: {
         'Use communication to show the problem, the work, and what became clearer.',
         'Keep public claims grounded in what the workflow can actually deliver.',
       ],
-      signalTrail: ['Strategy before tools', 'Systems before scale', 'Content after clarity'],
+      signalTrail: ['Strategy before tools', 'Systems before scale', 'Story after clarity'],
       focusTags: ['clarity', 'workflow', 'communication'],
       source: 'local',
     };
@@ -332,7 +332,7 @@ Kramaniti diagnostic sequence:
 3. Systems before scale: map how the work happens today, from first signal to delivered outcome.
 4. Friction before automation: identify the delay, repeated manual work, or decision confusion.
 5. Human-led, AI-assisted: separate human judgment from AI support.
-6. Content after clarity: define the trust, proof, or presence the work should create.
+6. Story after clarity: define the trust, proof, or presence the work should create.
 
 Question arc and allowed keys:
 - phase1_clarity_goal: What are you trying to build, improve, or make clearer?
@@ -346,7 +346,7 @@ Question arc and allowed keys:
 Voice rules:
 - USE EXTREMELY SIMPLE, PLAIN ENGLISH. No jargon, no complex startup terminology. Speak like a clear, practical partner.
 - business-first, precise, no hype.
-- strategy before tools, systems before scale, content after clarity.
+- strategy before tools, systems before scale, story after clarity.
 - Sound like Kramaniti's thinking, not a sales pitch.
 
 Behavior rules:

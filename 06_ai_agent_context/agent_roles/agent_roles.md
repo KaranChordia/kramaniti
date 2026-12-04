@@ -6,7 +6,7 @@ This file replaces the earlier generic roster with a company-style model aligned
 
 1. Strategy before tools.
 2. Systems before scale.
-3. Content after clarity.
+3. Story after clarity.
 
 ## Primary Roster
 
