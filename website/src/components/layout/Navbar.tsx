@@ -50,6 +50,7 @@ export function Navbar({ isVisible = true }: NavbarProps) {
               <Link href="/library" className={styles.navLink}>Kosh</Link>
               <Link href="/work" className={styles.navLink}>Work</Link>
               <Link href="/insights" className={styles.navLink}>Insights</Link>
+              <Link href="/about" className={styles.navLink}>About</Link>
             </nav>
 
             <div className={styles.actions}>
@@ -94,6 +95,7 @@ export function Navbar({ isVisible = true }: NavbarProps) {
             <Link href="/library" className={styles.mobileLink} onClick={closeMobileMenu}>Kosh</Link>
             <Link href="/work" className={styles.mobileLink} onClick={closeMobileMenu}>Work</Link>
             <Link href="/insights" className={styles.mobileLink} onClick={closeMobileMenu}>Insights</Link>
+            <Link href="/about" className={styles.mobileLink} onClick={closeMobileMenu}>About</Link>
             <div className={styles.mobileAuditAction}>
               <Button variant="primary" onClick={() => {
                 closeMobileMenu();

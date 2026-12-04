@@ -942,3 +942,16 @@ This log registers the major strategic and structural decisions made during the 
 * **Open question:** Connect the Create intake to a scoped, server-side package-generation endpoint only after model, account, context, quota and disclosure decisions are approved.
 
 * **2026-10-04 browsing update:** [Fact] KC requested sorting and category filters in Library and a persistent resource guide while scrolling. This supersedes Decision 36's removal of format filters, while preserving the three-page navigation and gallery. Local implementation starts from fetched `origin/main` at `da2986e`, including all 16 resources and plain-language type labels. Controls combine search, format, task category and title/category sorting. KC previewed the result and explicitly authorized commit and deployment on 2026-10-04.
+
+### Decision 37: Introduce About Kramaniti as the company and founder narrative
+
+* **Date:** 2026-10-04
+* **Status:** [Fact] Founder-authorized local implementation; publication pending review.
+* **Decision:** Create `/about` around why Kramaniti exists, its strategy/systems/content sequence, Karan's founder story, accountability, working principles and inspectable work/resources. Redirect `/founder` to the founder section of About and update public navigation and sitemap.
+* **Source:** KC approved the About recommendation and requested creative communication with premium UI and UX.
+* **Rationale:** Connect the company story to accountable delivery without duplicating the homepage or maintaining overlapping founder/about pages.
+* **Guardrails:** Existing portrait and bounded founder background only; no invented outcomes or unverified collaborator roles. Interactive method uses an explicitly illustrative example. No new service promises, pricing or external integrations.
+* **Affected files:** `website/src/app/about/`, founder route, public navigation/footer, FounderPreview and sitemap.
+* **Open questions:** KC's visual review and publication approval.
+
+* **2026-10-04 homepage refinement:** [Fact] KC requested removing the homepage founder section now that About contains the founder story. Remove `FounderPreview` from the homepage sequence, letting Kosh lead directly into the workflow-audit section. This supersedes the earlier homepage founder-preview requirement; About remains accessible through navigation and footer.

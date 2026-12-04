@@ -50,7 +50,7 @@ export function Footer() {
               <div className={styles.legalLinks}>
                 <Link href="/work" className={styles.legalLink}>Work</Link>
                 <span className={styles.separator}>•</span>
-                <Link href="/founder" className={styles.legalLink}>Founder</Link>
+                <Link href="/about" className={styles.legalLink}>About</Link>
                 <span className={styles.separator}>•</span>
                 <Link href="/insights" className={styles.legalLink}>Insights</Link>
                 <span className={styles.separator}>•</span>
