@@ -8,10 +8,10 @@ import { AnimatedHeading } from '../ui/AnimatedHeading';
 import { KOSH_URL, SPASHT_URL } from '@/lib/seo';
 
 const KOSH_SHELF = [
-  { type: 'Agent', title: 'Research & synthesis' },
-  { type: 'Skill', title: 'Workflow diagnostic' },
-  { type: 'Plugin guide', title: 'Evaluate before connecting' },
-  { type: 'Governance', title: 'Human review gate' },
+  { type: 'Agent', title: 'Research & synthesis', detail: 'Compare sources, flag conflicting claims and collect the evidence for review.' },
+  { type: 'Skill', title: 'Workflow diagnostic', detail: 'Trace a request from intake to delivery and identify the handoff that slows it down.' },
+  { type: 'Plugin guide', title: 'Evaluate before connecting', detail: 'Check what the integration can read, what it can change and how to revoke access.' },
+  { type: 'Governance', title: 'Human review gate', detail: 'Choose who reviews the draft and what needs approval before it goes out.' },
 ];
 
 const ECOSYSTEM_SURFACES = [
@@ -75,25 +75,31 @@ export function KoshPreview() {
           </div>
         </div>
 
-        <div className={styles.libraryObject} aria-label="A preview of the Kramaniti Kosh library">
+        <div data-library className={styles.libraryStage}>
+        <div className={styles.libraryObject} role="group" aria-label="A preview of the Kramaniti Kosh library">
           <div className={styles.objectHeader}>
+            <span data-seal className={styles.seal} aria-hidden="true" />
             <span>Kramaniti Kosh</span>
             <span>Working library · 25+ patterns</span>
           </div>
           <div className={styles.shelf}>
             {KOSH_SHELF.map((item, index) => (
-              <div className={styles.shelfItem} key={item.type}>
+              <details key={item.type} name="kosh-samples">
+                <summary className={styles.shelfItem}>
                 <span className={styles.index}>0{index + 1}</span>
                 <span className={styles.itemTitle}>{item.title}</span>
                 <span className={styles.itemType}>{item.type}</span>
-              </div>
+                </summary>
+                <p>{item.detail}</p>
+              </details>
             ))}
           </div>
-          <p className={styles.objectNote}>Built to be useful before it is impressive.</p>
+          <p className={styles.objectNote}>Select a pattern to see how it works.</p>
+        </div>
         </div>
       </div>
 
-      <div className={styles.flywheelContainer}>
+      <div data-bridge className={styles.flywheelContainer}>
         <div className={styles.flywheelHeader}>
           <span className="micro-label">Services-to-Software Flywheel</span>
           <p className={styles.flywheelLead}>

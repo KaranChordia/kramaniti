@@ -33,6 +33,7 @@ export function Navbar({ isVisible = true }: NavbarProps) {
     <>
       <div className={`${styles.navWrapper} ${isVisible ? styles.visible : styles.hidden}`}>
         <header className={`glass-border-layer ${styles.header}`}>
+          <span className={styles.readingLine} aria-hidden="true" />
           <div className={styles.container}>
             <Link href="/" className={styles.logoGroup} style={{ textDecoration: 'none' }} onClick={closeMobileMenu}>
               <Image

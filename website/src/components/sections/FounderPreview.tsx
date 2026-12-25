@@ -11,18 +11,13 @@ export function FounderPreview() {
 
   return (
     <section className={styles.founder} id="founder-preview" ref={ref as React.RefObject<HTMLDivElement>}>
-      <div className={styles.atmosphere} aria-hidden="true">
-        <span className={`${styles.atmosWord} ${styles.atmosWordOne}`}>Founder</span>
-        <span className={`${styles.atmosWord} ${styles.atmosWordTwo}`}>Sequence</span>
-      </div>
-
       <div className={styles.container}>
-        <div className={`glass-border-layer ${styles.imageWrap}`}>
+        <div data-portrait className={styles.imageWrap}>
           <Image
             src="/assets/founder_real.jpg"
             alt="Karan Chordia, founder of Kramaniti"
             fill
-            sizes="(min-width: 900px) 360px, 100vw"
+            sizes="(min-width: 410px) 360px, 88vw"
             className={styles.image}
           />
         </div>

@@ -648,3 +648,22 @@
   .layerTitle { font-size: 17px; }
   .layerDesc { font-size: 13px; line-height: 1.5; }
 }
+
+.track { --progress: 1; }
+
+@media (min-width: 901px) and (min-height: 660px) and (prefers-reduced-motion: no-preference) {
+  .track { display: flow-root; }
+  .track::after { content: ''; display: block; height: 85svh; }
+  .orbitStage { position: sticky; top: max(100px, calc(50svh - 215px)); }
+  .track[data-step="0"] .layerRow:first-child,
+  .track[data-step="1"] .layerRow:nth-child(2),
+  .track[data-step="2"] .layerRow:last-child {
+    color: var(--color-burnished-gold);
+    box-shadow: -1px 0 #d8b455;
+    padding-left: 16px;
+  }
+  .layerRow { padding-left: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track { --progress: 1 !important; }
+}

@@ -44,19 +44,13 @@ export function Problem() {
         </div>
 
         <div className={`${styles.workTrail} ${isVisible ? styles.trailVisible : ''}`}>
-          <p className={styles.trailLabel}>One piece of work, losing its way</p>
-          <div className={styles.trailFragments}>
+          <div data-trail className={styles.trailFragments}>
             {signals.map((signal, index) => (
               <React.Fragment key={signal.step}>
                 <article className={`${styles.fragment} ${styles[`fragment${index + 1}` as keyof typeof styles] || ''}`}>
                   <div className={styles.fragmentMeta}>
                     <span>{signal.step}</span>
                     <span>{signal.label}</span>
-                  </div>
-                  <div className={styles.fragmentSurface} aria-hidden="true">
-                    {index === 0 && <><span className={styles.requestLine} /><span className={`${styles.requestLine} ${styles.requestLineShort}`} /></>}
-                    {index === 1 && <><span className={styles.decisionWord}>Decided</span><span className={styles.ownerLine}>Owner</span></>}
-                    {index === 2 && <><span className={styles.toolChip}>Tool</span><span className={`${styles.toolChip} ${styles.toolChipOffset}`}>Tool</span><span className={`${styles.toolChip} ${styles.toolChipFaint}`}>Tool</span></>}
                   </div>
                   <h3>{signal.title}</h3>
                   <p>{signal.copy}</p>

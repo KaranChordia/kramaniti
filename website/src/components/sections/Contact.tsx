@@ -188,7 +188,6 @@ export function Contact() {
 
   return (
     <section className={styles.contact} id="contact" ref={ref as React.RefObject<HTMLDivElement>} aria-labelledby="audit-title">
-      <div className={styles.atmosphere} aria-hidden="true">Clarity</div>
       <div className={styles.container}>
         <div className={styles.header}>
           <span id="audit-title" className="micro-label">Workflow audit · Powered by Clarity Engine</span>
@@ -201,7 +200,7 @@ export function Contact() {
             <p className={styles.journeyNote}>Your context leads.<br />Clarity is the direction.</p>
           </aside>
           <div className={styles.conversation}>
-            <div className={styles.signal}><span>{complete ? 'Your starting point, clarified' : history.length ? 'A conversation around your work' : 'Start wherever the friction is.'}</span></div>
+            <div className={styles.signal}><i data-prompt aria-hidden="true" /><span>{complete ? 'Your starting point, clarified' : history.length ? 'A conversation around your work' : 'Start wherever the friction is.'}</span></div>
             {!busy && !complete && !identityField && history.length > 0 && <p className={styles.contextSummary}>{envelope.latestSummary}</p>}
             {busy && <p className={styles.stream} aria-live="off">{output || 'Thinking through what you shared…'}</p>}
             {(!complete || identityField) ? <form onSubmit={advance} className={styles.question}>

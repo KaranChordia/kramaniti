@@ -1,4 +1,5 @@
 'use client';
+import { useOpeningMotion } from './useOpeningMotion';
 
 import { useCallback, useEffect, useState } from 'react';
 import styles from './HomepageSequence.module.css';
@@ -22,6 +23,7 @@ const ENABLE_OPENING_FILM = false;
 const ENABLE_NAV_HERO_SEQUENCE_SYNC = false;
 
 export function HomepageSequence() {
+  useOpeningMotion();
   const [phase, setPhase] = useState<IntroPhase>(ENABLE_OPENING_FILM ? 'film' : 'done');
 
   const finishIntro = useCallback(() => setPhase('done'), []);
@@ -101,6 +103,13 @@ export function HomepageSequence() {
           <Hero isActive={showContent} />
           <Problem />
           <Story />
+          <div data-glass className={styles.glass} aria-hidden="true">
+            <div className={styles.stack}><i /><i /><i /></div>
+            <svg className={styles.outline} viewBox="0 0 200 200" fill="none">
+              <rect x="1" y="1" width="198" height="198" rx="5" pathLength="100" vectorEffect="non-scaling-stroke" />
+              <path d="M18 100H176M111 35L176 100L111 165" vectorEffect="non-scaling-stroke" />
+            </svg>
+          </div>
           <BrandFilm />
           <Services />
           <Workflows />

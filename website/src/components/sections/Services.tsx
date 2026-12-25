@@ -16,21 +16,8 @@ export function Services() {
     document.getElementById('contact')?.scrollIntoView();
   };
 
-  const getCoordinate = (id: number) => {
-    switch (id) {
-      case 1: return '[01/CLARITY]';
-      case 2: return '[02/BUILD]';
-      case 3: return '[03/CONTINUITY]';
-      default: return `[0${id}/SYSTEM]`;
-    }
-  };
-
   return (
     <section className={styles.services} id="services" ref={ref as React.RefObject<HTMLDivElement>}>
-      <div className={styles.atmosphere} aria-hidden="true">
-        <span className={`${styles.atmosWord} ${styles.atmosWordOne}`}>Offer</span>
-        <span className={`${styles.atmosWord} ${styles.atmosWordTwo}`}>Build</span>
-      </div>
       <div className={styles.container}>
         <div className={`${styles.header} ${isVisible ? styles.visible : ''}`}>
           <span className="micro-label">Services</span>
@@ -38,17 +25,17 @@ export function Services() {
           <p className="text-secondary">First understand the work. Then choose whether you need a clear plan, a practical build, or ongoing support.</p>
         </div>
 
-        <div className={styles.servicesGrid}>
+        <div data-deck className={styles.servicesGrid}>
           {tiers.map((tier, index) => (
             <div 
-              key={tier.id} 
+              key={tier.id} data-service
               className={`${styles.tierColumn} ${tier.isPopular ? styles.popularTier : ''} ${isVisible ? styles.visible : ''}`}
-              style={{ transitionDelay: isVisible ? `${index * 120}ms` : '0ms' }}
+              style={{ '--index': index } as React.CSSProperties}
             >
               {tier.isPopular && <div className={styles.popularBadge}>START HERE</div>}
               
               <div className={styles.tierHeader}>
-                <span className={styles.tierCoordinate}>{getCoordinate(tier.id)}</span>
+                <span data-corner className={styles.tierCoordinate}>0{index + 1}</span>
                 <span className="micro-label">{tier.label}</span>
                 <h4><Link href={servicePath(tier.slug)} className={styles.tierTitleLink}>{tier.title}</Link></h4>
                 <p className={`${styles.summary} text-secondary caption`}>{tier.summary}</p>

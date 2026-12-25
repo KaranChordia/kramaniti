@@ -17,47 +17,6 @@
   z-index: 0;
 }
 
-.atmosphere {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.atmosWord {
-  position: absolute;
-  font-family: var(--font-comfortaa), sans-serif;
-  font-size: clamp(56px, 11vw, 150px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 0.9;
-  color: transparent;
-  -webkit-text-stroke: 2px rgba(201, 168, 76, 0.22);
-  text-shadow: 0 0 24px rgba(201, 168, 76, 0.06);
-  opacity: 0.45;
-  user-select: none;
-  white-space: nowrap;
-  animation: wordFloat 12s ease-in-out infinite;
-}
-
-.atmosWordOne {
-  top: 16%;
-  left: -2%;
-}
-
-.atmosWordTwo {
-  bottom: 18%;
-  right: -2%;
-  animation-delay: -4s;
-}
-
-:global(html[data-theme='light']) .atmosWord {
-  -webkit-text-stroke: 2px rgba(201, 168, 76, 0.58);
-  text-shadow: 0 0 18px rgba(201, 168, 76, 0.18);
-  opacity: 0.65;
-}
-
 .container {
   max-width: 1100px;
   margin: 0 auto;
@@ -173,7 +132,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .atmosWord,
   .link {
     animation: none !important;
     transition: none !important;
@@ -185,9 +143,7 @@
     padding: 80px 0;
   }
 
-  .atmosWord {
-    animation: none !important;
-  }
+
 
   .imageWrap {
     margin: 0 auto;
@@ -195,5 +151,25 @@
 
   .content p {
     font-size: 15px;
+  }
+}
+
+.imageWrap {
+  overflow: hidden;
+  margin-inline: auto;
+  box-shadow: 0 28px 62px #0004, inset 0 1px #ffeab84d;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .image {
+    scale: calc(1.08 - .08 * var(--focus,1));
+    filter: saturate(calc(.42 + .58 * var(--focus,1)));
+  }
+  .imageWrap::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 26%, #ffe1a324 45%, transparent 58%);
+    translate: calc((var(--focus,1) * 2 - 1) * 100%) 0;
+    pointer-events: none;
   }
 }
