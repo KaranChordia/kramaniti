@@ -569,4 +569,17 @@ export const libraryItems: LibraryItem[] = [
     status: 'Starter template',
     created: '2026-10-22',
   },
+  {
+    id: 'model-change-check',
+    category: 'Tools & connections',
+    kind: 'Skill',
+    title: 'Check a new AI model before switching your team\'s work',
+    summary: 'Compare an existing AI setup with a proposed model using the same tasks and quality rules before deciding whether to switch.',
+    useWhen: 'Your team uses AI for regular work and a new version, provider change or model retirement makes you consider switching.',
+    includes: ['Current and proposed setup', 'Paired sample task sheet', 'Quality and cost comparison', 'Stop conditions and fallback', 'Owner decision'],
+    format: 'Markdown',
+    download: '/kosh/model-change-check.md',
+    status: 'Starter template',
+    created: '2026-12-26',
+  },
 ];
