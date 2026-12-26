@@ -589,6 +589,22 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "The plan sets the order in which a new person learns the real work; it does not replace safety, legal or tool training, and it does not tell you whether someone is right for the job.",
     related: ["founder-memory-sop-agent", "repeated-question-log"],
   },
+  "model-change-check": {
+    outcome:
+      "A recorded decision about keeping or replacing an AI model based on comparable workflow outputs, measured review time and cost, and a named owner's approval.",
+    question:
+      "What must still work when the model changes, and what improvement would justify switching?",
+    requires: [
+      "One existing AI-assisted workflow and current configuration",
+      "Representative approved sample tasks and required outcomes",
+      "A separate test setup and a named reviewer",
+    ],
+    check:
+      "The same cases are compared or differences disclosed; missing facts, exceptions and approval rules are checked; review time and cost are measured or marked unknown; a critical failure blocks switching; the owner records a decision and fallback.",
+    limit:
+      "A small comparison does not guarantee reliability for every input. Model availability may change; this sheet does not alter the configuration or grant access to older models.",
+    related: ["test-before-build-sheet", "ai-tool-subscription-audit", "exception-log"],
+  },
 };
 
 export const researchCollection = [
