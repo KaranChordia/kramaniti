@@ -605,6 +605,24 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "A small comparison does not guarantee reliability for every input. Model availability may change; this sheet does not alter the configuration or grant access to older models.",
     related: ["test-before-build-sheet", "ai-tool-subscription-audit", "exception-log"],
   },
+  "document-extraction-review": {
+    outcome:
+      "A reviewed, source-traceable staging record and clear hold or release decision for a named register.",
+    question:
+      "Can a checker trace every required value and table row to the original, and has the owner approved that exact version?",
+    requires: [
+      "One document type",
+      "Permitted sample documents",
+      "Field definitions",
+      "Approved tool and staging sheet",
+      "Reviewer and decision owner",
+    ],
+    check:
+      "All critical fields and rows verified, pages accounted for, arithmetic and duplicate checks passed, and corrections rechecked.",
+    limit:
+      "Does not authenticate documents, approve transactions or establish accounting, tax or legal treatment; no automatic posting.",
+    related: ["source-checking-skill", "human-review-gate", "exception-log", "customer-data-map", "model-change-check"],
+  },
 };
 
 export const researchCollection = [
