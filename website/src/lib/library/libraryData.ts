@@ -582,4 +582,17 @@ export const libraryItems: LibraryItem[] = [
     status: 'Starter template',
     created: '2026-12-26',
   },
+  {
+    id: 'document-extraction-review',
+    category: 'Research & evidence',
+    kind: 'Governance',
+    title: 'Check AI-extracted data before it reaches your records',
+    summary: 'Check every required value and table row from an AI-read document against its original, then hold incomplete, conflicting or duplicate records before they enter your register.',
+    useWhen: 'Your team receives invoices, delivery notes, forms or stock statements as PDFs, scans or photos and wants to turn them into reliable rows without silently missing values or copying the wrong ones.',
+    includes: ['Required field definition', 'Value and page evidence register', 'Page and row completeness checks', 'Correction and exception log', 'Owner release decision'],
+    format: 'Markdown',
+    download: '/kosh/document-extraction-review.md',
+    status: 'Starter template',
+    created: '2026-12-27',
+  },
 ];
