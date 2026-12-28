@@ -623,6 +623,23 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "Does not authenticate documents, approve transactions or establish accounting, tax or legal treatment; no automatic posting.",
     related: ["source-checking-skill", "human-review-gate", "exception-log", "customer-data-map", "model-change-check"],
   },
+  "recurring-ai-run-check": {
+    outcome:
+      "A traceable record of expected occurrences, their verified output or no-change result, unresolved gaps, and owner-controlled recovery.",
+    question:
+      "Did the expected task run cover the right inputs and deliver the intended outcome before it was needed?",
+    requires: [
+      "One recurring task and saved instructions",
+      "Agreed source coverage and destination",
+      "Run/result evidence and named reviewer",
+      "Manual fallback and useful deadline",
+    ],
+    check:
+      "Each expected occurrence is reconciled; quiet runs have negative-result evidence; missing/stale inputs and uncertain delivery remain open; retries checked for duplicates.",
+    limit:
+      "Not a monitoring service or guarantee of delivery or accuracy; no live actions or automatic retries.",
+    related: ["test-before-build-sheet", "exception-log", "human-review-gate", "weekly-owner-summary", "model-change-check"],
+  },
 };
 
 export const researchCollection = [
