@@ -595,4 +595,17 @@ export const libraryItems: LibraryItem[] = [
     status: 'Starter template',
     created: '2026-12-27',
   },
+  {
+    id: 'recurring-ai-run-check',
+    category: 'Workflow design',
+    kind: 'Skill',
+    title: 'Check that a recurring AI task actually did its job',
+    summary: 'Reconcile expected AI task runs with real input coverage, results and destinations, so silence or a completed status cannot conceal missed work.',
+    useWhen: 'Your team uses scheduled AI reports, monitors, reminders or recurring workflows and needs to know whether a specific run actually delivered its intended business outcome.',
+    includes: ['Run contract and useful deadline', 'Occurrence and attempt log', 'Quiet-run evidence', 'Safe retry and fallback decision', 'Review counts'],
+    format: 'Markdown',
+    download: '/kosh/recurring-ai-run-check.md',
+    status: 'Starter template',
+    created: '2026-12-28',
+  },
 ];
