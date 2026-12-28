@@ -3,8 +3,9 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { koshPageJsonLd } from "@/lib/kosh/jsonLd";
 import { libraryItems } from "@/lib/library/libraryData";
-import styles from "../../editorial.module.css";
-import { KOSH_URL, OG_BASE, koshUrl } from "@/lib/seo";
+import { serverKoshHref } from "@/lib/kosh/href.server";
+import styles from "../../kosh-app.module.css";
+import { KOSH_URL, OG_BASE } from "@/lib/seo";
 
 const steps = [
   {
@@ -40,7 +41,15 @@ export const metadata = {
   },
 };
 
-export default function PuneWhatsAppExamplePage() {
+export default async function PuneWhatsAppExamplePage() {
+  const collectionsHref = await serverKoshHref("/collections/");
+  const whatsappHref = await serverKoshHref("/collections/whatsapp-assistant/");
+  const stepHrefs = await Promise.all(
+    steps.map(async (step) => ({
+      id: step.id,
+      href: await serverKoshHref(`/${step.id}/`),
+    })),
+  );
   return (
     <main className={styles.page} data-disable-global-shockwave="true">
       <JsonLd
@@ -50,10 +59,10 @@ export default function PuneWhatsAppExamplePage() {
           "An illustrative walkthrough of one Pune B2B supplies desk using four Kosh templates in order.",
         )}
       />
-      <Link className={styles.breadcrumb} href={koshUrl("/collections/")}>
+      <Link className={styles.breadcrumb} href={collectionsHref}>
         <ArrowLeft size={15} aria-hidden="true" /> Kosh collections
       </Link>
-      <header className={styles.resourceHero}>
+      <header className={styles.pageHeader}>
         <p className={styles.eyebrow}>Worked example · Illustrative</p>
         <h1>One Pune desk, four templates.</h1>
         <p>
@@ -68,22 +77,23 @@ export default function PuneWhatsAppExamplePage() {
           stock notebook.
         </p>
       </header>
-      <ol className={styles.collectionSteps}>
+      <ol className={styles.stepList}>
         {steps.map((step, index) => {
           const item = libraryItems.find((entry) => entry.id === step.id)!;
           return (
-            <li key={step.id}>
+            <li className={styles.stepCard} key={step.id}>
               <span className={styles.stepNumber} aria-hidden="true">
                 0{index + 1}
               </span>
-              <div>
-                <p className={styles.eyebrow}>{step.title}</p>
-                <h2>{item.title}</h2>
-                <p>{step.body}</p>
-                <Link className={styles.textLink} href={koshUrl(`/${step.id}/`)}>
-                  Open resource <ArrowUpRight size={15} aria-hidden="true" />
-                </Link>
-              </div>
+              <p className={styles.eyebrow}>{step.title}</p>
+              <h2>{item.title}</h2>
+              <p>{step.body}</p>
+              <Link
+                className={styles.textLink}
+                href={stepHrefs.find((entry) => entry.id === step.id)?.href ?? collectionsHref}
+              >
+                Open resource <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
             </li>
           );
         })}
@@ -97,10 +107,7 @@ export default function PuneWhatsAppExamplePage() {
           chat. Use the same order with your own facts. Do not copy this
           firm’s details into live work.
         </p>
-        <Link
-          href={koshUrl("/collections/whatsapp-assistant/")}
-          className={styles.secondary}
-        >
+        <Link href={whatsappHref} className={styles.secondary}>
           Open the WhatsApp collection
         </Link>
       </section>

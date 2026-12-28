@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { koshUrl } from "@/lib/seo";
+import { useKoshHref } from "@/components/kosh/world/useKoshHref";
 import { useRouter } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import Link from "next/link";
@@ -31,6 +31,7 @@ export function ResourceWorkbench({
   onNavigationBlocked?: () => void;
 }) {
   const router = useRouter();
+  const href = useKoshHref();
   const [pendingNavigation, setPendingNavigation] = useState<string | null>(
     null,
   );
@@ -513,7 +514,7 @@ export function ResourceWorkbench({
                 {selectedContext ||
                   "This saved profile is empty. Choose context for this resource or add a profile in Settings."}
               </p>
-              <Link href={koshUrl("/workspace/")}>Manage saved context <ArrowRight size={15} aria-hidden="true" /></Link>
+              <Link href={href("/workspace/")}>Manage saved context <ArrowRight size={15} aria-hidden="true" /></Link>
             </>
           )}
           <p className={styles.caption}>

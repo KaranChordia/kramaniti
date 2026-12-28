@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { TemplateGuide } from "../TemplateGuide";
-import styles from "../editorial.module.css";
+import styles from "../kosh-app.module.css";
 import assistant from "../assistant.module.css";
 import { KOSH_URL } from "@/lib/seo";
 

@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { KOSH_URL, OG_BASE, koshUrl } from "@/lib/seo";
+import { KOSH_URL, OG_BASE, SITE_URL } from "@/lib/seo";
 import { ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { koshPageJsonLd } from "@/lib/kosh/jsonLd";
-import styles from "../editorial.module.css";
+import { serverKoshHref } from "@/lib/kosh/href.server";
+import styles from "../kosh-app.module.css";
 export const metadata = {
   title: "Resource standards | Kramaniti Kosh",
   description:
@@ -11,11 +12,12 @@ export const metadata = {
   alternates: { canonical: `${KOSH_URL}/standards/` },
   openGraph: { ...OG_BASE, url: `${KOSH_URL}/standards/` },
 };
-export default function StandardsPage() {
+export default async function StandardsPage() {
+  const libraryHref = await serverKoshHref("/");
   return (
     <main className={styles.page} data-disable-global-shockwave="true">
       <JsonLd data={koshPageJsonLd("Resource standards", "/kosh/standards/", "How Kosh resources describe scope, examples, versions and human review.")} />
-      <header className={styles.resourceHero}>
+      <header className={styles.pageHeader}>
         <p className={styles.eyebrow}>The editorial standard</p>
         <h1>Know what you are starting with.</h1>
         <p>
@@ -66,12 +68,12 @@ export default function StandardsPage() {
           Include the resource URL, version and a description of what needs
           correction. Keep private context out of your report.
         </p>
-        <Link className={styles.textLink} href="/#contact">
+        <Link className={styles.textLink} href={`${SITE_URL}/#contact`}>
         Contact Kramaniti <ArrowUpRight size={15} aria-hidden="true" />
         </Link>
       </article>
       <footer className={styles.footer}>
-        <Link href={koshUrl("/")}>Back to the library</Link>
+        <Link href={libraryHref}>Back to the library</Link>
       </footer>
     </main>
   );

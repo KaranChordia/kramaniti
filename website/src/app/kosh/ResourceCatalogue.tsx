@@ -1,8 +1,6 @@
 "use client";
-import { useId, useMemo, useRef, useState, type CSSProperties } from "react";
-import { koshUrl } from "@/lib/seo";
-import Link from "next/link";
-import { ArrowUpRight, Search, X } from "lucide-react";
+import { useId, useMemo, useRef, useState } from "react";
+import { Search, X } from "lucide-react";
 import { ResourceTile } from "./ResourceTile";
 import {
   defaultLibrarySort,
@@ -15,13 +13,11 @@ import {
   type LibrarySort,
 } from "@/lib/library/libraryData";
 import { resourceDetails } from "@/lib/library/resourceDetails";
-import styles from "./editorial.module.css";
 import discovery from "./discovery.module.css";
 
 export function ResourceCatalogue({
   initialQuery = "",
   initialSort = defaultLibrarySort,
-  pathView = false,
 }: {
   initialQuery?: string;
   initialSort?: LibrarySort;
@@ -38,7 +34,6 @@ export function ResourceCatalogue({
   function changeSort(value: string) {
     const next = parseLibrarySort(value);
     setSort(next);
-    // Keep a non-default sort in the address so the view can be shared. The default needs no parameter.
     const url = new URL(window.location.href);
     if (next === defaultLibrarySort) url.searchParams.delete("sort");
     else url.searchParams.set("sort", next);
@@ -62,6 +57,7 @@ export function ResourceCatalogue({
     return sortLibraryItems(filtered, sort);
   }, [query, kind, category, sort]);
   const items = matching;
+  const filtersActive = Boolean(query) || kind !== "All" || category !== "All";
   return (
     <div className={discovery.browser}>
       <div className={discovery.toolbar}>
@@ -75,7 +71,7 @@ export function ResourceCatalogue({
             id={searchId}
             aria-label="Find a resource"
             type="search"
-            placeholder="Search the library"
+            placeholder="Search by job, template or category"
             value={query}
             maxLength={200}
             onChange={(event) => setQuery(event.target.value)}
@@ -84,27 +80,60 @@ export function ResourceCatalogue({
             <button
               type="button"
               aria-label="Clear search"
-              onClick={reset}
+              onClick={() => {
+                setQuery("");
+                search.current?.focus();
+              }}
             >
               <X size={16} aria-hidden="true" />
             </button>
-          ) : null}
+          ) : (
+            <kbd>⌘K</kbd>
+          )}
         </div>
       </div>
+      <div className={discovery.pillGroup} role="group" aria-label="Category">
+        <span>Category</span>
+        <button
+          type="button"
+          aria-pressed={category === "All"}
+          onClick={() => setCategory("All")}
+        >
+          All
+        </button>
+        {categories.map((value) => (
+          <button
+            key={value}
+            type="button"
+            aria-pressed={category === value}
+            onClick={() => setCategory(value)}
+          >
+            {value}
+          </button>
+        ))}
+      </div>
+      <div className={discovery.pillGroup} role="group" aria-label="Format">
+        <span>Format</span>
+        <button
+          type="button"
+          aria-pressed={kind === "All"}
+          onClick={() => setKind("All")}
+        >
+          All
+        </button>
+        {libraryKinds.map((value) => (
+          <button
+            key={value}
+            type="button"
+            aria-pressed={kind === value}
+            onClick={() => setKind(value)}
+          >
+            {kindLabels[value]}
+          </button>
+        ))}
+      </div>
       <div className={discovery.filters}>
-        <label>Format
-          <select value={kind} onChange={(event) => setKind(event.target.value)}>
-            <option value="All">All formats</option>
-            {libraryKinds.map((value) => <option key={value} value={value}>{kindLabels[value]}</option>)}
-          </select>
-        </label>
-        <label>Category
-          <select value={category} onChange={(event) => setCategory(event.target.value)}>
-            <option value="All">All categories</option>
-            {categories.map((value) => <option key={value}>{value}</option>)}
-          </select>
-        </label>
-        <label htmlFor={sortId}>Sort by
+        <label htmlFor={sortId}>Sort
           <select id={sortId} value={sort} onChange={(event) => changeSort(event.target.value)}>
             {librarySortOptions.map((option) => (
               <option key={option.value} value={option.value}>{option.label}</option>
@@ -114,9 +143,10 @@ export function ResourceCatalogue({
       </div>
       <div className={discovery.resultStatus}>
         <p role="status" aria-atomic="true">
-          {items.length} {items.length === 1 ? "resource" : "resources"}
+          {items.length} {items.length === 1 ? "template" : "templates"}
+          {filtersActive ? " match this view" : " in the library"}
         </p>
-        {(query || kind !== "All" || category !== "All") && (
+        {filtersActive && (
           <button type="button" onClick={reset}>
             Reset <X size={12} aria-hidden="true" />
           </button>
@@ -124,45 +154,25 @@ export function ResourceCatalogue({
       </div>
       <div
         key={`${query}:${kind}:${category}:${sort}`}
-        className={
-          pathView ? discovery.list : styles.catalogue
-        }
+        className={discovery.cardGrid}
       >
-        {items.map((item, index) => {
-          return pathView ? (
-            <Link
-              key={item.id}
-              href={koshUrl(`/${item.id}/`)}
-              className={discovery.item}
-              style={{ "--item-order": index } as CSSProperties}
-            >
-              <div className={discovery.itemBody}>
-                <span className={discovery.itemIdentity}>{kindLabels[item.kind]} · {item.category}</span>
-                <h3>{item.title}</h3>
-                <span className={discovery.itemSummary}>{item.summary}</span>
-              </div>
-              <span className={discovery.itemAction}>
-                <ArrowUpRight size={21} aria-hidden="true" />
-              </span>
-            </Link>
-          ) : (
-            <ResourceTile key={item.id} item={item} />
-          );
-        })}
+        {items.map((item) => (
+          <ResourceTile key={item.id} item={item} />
+        ))}
       </div>
       {!items.length && (
         <div className={discovery.empty}>
           <Search size={28} strokeWidth={1.2} aria-hidden="true" />
-          <h3>Nothing found yet.</h3>
+          <h3>No templates match this view.</h3>
           <p>
-            Try a broader word, or return to the full library.
+            Try a broader word, or clear the filters to return to the full library.
           </p>
           <button
             type="button"
             className={discovery.textAction}
             onClick={reset}
           >
-            Show all resources
+            Show all templates
           </button>
         </div>
       )}

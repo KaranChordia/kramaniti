@@ -8,11 +8,16 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { StudioMemory } from "./session";
 import type { DiscoveryTurn } from "@/lib/kosh/discovery";
-import { KOSH_URL, SITE_URL, koshUrl } from "@/lib/seo";
+import { KOSH_URL, SITE_URL } from "@/lib/seo";
+import { koshHrefForHost, koshRoutePath } from "@/lib/kosh/href";
+import { KoshCommand } from "./KoshCommand";
+import { KoshDock } from "./KoshDock";
+import { KoshHostContext, useKoshHref } from "./useKoshHref";
 import styles from "./world.module.css";
 
 type Discovery = { href: string; scroll: number };
@@ -38,22 +43,20 @@ export function BackToExplore({
 }) {
   const journey = useKoshJourney();
   const pathname = usePathname();
+  const hrefFor = useKoshHref();
+  const route = koshRoutePath(pathname);
   return (
     <Link
       href={
-        pathname === "/kosh"
-          ? "/kosh#catalogue"
-          : (journey?.discovery.href ?? koshUrl("/#catalogue"))
+        route === "/"
+          ? hrefFor("/#catalogue")
+          : (journey?.discovery.href ?? hrefFor("/#catalogue"))
       }
-      scroll={pathname === "/kosh"}
+      scroll={route === "/"}
       className={className}
-      aria-current={
-        pathname === "/kosh"
-          ? "page"
-          : undefined
-      }
+      aria-current={route === "/" ? "page" : undefined}
       onNavigate={(event) => {
-        if (pathname === "/kosh") {
+        if (route === "/") {
           event.preventDefault();
           document.getElementById("catalogue")?.scrollIntoView({
             behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -67,12 +70,20 @@ export function BackToExplore({
     </Link>
   );
 }
-export function KoshWorld({ children }: { children: ReactNode }) {
+export function KoshWorld({
+  children,
+  host,
+}: {
+  children: ReactNode;
+  host: string;
+}) {
   const pathname = usePathname();
+  const hrefFor = (path = "/") => koshHrefForHost(host, path);
   const [discovery, setDiscovery] = useState<Discovery>({
-    href: koshUrl("/#catalogue"),
+    href: hrefFor("/#catalogue"),
     scroll: 0,
   });
+  const [commandOpen, setCommandOpen] = useState(false);
   const returning = useRef(false);
   const memory = useRef<Record<string, StudioMemory>>({});
   const guide = useRef<DiscoveryTurn[]>([]);
@@ -100,10 +111,15 @@ export function KoshWorld({ children }: { children: ReactNode }) {
       )
         return;
       const destination = new URL(link.href);
+      const onKoshHost =
+        location.hostname === "kosh.kramaniti.com" ||
+        location.hostname === "kosh.localhost";
       if (
         destination.origin === new URL(KOSH_URL).origin ||
+        destination.hostname === "kosh.localhost" ||
         (destination.origin === location.origin &&
-          (destination.pathname === "/kosh" ||
+          (onKoshHost ||
+            destination.pathname === "/kosh" ||
             destination.pathname.startsWith("/kosh/")))
       )
         return;
@@ -121,6 +137,15 @@ export function KoshWorld({ children }: { children: ReactNode }) {
       document.removeEventListener("click", guardLeavingKosh, true);
     };
   }, []);
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (!(event.metaKey || event.ctrlKey) || event.key.toLowerCase() !== "k") return;
+      event.preventDefault();
+      setCommandOpen(true);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [commandOpen]);
   const readStudio = useCallback((key: string) => memory.current[key], []);
   const writeStudio = useCallback((key: string, value: StudioMemory) => {
     memory.current[key] = value;
@@ -138,13 +163,16 @@ export function KoshWorld({ children }: { children: ReactNode }) {
     }
   }, [discovery.scroll]);
   function remember() {
-    if (window.location.pathname === "/kosh")
+    const route = koshRoutePath(window.location.pathname);
+    if (route === "/")
       setDiscovery({
-        href: `${window.location.pathname}${window.location.search}#catalogue`,
+        href: `${hrefFor("/")}${window.location.search}#catalogue`,
         scroll: window.scrollY,
       });
   }
+  const closeCommand = useCallback(() => setCommandOpen(false), []);
   return (
+    <KoshHostContext.Provider value={host}>
     <Journey.Provider
       value={{
         discovery,
@@ -159,6 +187,7 @@ export function KoshWorld({ children }: { children: ReactNode }) {
     >
       <div
         className={styles.world}
+        data-kosh-world=""
         onClickCapture={(event) => {
           const link = (event.target as Element).closest("a");
           if (!event.defaultPrevented && link) remember();
@@ -174,27 +203,31 @@ export function KoshWorld({ children }: { children: ReactNode }) {
         >
           Skip to content
         </a>
-        <header className={styles.worldHeader}>
-          <Link className={styles.brand} href={KOSH_URL}>
-            Kosh
+        <header className={styles.topbar}>
+          <Link className={styles.brand} href={hrefFor("/")}>
+            <Image
+              src="/assets/brand/kramaniti-kosh-mark.png"
+              width={32}
+              height={32}
+              alt=""
+            />
+            <span>
+              Kramaniti <b>Kosh</b>
+            </span>
           </Link>
-          <nav className={styles.nav} aria-label="Kosh pages">
-            <Link href={koshUrl("/")} aria-current={pathname === "/kosh" ? "page" : undefined}>
-              Library
+          <div className={styles.topbarActions}>
+            <button
+              type="button"
+              className={styles.topSearch}
+              onClick={() => setCommandOpen(true)}
+            >
+              Search
+              <kbd>⌘K</kbd>
+            </button>
+            <Link href={SITE_URL} className={styles.home}>
+              Kramaniti
             </Link>
-            <Link href={koshUrl("/create/")} aria-current={pathname.startsWith("/kosh/create") ? "page" : undefined}>
-              Create
-            </Link>
-            <Link href={koshUrl("/assistant/")} aria-current={pathname.startsWith("/kosh/assistant") ? "page" : undefined}>
-              Assistant
-            </Link>
-            <Link href={koshUrl("/workspace/")} aria-current={pathname.startsWith("/kosh/workspace") ? "page" : undefined}>
-              My Kosh
-            </Link>
-          </nav>
-          <Link href={SITE_URL} className={styles.home}>
-            Kramaniti
-          </Link>
+          </div>
         </header>
         <div
           id="kosh-content"
@@ -204,7 +237,10 @@ export function KoshWorld({ children }: { children: ReactNode }) {
         >
           {children}
         </div>
+        <KoshDock pathname={pathname} onSearch={() => setCommandOpen(true)} />
+        {commandOpen ? <KoshCommand open onClose={closeCommand} /> : null}
       </div>
     </Journey.Provider>
+    </KoshHostContext.Provider>
   );
 }

@@ -1,12 +1,13 @@
 "use client";
 import { useEffect, useState } from "react";
-import { koshUrl } from "@/lib/seo";
+import { useKoshHref } from "@/components/kosh/world/useKoshHref";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getKoshSupabase } from "@/lib/kosh/supabase";
 import { KoshAuth } from "../KoshAuth";
 import styles from "../editorial.module.css";
 export default function KoshRecovery() {
+  const href = useKoshHref();
   const [recovery, setRecovery] = useState(false);
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
@@ -105,7 +106,7 @@ export default function KoshRecovery() {
             {message ||
               "Your account is only for your private Kosh work. Public resources remain open to everyone."}
           </p>
-          <Link className={styles.textLink} href={koshUrl("/workspace/")}>
+          <Link className={styles.textLink} href={href("/workspace/")}>
             Return to my library <ArrowUpRight size={15} aria-hidden="true" />
           </Link>
         </section>

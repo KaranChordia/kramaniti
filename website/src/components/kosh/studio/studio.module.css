@@ -1,14 +1,17 @@
 .page {
-  --canvas: #0e0e10;
-  --surface: #171719;
-  --ink: #f1eee7;
-  --muted: #aaa69f;
-  --line: rgba(241, 238, 231, 0.16);
-  --gold: #d3b65d;
+  --canvas: var(--color-obsidian);
+  --surface: var(--color-graphite);
+  --ink: var(--color-ice-white);
+  --muted: var(--color-silver-mist);
+  --line: rgba(240, 240, 245, 0.16);
+  --gold: var(--color-burnished-gold);
   background: var(--canvas);
   color: var(--ink);
   min-height: 100dvh;
-  padding: 0 max(32px, calc((100vw - 1280px) / 2));
+  width: 100%;
+  margin-inline: 0;
+  padding: 0 max(20px, calc((100% - 1180px) / 2));
+  background: transparent;
   font-size: 16px;
   line-height: 1.6;
 }
@@ -141,7 +144,7 @@
 }
 .arrival {
   max-width: 840px;
-  margin: 0 auto;
+  margin: 0;
   padding: 88px 0 64px;
 }
 .arrival h1 {
@@ -178,12 +181,17 @@
   font-size: 14px;
 }
 .page .primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   background: var(--gold);
   color: var(--canvas);
   padding: 12px 20px;
   border-radius: var(--kosh-radius-control);
   font-weight: 600;
   text-align: center;
+  white-space: nowrap;
   border: 1px solid transparent;
 }
 .page .primary:hover {
@@ -207,9 +215,21 @@
 .examples > span {
   width: 100%;
 }
+.examples button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
 .examples button span {
   margin-left: 8px;
   color: var(--muted);
+}
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
 }
 .arrivalFoot {
   margin-top: 48px !important;
@@ -615,6 +635,9 @@
   }
   .nav > div > a:last-child {
     display: none;
+  }
+  .page {
+    padding-inline: 14px;
   }
   .arrival {
     padding: 56px 0 40px;

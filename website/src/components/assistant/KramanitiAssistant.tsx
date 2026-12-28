@@ -303,6 +303,7 @@ export function KramanitiAssistant() {
     <div
       className={`${styles.root} ${isOpen ? styles.rootOpen : ''} ${isTyping ? styles.rootTyping : ''} ${isBusy ? styles.rootResponding : ''} ${isMotionHeavyRoute ? styles.rootPassive : ''}`}
       data-assistant-mode={isMotionHeavyRoute ? 'passive' : 'active'}
+      data-kramaniti-assistant=""
     >
       <button
         type="button"

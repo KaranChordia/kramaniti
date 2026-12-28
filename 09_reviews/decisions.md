@@ -1042,3 +1042,14 @@ This log registers the major strategic and structural decisions made during the 
 * **Affected files:** `website/public/kosh/*.md`, `website/src/app/kosh/standards/page.tsx`, `website/src/lib/kosh/jsonLd.ts`
 * **Alternatives rejected:** Leaving reuse terms unpublished; inventing custom licence wording.
 * **Open questions:** None for the licence choice.
+
+### Decision 45: Revamp Kosh as a web-app shell with a floating dock
+
+* **Date:** 2026-12-28
+* **Area:** Kosh visual UI, navigation and first-load clarity
+* **Status:** Implemented locally for review (`[Fact]`). Not merged or deployed.
+* **Decision:** Keep Kramaniti’s existing Kosh colours, typography and official marks, and reorganise Kosh as a web-app shell: a quiet top bar, a floating dock for Library, Collections, Create, Assistant and My Kosh, and clearer first-load guidance into collections, the Pune worked example, the 42-template library and Create.
+* **Rationale:** KC asked for a more premium, easier-to-understand Kosh interface without changing brand identity or product scope.
+* **Affected files:** `website/src/components/kosh/world/`, `website/src/app/kosh/`, `website/src/components/kosh/resource/`, `docs/kosh/ui-revamp-20261228.md`
+* **Alternatives rejected:** Changing the Kramaniti palette; redesigning www or Spasht; inventing proof or usage claims.
+* **Open questions:** Founder review of the local preview before any merge or publication.
