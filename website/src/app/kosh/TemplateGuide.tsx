@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import { koshUrl } from "@/lib/seo";
+import { useKoshHref } from "@/components/kosh/world/useKoshHref";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, LoaderCircle } from "lucide-react";
 import { libraryItems, kindLabels } from "@/lib/library/libraryData";
@@ -10,6 +10,7 @@ import styles from "./template-guide.module.css";
 
 export function TemplateGuide() {
   const journey = useKoshJourney();
+  const href = useKoshHref();
   const [turns, setTurns] = useState<DiscoveryTurn[]>(() => journey?.readGuide() ?? []);
   const [question, setQuestion] = useState("");
   const [pending, setPending] = useState("");
@@ -87,7 +88,7 @@ export function TemplateGuide() {
                     <span className={styles.number}>{String(order + 1).padStart(2, "0")}</span>
                     <div>
                       <small>{order === 0 ? "Start here" : "Also useful"} · {kindLabels[item.kind]}</small>
-                      <Link href={koshUrl(`/${item.id}/`)} className={styles.templateLink}>{item.title}<ArrowUpRight size={17} aria-hidden="true" /></Link>
+                      <Link href={href(`/${item.id}/`)} className={styles.templateLink}>{item.title}<ArrowUpRight size={17} aria-hidden="true" /></Link>
                       <p>{reason}</p>
                     </div>
                   </li>;

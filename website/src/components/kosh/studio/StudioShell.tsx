@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { koshUrl } from "@/lib/seo";
+import { useKoshHref } from "../world/useKoshHref";
 import { ArrowRight, ArrowUpRight, CornerDownLeft } from "lucide-react";
 import { useKoshJourney } from "../world/KoshWorld";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -29,6 +29,7 @@ export function StudioShell({
   sourceError?: string;
 }) {
   const journey = useKoshJourney();
+  const href = useKoshHref();
   const sessionKey = initialDraft?.source?.resourceId ?? "blank";
   const [restored] = useState(() => journey?.readStudio(sessionKey));
   const [draft, setDraft] = useState<SkillDraft | null>(
@@ -284,7 +285,7 @@ export function StudioShell({
           {draft.source && (
             <p className={styles.source}>
               From{" "}
-              <Link href={koshUrl(`/${draft.source.resourceId}/`)}>
+              <Link href={href(`/${draft.source.resourceId}/`)}>
                 {draft.source.resourceId}
               </Link>{" "}
               · v{draft.source.version} · Original unchanged
@@ -519,7 +520,7 @@ export function StudioShell({
       )}
       <footer className={styles.footer}>
         <span>A method you shape. A decision you own.</span>
-        <Link href={koshUrl("/standards/")}>Kosh standards <ArrowUpRight size={15} aria-hidden="true" /></Link>
+        <Link href={href("/standards/")}>Kosh standards <ArrowUpRight size={15} aria-hidden="true" /></Link>
       </footer>
       {draft && dialog === "export" && (
         <ExportReview

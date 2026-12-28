@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { koshUrl } from "@/lib/seo";
+import { useKoshHref } from "@/components/kosh/world/useKoshHref";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { User } from "@supabase/supabase-js";
@@ -21,6 +21,7 @@ type CopySummary = Pick<
   "id" | "title" | "template_id" | "template_version" | "updated_at"
 >;
 export function LibraryWorkspace() {
+  const href = useKoshHref();
   const { theme, toggleTheme } = useKramanitiTheme();
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(isKoshSupabaseConfigured);
@@ -176,7 +177,7 @@ export function LibraryWorkspace() {
             : "Sign in to save templates, keep private working copies and provide context when you choose to adapt a resource."}
         </p>
         {!user && (
-          <Link className={styles.textLink} href={koshUrl("/#catalogue")}>
+          <Link className={styles.textLink} href={href("/#catalogue")}>
           Explore without an account <ArrowUpRight size={15} aria-hidden="true" />
           </Link>
         )}
@@ -229,7 +230,7 @@ export function LibraryWorkspace() {
                   {copies.map((copy) => (
                     <li key={copy.id}>
                       <Link
-                        href={koshUrl(`/${copy.template_id}/?copy=${copy.id}#make-it-yours`)}
+                        href={href(`/${copy.template_id}/?copy=${copy.id}#make-it-yours`)}
                       >
                         {copy.title} <ArrowUpRight size={15} aria-hidden="true" />
                       </Link>
@@ -291,7 +292,7 @@ export function LibraryWorkspace() {
                 <button className={styles.secondary} onClick={toggleTheme}>
                   Use {theme === "dark" ? "light" : "dark"} appearance
                 </button>
-                <Link className={styles.secondary} href={koshUrl("/account/")}>
+                <Link className={styles.secondary} href={href("/account/")}>
                   Account recovery
                 </Link>
                 <button
@@ -312,8 +313,8 @@ export function LibraryWorkspace() {
         </p>
       )}
       <footer className={styles.footer}>
-        <Link href={koshUrl("/")}>Explore Kosh</Link>
-        <Link href={koshUrl("/standards/")}>Resource standards</Link>
+        <Link href={href("/")}>Explore Kosh</Link>
+        <Link href={href("/standards/")}>Resource standards</Link>
       </footer>
     </main>
   );

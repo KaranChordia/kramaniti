@@ -3,8 +3,9 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { koshPageJsonLd } from "@/lib/kosh/jsonLd";
 import { koshCollections } from "@/lib/library/collections";
-import styles from "../editorial.module.css";
-import { KOSH_URL, OG_BASE, koshUrl } from "@/lib/seo";
+import { serverKoshHref } from "@/lib/kosh/href.server";
+import styles from "../kosh-app.module.css";
+import { KOSH_URL, OG_BASE } from "@/lib/seo";
 
 export const metadata = {
   title: "Collections | Kramaniti Kosh",
@@ -14,7 +15,15 @@ export const metadata = {
   openGraph: { ...OG_BASE, url: `${KOSH_URL}/collections/` },
 };
 
-export default function CollectionsIndexPage() {
+export default async function CollectionsIndexPage() {
+  const libraryHref = await serverKoshHref("/");
+  const exampleHref = await serverKoshHref("/examples/pune-whatsapp-assistant/");
+  const collectionHrefs = await Promise.all(
+    koshCollections.map(async (collection) => ({
+      slug: collection.slug,
+      href: await serverKoshHref(`/collections/${collection.slug}/`),
+    })),
+  );
   return (
     <main className={styles.page} data-disable-global-shockwave="true">
       <JsonLd
@@ -25,10 +34,10 @@ export default function CollectionsIndexPage() {
           "CollectionPage",
         )}
       />
-      <Link className={styles.breadcrumb} href={koshUrl("/")}>
+      <Link className={styles.breadcrumb} href={libraryHref}>
         <ArrowLeft size={15} aria-hidden="true" /> Library
       </Link>
-      <header className={styles.resourceHero}>
+      <header className={styles.pageHeader}>
         <p className={styles.eyebrow}>Collections</p>
         <h1>Follow one job through a few templates.</h1>
         <p>
@@ -36,38 +45,33 @@ export default function CollectionsIndexPage() {
           first resource, then carry its output into the next.
         </p>
       </header>
-      <ol className={styles.collectionSteps}>
+      <div className={styles.collectionGrid}>
         {koshCollections.map((collection) => (
-          <li key={collection.slug}>
-            <span className={styles.stepNumber} aria-hidden="true">
-              {collection.number}
-            </span>
-            <div>
-              <p className={styles.eyebrow}>
-                {collection.steps.length} resources
-              </p>
-              <h2>{collection.title}</h2>
-              <p>{collection.summary}</p>
-              <Link
-                className={styles.textLink}
-                href={koshUrl(`/collections/${collection.slug}/`)}
-              >
-                Open collection <ArrowUpRight size={15} aria-hidden="true" />
-              </Link>
-            </div>
-          </li>
+          <article className={styles.collectionCard} key={collection.slug}>
+            <p className={styles.eyebrow}>
+              {collection.number} · {collection.steps.length} resources
+            </p>
+            <h3>{collection.title}</h3>
+            <p>{collection.summary}</p>
+            <Link
+              className={styles.textLink}
+              href={
+                collectionHrefs.find((entry) => entry.slug === collection.slug)
+                  ?.href ?? libraryHref
+              }
+            >
+              Open collection <ArrowUpRight size={15} aria-hidden="true" />
+            </Link>
+          </article>
         ))}
-      </ol>
+      </div>
       <section className={styles.section}>
         <h2>See the templates work together</h2>
         <p>
           One illustrative Pune business walks through four templates in order,
           so you can see what each step hands to the next.
         </p>
-        <Link
-          href={koshUrl("/examples/pune-whatsapp-assistant/")}
-          className={styles.secondary}
-        >
+        <Link href={exampleHref} className={styles.secondary}>
           Open the worked example
         </Link>
       </section>

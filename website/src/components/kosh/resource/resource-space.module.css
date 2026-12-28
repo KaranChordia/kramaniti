@@ -1,7 +1,7 @@
 .page {
-  width: min(860px, calc(100% - 40px));
+  width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 8px 0 72px;
+  padding: 8px 0 48px;
   color: var(--ink);
 }
 .page :is(button, a, summary):focus-visible {
@@ -35,31 +35,48 @@
   color: var(--gold);
 }
 .hero {
-  padding: 24px 0 40px;
+  padding: 12px 0 28px;
   border-bottom: 1px solid var(--line);
 }
-.tag {
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.badges span,
+.badges a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.badges a {
   color: var(--gold);
-  font-size: 13px;
-  margin: 0 0 14px;
+  border-color: color-mix(in srgb, var(--gold) 40%, var(--line));
 }
 .hero h1 {
   font-size: clamp(30px, 4.4vw, 46px);
   line-height: 1.15;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: -0.03em;
-  margin: 0 0 20px;
+  margin: 0 0 16px;
 }
 .lead {
-  font-size: clamp(17px, 2vw, 20px);
-  line-height: 1.6;
-  margin: 0 0 16px;
+  font-size: clamp(16px, 2vw, 19px);
+  line-height: 1.65;
+  margin: 0 0 14px;
+  max-width: 68ch;
 }
 .useWhen {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.7;
-  margin: 0 0 28px;
+  margin: 0 0 22px;
 }
 .useWhen b {
   color: var(--ink);
@@ -69,7 +86,7 @@
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 .primary,
 .secondary {
@@ -77,10 +94,10 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-height: 52px;
-  padding: 0 26px;
-  border-radius: 0;
-  font-size: 16px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-size: 14px;
   font-weight: 500;
 }
 .page .primary {
@@ -106,14 +123,55 @@
   line-height: 1.6;
   margin: 14px 0 0;
 }
+.workspace {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 28px;
+  padding-top: 24px;
+}
+.sectionNav {
+  position: sticky;
+  top: calc(var(--kosh-header-height, 72px) + 12px);
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  height: fit-content;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.sectionNav a {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 10px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sectionNav a:hover {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--gold) 10%, transparent);
+}
+.workspaceBody {
+  min-width: 0;
+}
 .block {
-  padding: 36px 0 8px;
+  padding: 8px 0 28px;
+  scroll-margin-top: calc(var(--kosh-header-height, 72px) + 16px);
 }
 .block h2,
 .related h2 {
   font-size: 24px;
-  font-weight: 400;
-  margin: 0 0 16px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+.block h3,
+.panel h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 500;
 }
 .blockHead {
   display: flex;
@@ -123,12 +181,12 @@
 }
 .blockHead button {
   min-height: 40px;
-  padding: 0 18px;
-  border-radius: 0;
+  padding: 0 14px;
+  border-radius: 8px;
   border: 1px solid var(--line);
   background: none;
   color: var(--ink);
-  font-size: 14px;
+  font-size: 13px;
 }
 .blockHead button:hover {
   border-color: var(--gold);
@@ -138,7 +196,14 @@
   color: var(--muted);
   font-size: 14px;
   line-height: 1.6;
-  margin: 0 0 18px;
+  margin: 0 0 16px;
+}
+.panel {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
 }
 .steps ol {
   counter-reset: step;
@@ -149,61 +214,29 @@
 .steps ol > li {
   counter-increment: step;
   position: relative;
-  padding: 0 0 0 52px;
-  margin: 0 0 18px;
-  min-height: 36px;
+  padding: 0 0 0 48px;
+  margin: 0 0 16px;
+  min-height: 32px;
 }
 .steps ol > li::before {
   content: counter(step);
   position: absolute;
   left: 0;
   top: 0;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   border: 1px solid var(--gold);
   color: var(--gold);
   display: grid;
   place-items: center;
-  font-size: 15px;
+  font-size: 14px;
 }
 .sheet {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 8px 28px 20px;
-}
-.fold {
-  border-top: 1px solid var(--line);
-}
-.fold:last-child {
-  border-bottom: 1px solid var(--line);
-}
-.fold summary {
-  cursor: pointer;
-  min-height: 56px;
-  display: flex;
-  align-items: center;
-  font-size: 17px;
-  list-style: none;
-  justify-content: space-between;
-}
-.fold summary::-webkit-details-marker {
-  display: none;
-}
-.fold summary svg {
-  flex: 0 0 auto;
-  color: var(--gold);
-  transition: transform 180ms ease;
-}
-.fold[open] summary svg {
-  transform: rotate(180deg);
-}
-.fold[open] {
-  padding-bottom: 20px;
-}
-.block > .fold:first-of-type {
-  margin-top: 8px;
+  border-radius: 8px;
+  padding: 8px 24px 20px;
 }
 .textLink {
   color: var(--gold);
@@ -263,21 +296,23 @@
   text-decoration: underline;
 }
 .related {
-  padding-top: 48px;
+  padding-top: 28px;
+  scroll-margin-top: calc(var(--kosh-header-height, 72px) + 16px);
 }
 .related > div {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 14px;
+  gap: 12px;
 }
 .related a {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  padding: 20px;
+  padding: 18px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   color: var(--ink);
+  background: var(--surface);
 }
 .related a:hover {
   border-color: var(--gold);
@@ -299,14 +334,38 @@
   font-size: 13px;
   margin-top: auto;
 }
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  .block,
+  .related {
+    scroll-margin-top: calc(var(--kosh-header-height, 64px) + 72px);
+  }
+  .sectionNav {
+    position: sticky;
+    top: var(--kosh-header-height, 64px);
+    z-index: 5;
+    display: flex;
+    overflow-x: auto;
+    gap: 6px;
+    padding: 8px;
+    background: var(--canvas);
+    border-color: var(--line);
+  }
+  .sectionNav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
 @media (max-width: 600px) {
+  .page {
+    width: min(100% - 28px, 1120px);
+  }
   .actions > * {
     flex: 1 1 100%;
   }
   .sheet {
-    padding: 4px 18px 14px;
-  }
-  .steps ol > li {
-    padding-left: 46px;
+    padding: 4px 16px 14px;
   }
 }
