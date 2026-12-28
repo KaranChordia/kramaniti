@@ -92,7 +92,7 @@ Run at least these past cases: a clean quote where scope and rates match, a quot
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample four-person chartered accountancy practice in Bengaluru quotes monthly bookkeeping and GST compliance packages for small businesses. One partner meets prospects and then rewrites every proposal the team drafts, because drafts tend to mix up packages or promise filing dates nobody checked.
 
@@ -120,7 +120,7 @@ Claims: none beyond approved wording.
 Terms: standard monthly billing and 30-day validity.
 
 #### Always hand to a human
-[Recommendation] Send the discount request, the extra transaction price and the first filing date to the reviewing partner. This recommendation is not approval to change the price or promise a date.
+Send the discount request, the extra transaction price and the first filing date to the reviewing partner. This recommendation is not approval to change the price or promise a date.
 
 #### Review record
 Decision: pending. Reviewer: [Name]. Date approved to send: [Complete after review].
@@ -135,4 +135,4 @@ This brief prepares a draft for review. It does not connect to your email, accou
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/). Building a drafting and review route like this into the way your firm works, with people in charge, is Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/).

@@ -18,7 +18,7 @@ A short register of AI ideas, each with a clear decision, a reason, a named owne
 
 1. Gather the ideas that are already floating around. Do not invent new ones yet. Put each on its own row with a plain name.
 2. For every idea, choose one decision option, pick a reason code, name an owner and set a review date. Leave blanks visible rather than guessing.
-3. At the review date, keep, change or close each decision. Money, legal exposure or a customer promise needs a named human the same day, not a later revisit.
+3. At the review date, keep, change or close each decision. If an idea would spend money, create legal exposure or change a customer promise, a named person decides that the same day.
 
 ## Working template
 
@@ -74,7 +74,7 @@ Record one row per idea.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample eight-person early-stage SaaS startup in Bengaluru sells a B2B product. The founders have a long list of AI ideas from the team and from investors. Nobody has yet said which ones they will build, which ones a person should keep, and which ones to leave alone.
 
@@ -120,4 +120,4 @@ The register records choices; it does not prove an idea would work, save money o
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [An AI Audit Should Produce a Non-Build List](/insights/an-ai-audit-should-produce-a-non-build-list/). Choosing what not to automate, before any build, is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [An AI Audit Should Produce a Non-Build List](/insights/an-ai-audit-should-produce-a-non-build-list/).

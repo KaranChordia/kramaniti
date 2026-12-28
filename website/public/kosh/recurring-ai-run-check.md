@@ -149,7 +149,7 @@ Use counts only when the expected occurrences and evidence cover the entire revi
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. All inputs, times and outcomes are fictional; no scheduled job, stock system or notification service was connected or tested.
+Illustrative scenario, not a client case study. All inputs, times and outcomes are fictional.
 
 ### Sample inputs
 
@@ -176,7 +176,7 @@ Fictional observed evidence:
 | 22 Dec / 9:20 IST | B1 | All 3 current rows; tape equals but is not below 5; explicit no exception | Quiet verified on time | No notification needed. Keep dated result. |
 | 23 Dec / 9:20 IST | C1 | Displayed success, but source is one business day stale; no proof current items were checked | Failed or incomplete; deadline missed | Lead uses manual fallback on approved current source when accessible; do not claim no exception. |
 
-[Recommendation] C1 is not a quiet verified run. Check why today's snapshot was inaccessible and whether any draft or other action was produced. No automatic retry; wait for the authorised stock lead to reconcile the current snapshot and approve a repeat or use the manual process. The new result would require an attempt ID C2 with the original 23 Dec coverage key, and must retain the original missed deadline. A rerun using the later day's snapshot is not recovery for the missed day.
+C1 is not a quiet verified run. Check why today's snapshot was inaccessible and whether any draft or other action was produced. No automatic retry; wait for the authorised stock lead to reconcile the current snapshot and approve a repeat or use the manual process. The new result would require an attempt ID C2 with the original 23 Dec coverage key, and must retain the original missed deadline. A rerun using the later day's snapshot is not recovery for the missed day.
 
 Paper review: 3 expected occurrences = 1 verified on time + 1 quiet verified on time + 0 late recovered + 1 open/unverified. One missed business deadline. These are demonstration counts, not observed service performance. The missed result remains open until evidence of the actual date's coverage and owner decision is recorded.
 
@@ -195,4 +195,4 @@ This sheet is a lightweight operational review, not a monitoring service or proo
 
 ## Edition notes
 
-New in Kosh at version 1.0. Provider-neutral Markdown instructions; no installation or service compatibility implied. The demonstration is a reasoned paper walkthrough, not live runtime testing. Reuse terms have not yet been published.
+New in Kosh at version 1.0. Provider-neutral Markdown instructions; no installation or service compatibility implied. The demonstration is a reasoned paper walkthrough, not live runtime testing. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).

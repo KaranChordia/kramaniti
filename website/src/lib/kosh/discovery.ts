@@ -100,6 +100,10 @@ const synonyms: Record<string, string> = {
   "review-reply-brief": "reviews review ratings google zomato swiggy reply replies complaints stars",
   "business-fact-sheet": "whatsapp chatbot bot facts prices price list timings hours holidays policies faq information sheet",
   "new-hire-first-two-weeks": "new hire hiring joiner joining staff employee onboarding induction training first week first day plan",
+  "meeting-notes-to-actions": "meeting notes minutes actions owners tasks follow up agenda",
+  "client-project-status-update": "client project status update weekly report progress delay",
+  "ai-pilot-scope-sheet": "pilot scope trial experiment small ai test before build",
+  "thirty-day-workflow-check": "thirty 30 days review helped keep change stop workflow check",
 };
 const ignored = new Set("a an the i we our my me us you your to for of in on at it is are was be have has with and or but do does can should need want help work business team keeps how what which too".split(" "));
 function words(text: string) {

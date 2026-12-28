@@ -108,7 +108,7 @@ Record the result of each case before using this diagnostic on a live process.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample garment exporter in Jaipur ships made-to-order lots for overseas buyers. Sample approval, fabric issue and dispatch keep slipping, and the merchandiser says the process is “slow”. Nobody has yet walked one recent order from buyer sample request to dispatch papers.
 
@@ -143,4 +143,4 @@ A process description does not establish the cause, cost or frequency of a delay
 
 ## Edition notes
 
-Version 1.2 deepens the original diagnostic for operator use: a real-instance map, a friction register, stop rules, a review record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. After the stuck point is named, [Pick the one problem to fix before you build](/constraint-pick-sheet/) and [Write clear instructions for an AI assistant](/agent-brief-template/) are the usual next templates. The live sign-off before changing the process is covered by [Get sign-off before anything important goes out](/human-review-gate/).
+Version 1.2 deepens the original diagnostic for operator use: a real-instance map, a friction register, stop rules, a review record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). After the stuck point is named, [Pick the one problem to fix before you build](/constraint-pick-sheet/) and [Write clear instructions for an AI assistant](/agent-brief-template/) are the usual next templates. The live sign-off before changing the process is covered by [Get sign-off before anything important goes out](/human-review-gate/).

@@ -112,7 +112,7 @@ Next step for the customer (call, WhatsApp, form, visit):
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run printing press in Bengaluru, run by a father and his son, prints visiting cards, brochures and product labels for local shops and small brands. Orders arrive on WhatsApp and by walk-in. The son wants a services page for the new website, and a friend’s draft opens with “Same-day printing, best quality in Bengaluru.”
 
@@ -123,13 +123,13 @@ Demonstration inputs only. No order volumes, turnaround times or prices are used
 ### Example output
 
 #### Page details
-[Fact within this demonstration] Page: Printing services. For: shop owners and small brands who need cards, brochures or labels printed. Person who does the work: the father, who checks every file. Approver: [Name the owner who signs off the page].
+Page: Printing services. For: shop owners and small brands who need cards, brochures or labels printed. Person who does the work: the father, who checks every file. Approver: [Name the owner who signs off the page].
 
 #### How the work actually runs
-[Fact within this demonstration] 1. Customer sends artwork on WhatsApp or brings it in. 2. The father checks size, bleed and spelling. 3. A proof goes back and the customer approves it. 4. Printing starts after approval and part payment. 5. Pickup or local courier. Step 2 depends on the father alone.
+1. Customer sends artwork on WhatsApp or brings it in. 2. The father checks size, bleed and spelling. 3. A proof goes back and the customer approves it. 4. Printing starts after approval and part payment. 5. Pickup or local courier. Step 2 depends on the father alone.
 
 #### What you can honestly promise
-“Same-day printing”: [Inference] true only for some jobs when the proof is approved early. Decision: soften to “Some jobs can be ready the same day if you approve the proof by [time the owners confirm]. We’ll tell you when you order.”
+“Same-day printing”: true only for some jobs when the proof is approved early. Decision: soften to “Some jobs can be ready the same day if you approve the proof by [time the owners confirm]. We’ll tell you when you order.”
 “Best quality in Bengaluru”: no step or record shows it. Decision: remove. Replace with what the team actually does: “Every file is checked by a person before it prints.”
 Logos of shops they print for: no written agreement yet. Decision: ask first.
 
@@ -139,7 +139,7 @@ How it works: Send your artwork on WhatsApp. We check the file and send you a pr
 What we don’t do: [Fill in with the owners, for example design from scratch].
 
 #### Stop rules applied
-[Recommendation] Keep the file check described as it really runs, and name a backup for step 2 before promising same-day work more widely. The father reads the draft against the steps before the son publishes it. This recommendation is not the business’s decision.
+Keep the file check described as it really runs, and name a backup for step 2 before promising same-day work more widely. The father reads the draft against the steps before the son publishes it. This recommendation is not the business’s decision.
 
 ## Quality check
 
@@ -151,4 +151,4 @@ The template helps the page match how the work runs; it does not check advertisi
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Translate the Workflow, Then Write the Page](/insights/translate-the-workflow-then-write-the-page/). Keeping what you say to customers in step with how the work runs is part of Kramaniti’s [Complete Lifecycle Retainer](/retainer/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Translate the Workflow, Then Write the Page](/insights/translate-the-workflow-then-write-the-page/).

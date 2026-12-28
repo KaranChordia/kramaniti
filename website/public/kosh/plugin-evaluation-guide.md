@@ -117,7 +117,7 @@ Record the result of each case before any live connection.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample four-person chartered accountancy practice in Hyderabad is considering a document-search app so staff can find clauses in approved engagement templates. The app’s permission screen asks to read all files in the practice drive, including client folders. The provider’s public page does not say how long files are kept after disconnect.
 
@@ -152,4 +152,4 @@ Permissions and provider behaviour change. Recheck current documentation before 
 
 ## Edition notes
 
-Version 1.2 deepens the original connection guide for operator use: a permission inventory, data boundary, failure path, stop rules and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. After a connection is approved, [Write clear instructions for an AI assistant](/agent-brief-template/) sets the job the connected tool may support. The live sign-off before connecting is covered by [Get sign-off before anything important goes out](/human-review-gate/). To see tools you already pay for, use [See which AI tools you pay for and why](/ai-tool-subscription-audit/).
+Version 1.2 deepens the original connection guide for operator use: a permission inventory, data boundary, failure path, stop rules and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). After a connection is approved, [Write clear instructions for an AI assistant](/agent-brief-template/) sets the job the connected tool may support. The live sign-off before connecting is covered by [Get sign-off before anything important goes out](/human-review-gate/). To see tools you already pay for, use [See which AI tools you pay for and why](/ai-tool-subscription-audit/).

@@ -121,7 +121,7 @@ Record the result of each case before live use.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample coastal logistics desk in Kochi wants help drafting daily dispatch updates for internal use. Today a coordinator copies lorry numbers, destinations and delays from a dispatch sheet into WhatsApp messages for the warehouse supervisor. Some messages have gone to customers by mistake. The desk wants a brief before choosing any tool.
 
@@ -156,4 +156,4 @@ A well-written brief does not prove that a tool will follow it, and it does not 
 
 ## Edition notes
 
-Version 1.2 deepens the original assistant brief for operator use: approved inputs, an output contract, stop rules, a sample-test record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Check any connected app first with [Check a new app before you connect it](/plugin-evaluation-guide/). The live sign-off before the assistant’s work goes out is covered by [Get sign-off before anything important goes out](/human-review-gate/). For customer enquiries, see [Sort and answer WhatsApp and email enquiries](/enquiry-triage-agent/).
+Version 1.2 deepens the original assistant brief for operator use: approved inputs, an output contract, stop rules, a sample-test record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Check any connected app first with [Check a new app before you connect it](/plugin-evaluation-guide/). The live sign-off before the assistant’s work goes out is covered by [Get sign-off before anything important goes out](/human-review-gate/). For customer enquiries, see [Sort and answer WhatsApp and email enquiries](/enquiry-triage-agent/).

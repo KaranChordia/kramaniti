@@ -151,7 +151,7 @@ Date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run optician and eyewear store in Bengaluru sells frames, lenses, sunglasses and contact lenses. The father is the optometrist and does eye tests by appointment. His daughter runs the counter and the shop's WhatsApp, and wants to switch on an assistant to answer customers when the shop is busy.
 
@@ -162,19 +162,19 @@ Demonstration inputs only. No real prices, timings or stock are used. From the c
 ### Example output
 
 #### Sheet details
-[Fact within this demonstration] Sheet owner: the daughter. Backup: the father. Last checked: [date]. Next review: [date the owners set].
+Sheet owner: the daughter. Backup: the father. Last checked: [date]. Next review: [date the owners set].
 
 #### Prices and what is included
-[Fact within this demonstration] Frames: [price from the shop's list]. Lenses: [price from the shop's list], fitting included. Eye test: [price or terms the owners decide]. Prescription glasses need an advance of [amount the owners set].
+Frames: [price from the shop's list]. Lenses: [price from the shop's list], fitting included. Eye test: [price or terms the owners decide]. Prescription glasses need an advance of [amount the owners set].
 
 #### Things the assistant must never promise or say
-[Fact within this demonstration] No advice about eye health, eye drops, medicines or whether someone needs a test. No discounts that are not on the sheet. No ready date for prescription glasses until the lab has confirmed it.
+No advice about eye health, eye drops, medicines or whether someone needs a test. No discounts that are not on the sheet. No ready date for prescription glasses until the lab has confirmed it.
 
 #### Today's questions checked against the sheet
-[Inference] "Do you have contact lenses?": yes, the sheet lists them, and fitting is booked with the father. "Red and itchy eyes": no advice is given; the assistant sends the line the father approved, [approved line saying the shop cannot advise on eye health over chat and that a person will reply]. "Discount on two pairs": no such offer is on the sheet, so the assistant says a person will reply and promises nothing. "Ready by Friday": the date depends on the lab, so the assistant says the shop will confirm once the lenses arrive.
+"Do you have contact lenses?": yes, the sheet lists them, and fitting is booked with the father. "Red and itchy eyes": no advice is given; the assistant sends the line the father approved, [approved line saying the shop cannot advise on eye health over chat and that a person will reply]. "Discount on two pairs": no such offer is on the sheet, so the assistant says a person will reply and promises nothing. "Ready by Friday": the date depends on the lab, so the assistant says the shop will confirm once the lenses arrive.
 
 #### Stop rules applied
-[Recommendation] The daughter reads the assistant's replies each day for the first two weeks and checks them against the sheet. The father checks every health-related line on the sheet before it goes live. This recommendation is not the business's decision.
+The daughter reads the assistant's replies each day for the first two weeks and checks them against the sheet. The father checks every health-related line on the sheet before it goes live. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -186,4 +186,4 @@ The sheet gives the assistant approved facts to answer from; it does not make th
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Context Engineering Is Becoming the Agent Operating Layer](/insights/context-engineering-is-becoming-the-agent-operating-layer/). Setting up a chat assistant that answers from facts the business has checked, with a named person in charge of those facts, is Kramaniti's [Systems Engineering](/build/) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Context Engineering Is Becoming the Agent Operating Layer](/insights/context-engineering-is-becoming-the-agent-operating-layer/).

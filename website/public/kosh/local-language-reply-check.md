@@ -114,7 +114,7 @@ Look at this checklist again after the first month, whenever you add a language,
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample Ayurvedic wellness products shop in Bengaluru takes orders on WhatsApp. Most customers write in English or Kannada, and a growing number write in Tamil. The owner has switched on an AI assistant for replies and wants to know whether the Kannada and Tamil replies can be trusted before letting them go out on their own.
 
@@ -125,15 +125,15 @@ Demonstration inputs only. Languages: Kannada (checker: the shop manager), Tamil
 ### Example output
 
 #### Mistake log entries
-[Fact within this demonstration] Tamil: a customer asked whether a hair oil was in stock. The draft answered in Hindi. Marked "wrong language", blocked, the checker replied in Tamil, and Tamil replies went back to a person to write until the instructions were fixed.
+Tamil: a customer asked whether a hair oil was in stock. The draft answered in Hindi. Marked "wrong language", blocked, the checker replied in Tamil, and Tamil replies went back to a person to write until the instructions were fixed.
 
-[Fact within this demonstration] Kannada: a customer asked what a herbal powder is for. The draft said it "cures" acidity. Marked "promise", blocked, and Kannada replies went back to a person to write until the instructions were fixed.
+Kannada: a customer asked what a herbal powder is for. The draft said it "cures" acidity. Marked "promise", blocked, and Kannada replies went back to a person to write until the instructions were fixed.
 
 #### What the review found
-[Inference] Both mistakes came from the instructions, not the language itself: the assistant was not told to always answer in the customer's language, and it was not told that product benefits must come word for word from the approved descriptions.
+Both mistakes came from the instructions, not the language itself: the assistant was not told to always answer in the customer's language, and it was not told that product benefits must come word for word from the approved descriptions.
 
 #### Next step
-[Recommendation] Add both rules to the assistant's instructions, add approved one-line product descriptions to the fact sheet, and keep every reply checked in both languages until the owner is satisfied. This recommendation is not the business's decision.
+Add both rules to the assistant's instructions, add approved one-line product descriptions to the fact sheet, and keep every reply checked in both languages until the owner is satisfied. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -145,4 +145,4 @@ The template helps a fluent person check AI replies in your customers' languages
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers or languages. Reuse terms have not yet been published. Background reading: [AI Observability Is Becoming the Trust Layer](/insights/ai-observability-is-becoming-the-trust-layer/), on being able to see what an AI system actually said and why, and [The Exception Log Is a System Design Tool](/insights/the-exception-log-is-a-system-design-tool/), on turning repeated corrections into fixes. Keeping an assistant checked, adjusted and trusted after it goes live is part of Kramaniti's [Complete Lifecycle Retainer](/retainer/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers or languages. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [AI Observability Is Becoming the Trust Layer](/insights/ai-observability-is-becoming-the-trust-layer/), on being able to see what an AI system actually said and why, and [The Exception Log Is a System Design Tool](/insights/the-exception-log-is-a-system-design-tool/), on turning repeated corrections into fixes.

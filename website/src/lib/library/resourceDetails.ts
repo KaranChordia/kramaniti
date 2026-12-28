@@ -632,23 +632,71 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "Not a monitoring service or guarantee of delivery or accuracy; no live actions or automatic retries.",
     related: ["test-before-build-sheet", "exception-log", "human-review-gate", "weekly-owner-summary", "model-change-check"],
   },
+  "meeting-notes-to-actions": {
+    outcome:
+      "A short action list from one meeting: each action has an owner, a due date or a visible blank, and a source line from the notes, confirmed by a named person before anyone treats it as agreed.",
+    question:
+      "What was decided, who owns each action, and which items still have no owner or date?",
+    requires: [
+      "Notes from one meeting, with the date and who attended",
+      "The person who ran the meeting, or another named person who can confirm the list",
+      "A place the confirmed list will live",
+    ],
+    check:
+      "Every action traces to a note line; owners and dates come from the notes or stay blank; decisions, questions and unowned items are separate; the meeting owner confirms the list before it is shared.",
+    limit:
+      "This brief can only use the notes you supply. It does not decide who should own the work, and a draft list is not approval to change scope, price or a client date.",
+    related: ["decision-record", "client-project-status-update", "human-review-gate"],
+  },
+  "client-project-status-update": {
+    outcome:
+      "A weekly client status draft built only from the project tracker, agreed notes and approved facts, with delays, extra work and dates left for a named person to confirm before anything is sent.",
+    question:
+      "Which project records may the update use, and who confirms dates, delays and extra work before the client sees it?",
+    requires: [
+      "The current project tracker or task list for one client project",
+      "Notes from this week’s meetings or site visits that the client may hear about",
+      "The last update the client received",
+      "A named person who approves every client update before it is sent",
+    ],
+    check:
+      "Every status line traces to the tracker or an approved note; unconfirmed dates, extra work and delays are held; the named approver records a decision before sending.",
+    limit:
+      "This brief prepares a draft. It cannot confirm vendor dates or change scope, and a draft is not approval to send.",
+    related: ["meeting-notes-to-actions", "human-review-gate", "proposal-quote-drafting-brief"],
+  },
+  "ai-pilot-scope-sheet": {
+    outcome:
+      "A one-page scope for one small AI pilot: the job, the approved inputs, what the pilot may and may not do, how you will know it helped, who owns it, and the date you will stop or continue.",
+    question:
+      "What one job would this pilot support, what may it not do, and how will you decide after the review date?",
+    requires: [
+      "One workflow that already happens, with a named person who does it today",
+      "A written constraint or a short note of why this job was chosen",
+      "A named owner who can stop the pilot",
+    ],
+    check:
+      "The pilot names one job; approved and forbidden inputs are explicit; success and fail conditions are written; an owner and a stop owner are named; no tool was connected before the sheet was reviewed.",
+    limit:
+      "This sheet scopes a pilot. It does not prove that a tool will work, save time or be safe with your data. A filled sheet is not approval to connect live channels.",
+    related: ["constraint-pick-sheet", "test-before-build-sheet", "thirty-day-workflow-check"],
+  },
+  "thirty-day-workflow-check": {
+    outcome:
+      "A 30-day check that compares the original job with what actually happened, using records you have, and a named decision to keep, change or stop.",
+    question:
+      "After about 30 days, did this workflow help the original job, and should it be kept, changed or stopped?",
+    requires: [
+      "The original brief, pilot sheet or process note for one workflow",
+      "The drafts, logs, corrections or sample outputs from that period, if they exist",
+      "A named owner who can decide to keep, change or stop the workflow",
+    ],
+    check:
+      "The original job and stop rules were pulled or marked missing; counts come from records or stay blank; missed stop rules are visible; keep, change or stop is recorded by the named owner.",
+    limit:
+      "This checklist reviews one workflow after about 30 days. It does not prove return on investment, and a thin record will produce a thin check.",
+    related: ["ai-pilot-scope-sheet", "exception-log", "human-review-gate"],
+  },
 };
 
-export const researchCollection = [
-  {
-    id: "research-synthesis-agent",
-    step: "Frame the decision",
-    handoff: "Produce the evidence brief and name what is still unknown.",
-  },
-  {
-    id: "source-checking-skill",
-    step: "Check the claims",
-    handoff: "Carry the brief forward. Verify the wording against its sources.",
-  },
-  {
-    id: "human-review-gate",
-    step: "Make the human call",
-    handoff:
-      "Present the checked brief and exact next action to the decision owner.",
-  },
-];
+export { researchCollection } from "./collections.ts";

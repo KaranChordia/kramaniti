@@ -75,7 +75,7 @@ A named deputy, peer check or log-and-proceed path is allowed only when all of t
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample six-person boutique architecture studio in Bengaluru designs small commercial fit-outs. The founder reviews almost every proposal, website update, hire note and tool request. Routine work waits even when a senior associate or studio manager could safely decide.
 
@@ -86,23 +86,23 @@ Demonstration inputs only: six recurring queues. (1) Fee proposals for fit-out p
 ### Example output
 
 #### Row 1: fee proposals under the set size
-[Fact within this demonstration] Fee proposals currently wait in the founder’s inbox even when they reuse the studio’s standard rate card.
+Fee proposals currently wait in the founder’s inbox even when they reuse the studio’s standard rate card.
 Default path: Named deputy may approve. Why: The rate card and scope checklist already exist. Time limit: [Two working days]. Escalation: Founder.
-[Inference] The deputy path only holds while the proposal stays inside the written rate card and checklist.
+The deputy path only holds while the proposal stays inside the written rate card and checklist.
 
 #### Row 2: public website project pages
-[Fact within this demonstration] Project pages go live on the studio site and may include claims about outcomes.
+Project pages go live on the studio site and may include claims about outcomes.
 Default path: Founder must review. Why: Brand-new claim and public wording. Time limit: [Before publish]. Escalation: Hold publish.
-[Recommendation] Keep public pages on founder review until an approved claim list exists. This recommendation is not the founder’s decision.
+Keep public pages on founder review until an approved claim list exists. This recommendation is not the founder’s decision.
 
 #### Row 3: junior hire offer letters
 Decision path: Named deputy may approve when the role, salary band and start date match a band the founder has already written down.
 Owner for deputy path: [Name the studio manager]. Escalation: Founder if the band is new or unclear.
 
 #### Row 4: supplier credit notes under the set amount
-[Fact within this demonstration] Credits touch money.
+Credits touch money.
 Default path: Founder must review above the set amount; Named deputy may approve at or below it when the supplier invoice is on file.
-[Recommendation] Keep anything above the set amount with the founder. Do not auto-approve credits.
+Keep anything above the set amount with the founder. Do not auto-approve credits.
 
 #### Row 5: new design-tool logins that touch client files
 Default path: Founder must review. Why: Irreversible system change and client file access.
@@ -122,4 +122,4 @@ The rules record who may decide; they do not prove a decision was wise, lawful o
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Founder Review Should Be Conditional, Not Constant](/insights/founder-review-should-be-conditional-not-constant/). Conditional review rules after launch are part of Kramaniti’s [Complete Lifecycle Retainer](/#services).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Founder Review Should Be Conditional, Not Constant](/insights/founder-review-should-be-conditional-not-constant/).

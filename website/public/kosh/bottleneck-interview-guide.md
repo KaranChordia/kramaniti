@@ -18,7 +18,7 @@ A short interview record that shows where work waits, repeats or depends on one 
 
 1. Choose one process and book two short conversations: the founder or owner, and one frontline person who does the work day to day.
 2. Ask where work waits, what gets repeated and who is needed for each stuck point. Write what you hear; leave blanks visible rather than guessing.
-3. Agree one bottleneck to address first, name an owner and what better would look like. Money, legal exposure or a customer promise stays with a named human the same day.
+3. Agree one bottleneck to address first, name an owner and what better would look like. Do not treat the interview notes as approval to change prices, staffing or what customers are promised.
 
 ## Working template
 
@@ -86,7 +86,7 @@ Review date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample four-person family-run dental clinic in Bengaluru runs three chairs. The owners feel that patient flow and follow-up are slow, but nobody has yet asked the people at reception and chair-side where work actually sticks.
 
@@ -97,33 +97,33 @@ Demonstration inputs only: two short interviews about the path from enquiry to b
 ### Example output
 
 #### Interview header
-[Fact within this demonstration] Process under review: enquiry to booked appointment and day-of check-in. Who was asked: clinic owner and reception lead.
+Process under review: enquiry to booked appointment and day-of check-in. Who was asked: clinic owner and reception lead.
 
 #### Capture row 1: phone and WhatsApp enquiries
-[Fact within this demonstration] Enquiries land on a shared phone and a WhatsApp account that several people open.
+Enquiries land on a shared phone and a WhatsApp account that several people open.
 Where it waits: unanswered messages when both chairs and reception are busy.
 Who is needed: whoever is free; no named owner for same-day replies.
 How often: [Leave blank; not measured in this demonstration].
-[Inference] Shared ownership may leave messages waiting. Impact has not been measured.
+Shared ownership may leave messages waiting. Impact has not been measured.
 
 #### Capture row 2: confirming chair and dentist time
-[Fact within this demonstration] Reception checks the diary, then often waits for the owner to confirm which dentist and chair can take the slot.
+Reception checks the diary, then often waits for the owner to confirm which dentist and chair can take the slot.
 Where it waits: confirmation before the booking is sent to the patient.
 Who is needed: the owner for many non-routine slots.
-[Inference] Owner confirmation may be a one-person bottleneck for non-routine bookings.
+Owner confirmation may be a one-person bottleneck for non-routine bookings.
 
 #### Capture row 3: day-of file and consent pack
 What happens: paper forms and the digital note are assembled when the patient arrives.
 Where it waits: [Incomplete pack details not captured in the interviews].
 Who is needed: reception and the chair-side assistant.
-[Recommendation] Do not invent a tool here. First name who owns same-day enquiry replies and which bookings need owner confirmation. This recommendation is not the clinic’s decision.
+Do not invent a tool here. First name who owns same-day enquiry replies and which bookings need owner confirmation. This recommendation is not the clinic’s decision.
 
 #### One bottleneck to address first
 Evidence: both interviews pointed to waiting on owner confirmation before many bookings go out.
 Owner for the next look: [Name the clinic owner].
 What better would look like: reception can confirm routine slots against a written rule without waiting.
 Review date: [Two weeks].
-[Recommendation] Write the routine-slot rule before buying any booking product. Keep money and clinical promises with the named owner.
+Write the routine-slot rule before buying any booking product. Keep money and clinical promises with the named owner.
 
 ## Quality check
 
@@ -135,4 +135,4 @@ The interview shows where people say work waits; it does not prove cost, frequen
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Map the Work-As-Done Before You Build](/insights/map-the-work-as-done-before-you-build/). Mapping where work waits, before you choose a tool, is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Map the Work-As-Done Before You Build](/insights/map-the-work-as-done-before-you-build/).

@@ -124,7 +124,7 @@ Record the result of each case before using this gate on a live action.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample textile wholesale desk in Surat has a revised dealer price list ready to send on WhatsApp. The list includes two new rates and a line that says “dispatch within 48 hours”. Dispatch timing has not been confirmed with the warehouse. The owner is travelling. A coordinator asks whether the list can go out today.
 
@@ -159,4 +159,4 @@ This gate records a decision on one live action. It does not prove that the pers
 
 ## Edition notes
 
-Version 1.2 sharpens this template as a lightweight pre-launch and live sign-off gate. It sits after claim checking and before a send, publish, payment or connection. Standing rules for when the founder must review stay in [Decide when the founder needs to review work](/conditional-founder-review-rules/). The lasting note of what was decided and why stays in [Write decisions down where the work happens](/decision-record/). Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published.
+Version 1.2 sharpens this template as a lightweight pre-launch and live sign-off gate. It sits after claim checking and before a send, publish, payment or connection. Standing rules for when the founder must review stay in [Decide when the founder needs to review work](/conditional-founder-review-rules/). The lasting note of what was decided and why stays in [Write decisions down where the work happens](/decision-record/). Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).

@@ -152,7 +152,7 @@ Review repeat errors to improve field definitions, scan quality or intake instru
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. All documents, names, identifiers, values and review outcomes below are fictional paper examples. No tool was connected to a live register, and no extraction accuracy was measured.
+Illustrative scenario, not a client case study. All documents, names, identifiers, values and review outcomes below are fictional.
 
 A small Bengaluru packaging supplier receives PDF supplier invoices from several vendors. Its accounts assistant wants to turn the documents into a staging spreadsheet for review, without letting an AI tool post to its accounts or move money.
 
@@ -192,7 +192,7 @@ The partial excerpt shows how the review works; the fictional checker also check
 
 Document A: [Illustrative decision] the fictional accounts owner approves this reviewed staging row for a manual register-entry step. No actual data entry has happened.
 
-Document B: [Recommendation] hold the entire record and add the missing page 2 item as a visible correction to a new draft version. A checker must confirm all fields and both rows again: ₹1,200 + ₹600 = ₹1,800; ₹1,800 + ₹324 = ₹2,124. Recheck document identity against the receiving register before the actual owner decides. The corrected arithmetic is a paper check only; approval remains pending. Do not post either additional data or payment from this example.
+Document B: hold the entire record and add the missing page 2 item as a visible correction to a new draft version. A checker must confirm all fields and both rows again: ₹1,200 + ₹600 = ₹1,800; ₹1,800 + ₹324 = ₹2,124. Recheck document identity against the receiving register before the actual owner decides. The corrected arithmetic is a paper check only; approval remains pending. Do not post either additional data or payment from this example.
 
 Log: INV-018 / draft v1, continuation row missing, source page 2, correction owner [accounts assistant], recheck owner [accounts checker], status open.
 
@@ -213,4 +213,4 @@ The template is intended for small, human-reviewed batches; do not infer that an
 
 ## Edition notes
 
-New in Kosh at version 1.0. Provider-neutral Markdown instructions; no installation, tool access or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. The demonstration is a manually reasoned illustration, not live tool testing. Reuse terms have not yet been published.
+New in Kosh at version 1.0. Provider-neutral Markdown instructions; no installation, tool access or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. The demonstration is a manually reasoned illustration, not live tool testing. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).

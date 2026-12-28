@@ -102,7 +102,7 @@ Once a month, look back at what was posted: which posts brought questions or enq
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample boutique wedding and event planner in Bengaluru, run by two partners with a small team, posts on Instagram and WhatsApp status. Posting has been patchy: a burst before the wedding season, then weeks of nothing, and some captions written by a freelancer promised things the team does not actually do.
 
@@ -113,17 +113,17 @@ Demonstration inputs only. Notes from one week: a mehendi setup finished on a ra
 ### Example output
 
 #### This week's plan
-[Fact within this demonstration] Post 1 (Instagram): the rainy-day mehendi move, told as the steps the team took, using the photos the couple agreed to and no names.
+Post 1 (Instagram): the rainy-day mehendi move, told as the steps the team took, using the photos the couple agreed to and no names.
 
-[Fact within this demonstration] Post 2 (WhatsApp status): a plain answer to "how early should we book a venue", written from the partners' own advice, with no promise about availability.
+Post 2 (WhatsApp status): a plain answer to "how early should we book a venue", written from the partners' own advice, with no promise about availability.
 
-[Fact within this demonstration] Cut: the flower supplier test, because the result is not known yet and the engagement couple has not been asked about photos.
+Cut: the flower supplier test, because the result is not known yet and the engagement couple has not been asked about photos.
 
 #### What the approver changed
-[Fact within this demonstration] The AI draft for post 1 said the team "never lets weather ruin a wedding". The partner cut that line because no one can promise it, and kept the factual description of what was done that day.
+The AI draft for post 1 said the team "never lets weather ruin a wedding". The partner cut that line because no one can promise it, and kept the factual description of what was done that day.
 
 #### Next step
-[Recommendation] Ask for photo permission at the booking stage instead of after the event, and add "we do not publish prices" to the AI's instructions before the next drafts are written. This recommendation is not the business's decision.
+Ask for photo permission at the booking stage instead of after the event, and add "we do not publish prices" to the AI's instructions before the next drafts are written. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -135,4 +135,4 @@ The template helps you post about real work without overstating it; it does not 
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers or social platforms. Reuse terms have not yet been published. Background reading: [The Content Calendar Needs a Source Route](/insights/the-content-calendar-needs-a-source-route/), on starting a content plan from real operating signals, and [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/), on checking what a message promises before it is published. Keeping posts, messaging and the systems behind them steady month after month is part of Kramaniti's [Complete Lifecycle Retainer](/retainer/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers or social platforms. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Content Calendar Needs a Source Route](/insights/the-content-calendar-needs-a-source-route/), on starting a content plan from real operating signals, and [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/), on checking what a message promises before it is published.

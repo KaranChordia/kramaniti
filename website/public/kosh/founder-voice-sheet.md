@@ -139,7 +139,7 @@ Date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample solo-founder interior design studio in Bengaluru designs homes and small offices. The founder meets every client and signs off every design. A junior designer and an AI tool now draft client emails, project updates and Instagram captions, and the founder has been rewriting most of them late at night.
 
@@ -150,19 +150,19 @@ Demonstration inputs only. No real clients, projects, prices or results are used
 ### Example output
 
 #### How the founder sounds, in plain words
-[Fact within this demonstration] Says what is done first, then what is next, then asks one question. Describes materials and light plainly instead of using praise words. Apologises once, gives the reason and the new date, and moves on.
+Says what is done first, then what is next, then asks one question. Describes materials and light plainly instead of using praise words. Apologises once, gives the reason and the new date, and moves on.
 
 #### Things a draft must never do
-[Fact within this demonstration] Use praise words such as "luxurious", "timeless elegance", "sanctuary" or "dream home". Post a client's home without written permission.
+Use praise words such as "luxurious", "timeless elegance", "sanctuary" or "dream home". Post a client's home without written permission.
 
 #### When the founder still checks before it goes out
-[Fact within this demonstration] Any post that shows a client's home, any update about a delay or extra cost, and the first email to every new client.
+Any post that shows a client's home, any update about a delay or extra cost, and the first email to every new client.
 
 #### Next draft checked against the sheet
-[Inference] The junior designer's draft caption for a finished study room describes the cane shutters and the morning light, and names no client. It follows the sheet, so the founder only needs to confirm that the client's written permission to post is on file.
+The junior designer's draft caption for a finished study room describes the cane shutters and the morning light, and names no client. It follows the sheet, so the founder only needs to confirm that the client's written permission to post is on file.
 
 #### Next step
-[Recommendation] For the next two weeks the founder marks up drafts against the sheet rather than rewriting them, and the junior designer adds every change to the change log. This recommendation is not the business's decision.
+For the next two weeks the founder marks up drafts against the sheet rather than rewriting them, and the junior designer adds every change to the change log. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -174,4 +174,4 @@ The sheet helps people and AI sound like the founder; it does not make a draft a
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [The Founder’s Judgment Is a Content Standard](/insights/the-founders-judgment-is-a-content-standard/). Turning the founder's judgment into written standards that the team and AI tools can follow, and keeping them current as the business grows, is part of Kramaniti's [Complete Lifecycle Retainer](/retainer/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Founder’s Judgment Is a Content Standard](/insights/the-founders-judgment-is-a-content-standard/).

@@ -109,7 +109,7 @@ When the same complaint comes up again, who looks at the cause:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run South Indian restaurant in Jayanagar gets reviews on Google and two delivery apps. The son reads them on his phone late at night and replies when he can, sometimes too sharply. His mother, who runs the kitchen, wants complaints about food answered calmly and wants to know about them first.
 
@@ -120,15 +120,15 @@ Demonstration inputs only. Names and review text are placeholders, not real revi
 ### Example output
 
 #### Business and owner
-[Fact within this demonstration] The son reads reviews each morning. The mother approves complaint replies. The son calls or messages customers when an order went wrong.
+The son reads reviews each morning. The mother approves complaint replies. The son calls or messages customers when an order went wrong.
 
 #### Today's drafts
-[Inference] Review A is praise. Draft: "Thank you, [first name]. We are glad you enjoyed the ghee roast and the coffee. See you again soon. [son's name], [restaurant name]."
+Review A is praise. Draft: "Thank you, [first name]. We are glad you enjoyed the ghee roast and the coffee. See you again soon. [son's name], [restaurant name]."
 Review B is a complaint about a delivery order. Draft for the mother to approve: "Sorry about the cold sambar and the missing vada, [first name]. That is not how we want an order to reach you. Please message us on [contact] so we can sort it out. [son's name], [restaurant name]." No refund or free meal is mentioned in public.
 Review C mentions feeling unwell, so no public reply is drafted. It goes straight to the mother under the stop rules.
 
 #### Stop rules applied
-[Recommendation] The mother reads the Review B draft before it is posted, and the son contacts the customer privately. The mother decides how to respond to Review C and whether anyone else needs to be told. This recommendation is not the business's decision.
+The mother reads the Review B draft before it is posted, and the son contacts the customer privately. The mother decides how to respond to Review C and whether anyone else needs to be told. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -140,4 +140,4 @@ The template helps you answer reviews promptly and in your own voice; it does no
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/). Setting up practical AI help around one customer-facing job, with review and handover rules, is Kramaniti's [Systems Engineering](/build/) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Route the Claim Before You Polish the Message](/insights/route-the-claim-before-you-polish-the-message/).

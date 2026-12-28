@@ -109,7 +109,7 @@ Record the result of each case before using this brief on live work.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample neighbourhood dental clinic in Pune is deciding whether to open on Saturday mornings. The owner currently pieces the question together from the appointment book, a staff roster and a landlord note. No one has yet written a brief that separates what those papers show from what people are guessing.
 
@@ -152,4 +152,4 @@ This template cannot verify sources you have not supplied, or sources your chose
 
 ## Edition notes
 
-Version 1.2 deepens the original research brief for operator use: approved inputs, stop rules, a review record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Research a decision](/collections/research-a-decision/). Checking claims in a draft is covered by [Check the facts before you publish](/source-checking-skill/). The live sign-off before acting on the brief is covered by [Get sign-off before anything important goes out](/human-review-gate/).
+Version 1.2 deepens the original research brief for operator use: approved inputs, stop rules, a review record and a four-case test before live use. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Research a decision](/collections/research-a-decision/). Checking claims in a draft is covered by [Check the facts before you publish](/source-checking-skill/). The live sign-off before acting on the brief is covered by [Get sign-off before anything important goes out](/human-review-gate/).

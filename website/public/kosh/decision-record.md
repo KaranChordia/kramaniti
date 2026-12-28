@@ -75,7 +75,7 @@ Earlier revisit triggers (for example a missed review, a client complaint, a rul
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample four-person chartered accountancy practice in Bengaluru (two partners and two juniors handling filings and client queries) keeps changing which partner reviews which filings and when a junior may send a draft return to a client. The rules live in WhatsApp. Nobody has a short written record next to the filing work.
 
@@ -86,15 +86,15 @@ Demonstration inputs only. No filing volumes, client counts or fee figures are u
 ### Example output
 
 #### Record header
-[Fact within this demonstration] Workflow: sending draft GST returns to clients. Where the record lives: a pinned note in the practice’s filing channel and a one-line field on the client’s filing checklist. Record owner: [Name the partner who owns GST review]. Date written: [Today’s date in the practice].
+Workflow: sending draft GST returns to clients. Where the record lives: a pinned note in the practice’s filing channel and a one-line field on the client’s filing checklist. Record owner: [Name the partner who owns GST review]. Date written: [Today’s date in the practice].
 
 #### What was decided
-[Fact within this demonstration] A junior may send a draft GST return to a client only after [Name the reviewing partner] has checked the numbers for that client type. Until that check is done, the draft stays internal. Out of scope: advice on positions the client has not already agreed, and any final filing.
+A junior may send a draft GST return to a client only after [Name the reviewing partner] has checked the numbers for that client type. Until that check is done, the draft stays internal. Out of scope: advice on positions the client has not already agreed, and any final filing.
 
 #### Why and trade-offs
 Context: the same “may I send this draft?” question keeps landing in WhatsApp, and answers disagree.
 Options considered: (1) every draft waits for a partner check before the client sees it; (2) juniors send drafts freely and partners only review on request.
-[Inference] Option 1 slows some client replies but keeps a named person on the numbers before anything leaves the practice. Option 2 is faster in chat but leaves ownership unclear. How often drafts go wrong has not been measured here.
+Option 1 slows some client replies but keeps a named person on the numbers before anything leaves the practice. Option 2 is faster in chat but leaves ownership unclear. How often drafts go wrong has not been measured here.
 
 #### Who decided and when
 Decided by: [Name both partners, or the partner with authority for GST].
@@ -105,7 +105,7 @@ Revisit date: [A date the partners agree, for example the start of the next fili
 Earlier triggers: a draft that reached a client with wrong numbers, a client complaint about a draft, or a partner away for more than a few working days with no backup named.
 
 #### Stop rules applied
-[Recommendation] Keep the approved rule beside the filing checklist, not only in WhatsApp, and do not treat the record as finished until a revisit date and named owner are filled in. This recommendation is not the practice’s decision.
+Keep the approved rule beside the filing checklist, not only in WhatsApp, and do not treat the record as finished until a revisit date and named owner are filled in. This recommendation is not the practice’s decision.
 
 ## Quality check
 
@@ -117,4 +117,4 @@ The record captures what the team agreed and where to find it; it does not prove
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Put the Decision Record Where the Work Happens](/insights/put-the-decision-record-where-the-work-happens/). Keeping decision records beside the work is part of Kramaniti’s [Retainer](/retainer/) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Put the Decision Record Where the Work Happens](/insights/put-the-decision-record-where-the-work-happens/).

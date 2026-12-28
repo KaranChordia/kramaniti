@@ -9,10 +9,11 @@ import {
   parseLibrarySort,
   sortLibraryItems,
 } from "../src/lib/library/libraryData.ts";
+import { resourceDetails } from "../src/lib/library/resourceDetails.ts";
 import {
-  resourceDetails,
+  koshCollections,
   researchCollection,
-} from "../src/lib/library/resourceDetails.ts";
+} from "../src/lib/library/collections.ts";
 import {
   workingTemplate,
   validateAdaptation,
@@ -30,8 +31,11 @@ test("every resource has a usable, separate template and labelled demonstration"
     );
     assert.ok(text.includes("## How to use"));
     assert.ok(text.includes("## Quality check"));
-    assert.ok(text.includes("illustrative scenario, not a client case study"));
+    assert.ok(/illustrative scenario, not a client case study/i.test(text));
     assert.ok(text.includes("## Limits and human review"));
+    assert.ok(text.includes("CC BY 4.0"));
+    assert.ok(text.includes("https://creativecommons.org/licenses/by/4.0/"));
+    assert.ok(!text.includes("Reuse terms have not yet been published"));
     assert.ok(
       resourceDetails[item.id].related.every((id) =>
         libraryItems.some((item) => item.id === id),
@@ -49,6 +53,14 @@ test("every resource has a usable, separate template and labelled demonstration"
   assert.ok(
     researchCollection.every((step) =>
       libraryItems.some((item) => item.id === step.id),
+    ),
+  );
+  assert.equal(koshCollections.length, 4);
+  assert.ok(
+    koshCollections.every((collection) =>
+      collection.steps.every((step) =>
+        libraryItems.some((item) => item.id === step.id),
+      ),
     ),
   );
 });

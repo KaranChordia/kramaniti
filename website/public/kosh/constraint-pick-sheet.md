@@ -18,7 +18,7 @@ A one-page sheet that names the single constraint to address first, with evidenc
 
 1. Describe one route where value slows down. Stay with what already happens; do not invent tools yet.
 2. Name one constraint with evidence, an owner and what better would look like. Leave blanks visible rather than guessing.
-3. Use the stop rules before any tool shortlist. Money, legal exposure or a customer promise stays with a named human the same day.
+3. Use the stop rules before any tool shortlist. Do not buy software or change a customer promise from this sheet alone.
 
 ## Working template
 
@@ -72,7 +72,7 @@ One sentence that describes a better state in plain terms. Do not name a tool.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample five-person tutoring centre with two locations in Bengaluru runs weekday after-school sessions. The owners keep shortlisting booking apps and WhatsApp bots, but nobody has yet named the one wait that actually slows new enrolments across both sites.
 
@@ -83,20 +83,20 @@ Demonstration inputs only: one route from parent enquiry to first paid trial cla
 ### Example output
 
 #### Sheet header
-[Fact within this demonstration] Route under review: parent enquiry to first paid trial class across two locations. Sheet owner: [Name the centre owner].
+Route under review: parent enquiry to first paid trial class across two locations. Sheet owner: [Name the centre owner].
 
 #### Decision option
 Decision: Pick this constraint.
-[Inference] Other frictions exist, but the interviews and notes point to one wait that blocks both locations.
+Other frictions exist, but the interviews and notes point to one wait that blocks both locations.
 
 #### Constraint statement
 Trial class slots only get confirmed after the owner checks both location diaries by hand and replies on WhatsApp.
 
 #### Evidence
-[Fact within this demonstration] Front desk at location A writes enquiries in a notebook; location B uses a shared chat. The owner is the only person who says yes to a trial slot at either site.
+Front desk at location A writes enquiries in a notebook; location B uses a shared chat. The owner is the only person who says yes to a trial slot at either site.
 Where work waits: confirmation before the parent is told a time.
 What is still unknown: [How often parents drop off while waiting; leave blank].
-[Inference] Owner confirmation may be the limiting point for new trials. Impact has not been measured.
+Owner confirmation may be the limiting point for new trials. Impact has not been measured.
 
 #### Owner
 Named owner for the next look: [Name the centre owner].
@@ -107,7 +107,7 @@ Review date: [Two weeks].
 Front desk can confirm routine weekday trial slots against a written rule without waiting for the owner on every message.
 
 #### Stop rules applied
-[Recommendation] Write the routine-slot rule and name who may confirm it before shortlisting any booking product or WhatsApp bot. Keep fees, refunds and promises to parents with the named owner. This recommendation is not the centre’s decision.
+Write the routine-slot rule and name who may confirm it before shortlisting any booking product or WhatsApp bot. Keep fees, refunds and promises to parents with the named owner. This recommendation is not the centre’s decision.
 
 ## Quality check
 
@@ -119,4 +119,4 @@ The sheet records which constraint you chose to address first; it does not prove
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Pick the Constraint Before You Pick the Build](/insights/pick-the-constraint-before-you-pick-the-build/). Choosing the one constraint before any build is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Pick the Constraint Before You Pick the Build](/insights/pick-the-constraint-before-you-pick-the-build/).

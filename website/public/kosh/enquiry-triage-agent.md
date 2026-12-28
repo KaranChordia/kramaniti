@@ -83,7 +83,7 @@ Run at least these past cases: a routine price question, a discount request, a c
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run electrical supplies distributor in Bengaluru receives enquiries from contractors and shop owners on WhatsApp and a shared email inbox. The owner’s son currently answers most of them in the evening.
 
@@ -96,7 +96,7 @@ Demonstration inputs only: three messages received in one morning. One asks whet
 #### Message 1: availability
 Type: Product or availability question.
 Draft (unapproved): “Thank you for your message. The white finish is in our current catalogue. We will check stock and confirm.”
-[Fact within this demonstration] The stock rule does not allow confirming stock without the godown check, so the draft does not promise it.
+The stock rule does not allow confirming stock without the godown check, so the draft does not promise it.
 
 #### Message 2: bulk rate
 Type: Price or quotation request. Handed over to [Name the owner].
@@ -106,7 +106,7 @@ Draft (unapproved): “Thank you. [Name] will get back to you about the rate for
 #### Message 3: damaged goods
 Type: Complaint. Handed over to [Name the person who handles returns].
 Draft (unapproved): “We are sorry to hear this. We have passed your message to [Name], who will call you about it.”
-[Recommendation] Ask the customer for a photo only if the owner agrees that this is the usual process.
+Ask the customer for a photo only if the owner agrees that this is the usual process.
 
 #### Handover
 All three drafts wait for a person to approve, edit or discard them before anything is sent.
@@ -121,4 +121,4 @@ This brief does not connect to WhatsApp or email by itself, and it cannot check 
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Let the Repeated Question Pick the System](/insights/let-the-repeated-question-pick-the-system/). Building practical AI support around one workflow, with handover and review rules, is Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Let the Repeated Question Pick the System](/insights/let-the-repeated-question-pick-the-system/).

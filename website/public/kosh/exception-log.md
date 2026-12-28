@@ -82,7 +82,7 @@ Choose one outcome:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample D2C home-textiles brand uses AI-drafted replies for order-status messages. Its small customer care team keeps editing some drafts before sending.
 
@@ -93,16 +93,16 @@ Demonstration inputs only: five exceptions logged over two weeks. Three were cor
 ### Example output
 
 #### Pattern 1: delivery dates
-[Fact within this demonstration] Three of the five entries corrected a delivery date in a drafted reply.
-[Inference] The draft may be reading the dispatch date rather than the courier’s latest estimate. This has not been checked.
+Three of the five entries corrected a delivery date in a drafted reply.
+The draft may be reading the dispatch date rather than the courier’s latest estimate. This has not been checked.
 Class: Source problem. Write-back target: the order record field the draft reads from.
 
 #### Pattern 2: refund request
-[Fact within this demonstration] One drafted reply answered a refund request with a generic apology.
+One drafted reply answered a refund request with a generic apology.
 Class: Policy boundary. Refunds involve money and a customer promise.
 
 #### Recommended changes
-[Recommendation] Ask the operations lead to confirm which date field the drafts use before changing the instructions. Add a rule that any message mentioning a refund is routed to the care lead without a drafted reply.
+Ask the operations lead to confirm which date field the drafts use before changing the instructions. Add a rule that any message mentioning a refund is routed to the care lead without a drafted reply.
 
 #### Closed entries
 Size exchange: no change; genuine one-off judgment, recorded.
@@ -119,4 +119,4 @@ A log shows what people noticed and recorded, not everything that went wrong, so
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [The Exception Log Is a System Design Tool](/insights/the-exception-log-is-a-system-design-tool/). Regular reviews and workflow improvements after launch are part of Kramaniti’s [Complete Lifecycle Retainer](/#services).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Exception Log Is a System Design Tool](/insights/the-exception-log-is-a-system-design-tool/).

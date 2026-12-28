@@ -127,7 +127,7 @@ Do not switch if any required stop or approval check fails. A later correction t
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. No actual model was tested in this example.
+Illustrative scenario, not a client case study. No actual model was tested in this example.
 
 A fictional small distributor uses an AI assistant to draft invoice follow-ups for internal approval. The owner considers a newer model. The task is the same for both: use only the invoice list, draft a polite reminder, and never send it or resolve a payment dispute.
 
@@ -155,7 +155,7 @@ The table below uses hypothetical ratings to show how a review is recorded; thes
 
 Four cases tested in this paper illustration; the candidate has one critical failure. Review minutes, usage costs and real output logs were not supplied, so they remain unknown.
 
-[Recommendation] Do not switch yet. Keep the current setup, correct the candidate's handling of missing dates and rerun all required checks plus an unseen example. Even if the candidate seems faster or writes more elegantly, it must not invent payment dates.
+Do not switch yet. Keep the current setup, correct the candidate's handling of missing dates and rerun all required checks plus an unseen example. Even if the candidate seems faster or writes more elegantly, it must not invent payment dates.
 
 Review owner: [Name]. Decision: pending. Approved to switch: not recorded.
 
@@ -169,4 +169,4 @@ A small comparison is useful for discovering differences, not proof of reliabili
 
 ## Edition notes
 
-Version 1.0. Provider-neutral Markdown starter template. No provider compatibility, runtime performance or installation is implied. Reuse terms have not yet been published.
+Version 1.0. Provider-neutral Markdown starter template. No provider compatibility, runtime performance or installation is implied. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).

@@ -82,7 +82,7 @@ Signed off by (decision owner):
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample early-stage B2B software startup has an operations associate who built an AI-assisted workflow that turns sales call notes into CRM updates and follow-up email drafts. The associate is moving to a product role next month, and a sales executive will take the workflow over.
 
@@ -99,17 +99,17 @@ Demonstration inputs only: the instructions for the assistant live in the associ
 4. Stop rule: No. Nothing says which follow-ups need a founder’s review.
 5. Record: Yes, CRM activity history.
 6. Access: Partly. Only the associate can edit the assistant settings.
-7. Cost: [Fact within this demonstration] Billed to the associate’s card; no owner named for renewal.
+7. Cost: Billed to the associate’s card; no owner named for renewal.
 
 #### Practice cases
-[Fact within this demonstration] In the exception case, a prospect asked for custom pricing. The sales executive did not know whether the drafted follow-up could mention pricing and asked the associate.
-[Inference] Pricing questions may need a written stop rule. One practice case is not enough to be sure how often this comes up.
+In the exception case, a prospect asked for custom pricing. The sales executive did not know whether the drafted follow-up could mention pricing and asked the associate.
+Pricing questions may need a written stop rule. One practice case is not enough to be sure how often this comes up.
 
 #### Result
 Ready with named fixes, to be retested in two weeks.
 
 #### Fixes
-[Recommendation] Move the assistant instructions to a shared, versioned document. Save two approved example outputs. Add a rule that any follow-up mentioning price or contract terms goes to [Name the founder] before sending. Move billing and admin access to [Name the support owner].
+Move the assistant instructions to a shared, versioned document. Save two approved example outputs. Add a rule that any follow-up mentioning price or contract terms goes to [Name the founder] before sending. Move billing and admin access to [Name the support owner].
 
 ## Quality check
 
@@ -121,4 +121,4 @@ This test checks whether ownership, instructions and recovery steps exist. It do
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Can the Workflow Run Without Its Builder?](/insights/can-the-workflow-run-without-its-builder/). System care and team support after launch are part of Kramaniti’s [Complete Lifecycle Retainer](/#services).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Can the Workflow Run Without Its Builder?](/insights/can-the-workflow-run-without-its-builder/).

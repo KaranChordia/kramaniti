@@ -110,7 +110,7 @@ Keep this sheet with the chosen quote, and look at it again before the next rene
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample small garment manufacturing unit in Bommasandra wants a transport partner to take finished cartons from the unit to buyers' warehouses. The owner has three quotes in three different formats: a PDF, a WhatsApp message and a photo of a printed letterhead. Each one is laid out differently, so it is hard to tell which is really cheaper or what each one covers.
 
@@ -121,16 +121,16 @@ Demonstration inputs only. The vendors are named A, B and C, and every price bel
 ### Example output
 
 #### Side by side comparison
-[Fact within this demonstration] Vendors A and C charge per trip; Vendor B charges a fixed monthly fee with a six-month minimum term. Loading is included by B and C, not by A. Only C mentions damage cover. Only C says how delivery proofs are shared. None of the quotes say whether taxes are included.
+Vendors A and C charge per trip; Vendor B charges a fixed monthly fee with a six-month minimum term. Loading is included by B and C, not by A. Only C mentions damage cover. Only C says how delivery proofs are shared. None of the quotes say whether taxes are included.
 
 #### Questions sent to vendors
-[Fact within this demonstration] Ask A about damage cover and taxes, ask B what happens to the fee in a slow month and how the minimum term ends, and ask C whether taxes are extra.
+Ask A about damage cover and taxes, ask B what happens to the fee in a slow month and how the minimum term ends, and ask C whether taxes are extra.
 
 #### What the comparison shows
-[Inference] The per-trip prices cannot be compared with B's monthly fee until the owner writes down how many trips a normal month needs. Leaving out loading and damage cover may make A look cheaper than it really is once those costs are added.
+The per-trip prices cannot be compared with B's monthly fee until the owner writes down how many trips a normal month needs. Leaving out loading and damage cover may make A look cheaper than it really is once those costs are added.
 
 #### Owner's decision
-[Recommendation] Fill in the gaps in writing first, have the checker tick every figure against the three original quotes, and check the tax question with the unit's CA. Then the owner picks and records the reason. This recommendation is not the business's decision.
+Fill in the gaps in writing first, have the checker tick every figure against the three original quotes, and check the tax question with the unit's CA. Then the owner picks and records the reason. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -142,4 +142,4 @@ The template helps you line up quotes on the same terms and record your choice; 
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Before the Next AI Subscription, Trace the Operating Thread](/insights/before-the-next-ai-subscription-trace-the-operating-thread/), on writing down what a purchase is for and who owns it before you buy, and [Put the Decision Record Where the Work Happens](/insights/put-the-decision-record-where-the-work-happens/). Working out what to buy and where a person must decide is part of Kramaniti's [Foundation Strategy audit](/audit/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Before the Next AI Subscription, Trace the Operating Thread](/insights/before-the-next-ai-subscription-trace-the-operating-thread/), on writing down what a purchase is for and who owns it before you buy, and [Put the Decision Record Where the Work Happens](/insights/put-the-decision-record-where-the-work-happens/).
