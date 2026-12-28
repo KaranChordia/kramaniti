@@ -2,7 +2,7 @@ import { absoluteUrl, KOSH_URL, productUrl, SITE_NAME } from '@/lib/seo';
 import { libraryItems, kindLabels, type LibraryItem } from '@/lib/library/libraryData';
 
 // Structured data for Kosh pages. Built only from data the pages already show.
-// No ratings, reviews or licence claims: reuse terms are not yet published.
+// No ratings or reviews. Licence is CC BY 4.0.
 
 const publisher = {
   '@type': 'Organization',
@@ -61,6 +61,7 @@ export function koshResourceJsonLd(item: LibraryItem) {
         genre: kindLabels[item.kind],
         datePublished: item.created,
         isAccessibleForFree: true,
+        license: 'https://creativecommons.org/licenses/by/4.0/',
         inLanguage: 'en',
         publisher,
         isPartOf: { '@type': 'CollectionPage', name: 'Kramaniti Kosh', url: productUrl(KOSH_URL) },

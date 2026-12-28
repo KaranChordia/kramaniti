@@ -84,7 +84,7 @@ When to ignore or rewrite the output, and what to record when you do:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample five-person branding agency wants to use an AI assistant to draft weekly client status updates from its project tracker and meeting notes. Two designers have already been trying it on their own.
 
@@ -102,8 +102,8 @@ Drafting status updates for active projects; summarising internal meeting notes 
 
 #### Not approved
 Sending any update without the account lead reading it. Pasting unreleased client briefs, contracts or fee details into any tool not approved by the founder.
-[Fact within this demonstration] One unreleased brief has already gone into a free tool.
-[Recommendation] The founder decides whether the client needs to be told, before the packet is shared.
+One unreleased brief has already gone into a free tool.
+The founder decides whether the client needs to be told, before the packet is shared.
 
 #### Review before it leaves the team
 The account lead checks dates, deliverables and anything that sounds like a promise. Any update mentioning a delay, extra rounds or fees goes to the founder.
@@ -112,7 +112,7 @@ The account lead checks dates, deliverables and anything that sounds like a prom
 Questions go to [Name the designer who has used the tool most] on the team chat, with the input and output attached. The founder decides whether to pause the workflow.
 
 #### First-week review
-[Inference] The two designers who tried it first may find the rules restrictive. Their questions from week one are the most useful input for version two of the packet.
+The two designers who tried it first may find the rules restrictive. Their questions from week one are the most useful input for version two of the packet.
 
 ## Quality check
 
@@ -124,4 +124,4 @@ The packet sets out how the team should work; it does not make a tool secure or 
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [The Adoption Packet Before the AI Build](/insights/the-adoption-packet-before-the-ai-build/). Team support and regular reviews after a system goes live are part of Kramaniti’s [Complete Lifecycle Retainer](/#services).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Adoption Packet Before the AI Build](/insights/the-adoption-packet-before-the-ai-build/).

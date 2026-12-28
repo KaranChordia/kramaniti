@@ -18,7 +18,7 @@ A short register of AI ideas, each with a clear decision, a reason, a named owne
 
 1. Gather the ideas that are already floating around. Do not invent new ones yet. Put each on its own row with a plain name.
 2. For every idea, choose one decision option, pick a reason code, name an owner and set a review date. Leave blanks visible rather than guessing.
-3. At the review date, keep, change or close each decision. Money, legal exposure or a customer promise needs a named human the same day, not a later revisit.
+3. At the review date, keep, change or close each decision. If an idea would spend money, create legal exposure or change a customer promise, a named person decides that the same day.
 
 ## Working template
 
@@ -74,7 +74,7 @@ Record one row per idea.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample eight-person early-stage SaaS startup in Bengaluru sells a B2B product. The founders have a long list of AI ideas from the team and from investors. Nobody has yet said which ones they will build, which ones a person should keep, and which ones to leave alone.
 
@@ -85,30 +85,30 @@ Demonstration inputs only: five ideas on a whiteboard. (1) Auto-draft replies to
 ### Example output
 
 #### Row 1: auto-draft product replies
-[Fact within this demonstration] The team already answers the same product questions by hand several times a week.
-Decision: Assist. Reason code: Already covered for the answers that are written down; Founder must decide for anything new.
+The team already answers the same product questions by hand several times a week.
+Decision: Assist. Reason code: Customer promise at stake.
 Owner: [Name the head of customer success]. Review date: [Four weeks].
-[Inference] Drafts may help if they stay inside an approved answer set. That set has not been written yet.
+Drafts may help if they stay inside an approved answer set. That set has not been written yet.
 
 #### Row 2: score trial signups
-[Fact within this demonstration] Sales still opens every trial by hand and has not named what “priority” means.
-Decision: Defer. Reason code: No clear bottleneck; Data not ready.
+Sales still opens every trial by hand and has not named what “priority” means.
+Decision: Defer. Reason code: Data not ready.
 Owner: [Name the founder who owns sales]. Review date: [Next quarter planning].
 
 #### Row 3: weekly investor updates
-Decision: Keep human-led. Reason code: Founder must decide; Attention cost too high.
+Decision: Keep human-led. Reason code: Founder must decide.
 Owner: [Name the CEO]. Review date: [After the next fundraise conversation].
 
 #### Row 4: auto-approve refunds
-[Fact within this demonstration] Refunds involve money and a customer promise.
-Decision: Reject. Reason code: Money or commitment; Customer promise at stake.
-Owner: [Name the operations lead].
-[Recommendation] Keep refunds with a named person. Do not build auto-approval. This recommendation is not a substitute for that person’s policy.
+Refunds involve money and a customer promise.
+Decision: Reject. Reason code: Money or commitment.
+Owner: [Name the operations lead]. Review date: [Next quarterly review].
+Keep refunds with a named person. Do not build auto-approval. This note is not a substitute for that person’s policy.
 
 #### Row 5: summarise support tickets
-Decision: Assist. Reason code: No stronger claim than “help prepare the meeting pack”.
+Decision: Assist. Reason code: Already covered.
 Owner: [Name the product lead]. Review date: [Two sprints].
-[Recommendation] Allow a draft summary for the meeting only. The product lead still chooses what goes on the agenda.
+The product lead already prepares the meeting pack by hand. Allow a draft summary for the meeting only. The product lead still chooses what goes on the agenda.
 
 ## Quality check
 
@@ -120,4 +120,4 @@ The register records choices; it does not prove an idea would work, save money o
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [An AI Audit Should Produce a Non-Build List](/insights/an-ai-audit-should-produce-a-non-build-list/). Choosing what not to automate, before any build, is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [An AI Audit Should Produce a Non-Build List](/insights/an-ai-audit-should-produce-a-non-build-list/).

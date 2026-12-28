@@ -85,7 +85,7 @@ Answer these five questions in writing first. If any answer is blank, treat the 
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample seven-person recruitment consultancy in Bengaluru fills mid-level roles for startups. Over the past year, consultants signed up for AI tools on their own. The founder sees several AI charges on the company card each month and cannot say which ones are still used or what they can see.
 
@@ -96,10 +96,10 @@ Demonstration inputs only. Tools are described by type, not by brand, and amount
 ### Example output
 
 #### Audit header
-[Fact within this demonstration] Audit owner: [Name the founder]. List built from the company card statement and short chats with all seven people.
+Audit owner: [Name the founder]. List built from the company card statement and short chats with all seven people.
 
 #### Tool list
-[Fact within this demonstration] General chat assistant: two consultants pay separately; both use it to draft candidate summaries for clients. Owner: none named.
+General chat assistant: two consultants pay separately; both use it to draft candidate summaries for clients. Owner: none named.
 Meeting note-taker: used by three consultants on candidate calls; recordings and notes stay inside the tool. Owner: none named.
 CV-screening add-on: one consultant tried it once. Renewal date: [copy from the bill].
 Writing extension: free; used by the founder for job adverts; it can read whatever is open in the browser.
@@ -109,10 +109,10 @@ Chat assistant: doubled up; no owner; sees candidate details with no agreed rule
 Note-taker: no owner; sees personal data with no agreed rule; output not saved where the team can find it.
 CV-screening add-on: paid for, but nobody asked says they use it.
 Writing extension: sees client or personal data with no agreed rule, since it can read the open screen.
-[Inference] Candidate personal details are the common thread across most flags. How much each tool costs has not been checked in this demonstration.
+Candidate personal details are the common thread across most flags. How much each tool costs has not been checked in this demonstration.
 
 #### Decisions
-[Recommendation] Chat assistant: merge into one team account with a named owner and a written rule on which candidate details may go in.
+Chat assistant: merge into one team account with a named owner and a written rule on which candidate details may go in.
 Note-taker: keep with a change; name an owner, agree whether candidates are told about recordings, and save accepted notes to the shared candidate file.
 CV-screening add-on: stop at renewal, after the consultant confirms nothing needs exporting.
 Writing extension: need more information; the founder checks what it can read before using it near candidate or client files.
@@ -131,4 +131,4 @@ The audit shows what you use and why; it does not prove that a tool is secure, c
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Before the Next AI Subscription, Trace the Operating Thread](/insights/before-the-next-ai-subscription-trace-the-operating-thread/). Checking which tools support which work, before you add more, is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Before the Next AI Subscription, Trace the Operating Thread](/insights/before-the-next-ai-subscription-trace-the-operating-thread/).

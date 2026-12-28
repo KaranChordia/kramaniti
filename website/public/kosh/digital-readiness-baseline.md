@@ -99,7 +99,7 @@ Review date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run sweets and catering business with two shops in Bengaluru is run by a father and his daughter. The daughter wants to try an ordering app, but nobody has yet written down where orders, stock and supplier dues are kept today.
 
@@ -110,10 +110,10 @@ Demonstration inputs only. No order counts, sales figures or costs are used. Fro
 ### Example output
 
 #### Baseline header
-[Fact within this demonstration] Baseline owner: [Name the daughter]. Who was asked: the father, the daughter, the head cook and the counter lead at the second shop.
+Baseline owner: [Name the daughter]. Who was asked: the father, the daughter, the head cook and the counter lead at the second shop.
 
 #### Where information lives
-[Fact within this demonstration] Catering orders: paper order book at the main shop; the father writes most entries; the second shop has to phone to check.
+Catering orders: paper order book at the main shop; the father writes most entries; the second shop has to phone to check.
 Catering enquiries: the father’s personal WhatsApp; nobody else can see them.
 Supplier dues: accounting software, updated monthly by the outside accountant; the father keeps the bills in a file.
 Milk and ghee stock: kitchen notebook, kept by the head cook.
@@ -127,7 +127,7 @@ Festival batch quantities: High. Only the head cook knows them.
 Price list: Medium. Two copies that may not match.
 Milk and ghee stock: Medium. The notebook stays in the kitchen.
 Supplier dues: Low. The accountant and the bill file both hold it.
-[Inference] Catering orders and enquiries depend on one person and sit where the second shop cannot see them. How often this causes a problem has not been measured in this demonstration.
+Catering orders and enquiries depend on one person and sit where the second shop cannot see them. How often this causes a problem has not been measured in this demonstration.
 
 #### Flags
 Catering orders: only on paper, with no copy.
@@ -136,7 +136,7 @@ Festival batch quantities: only in one person’s head.
 Price list: two versions that do not match.
 
 #### First step card
-[Recommendation] Step: copy each new catering order from the paper book into one shared spreadsheet that both shops can open, using the spreadsheet tool the business already has.
+Step: copy each new catering order from the paper book into one shared spreadsheet that both shops can open, using the spreadsheet tool the business already has.
 Covers: catering orders.
 Owner: [Name the daughter].
 Start date: [Choose a date].
@@ -158,4 +158,4 @@ The baseline records where information lives and who the business depends on; it
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Audit the Backstage Before You Scale the Frontstage](/insights/audit-the-backstage-before-you-scale-the-frontstage/). Writing down where information lives before choosing any tool is part of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Audit the Backstage Before You Scale the Frontstage](/insights/audit-the-backstage-before-you-scale-the-frontstage/).

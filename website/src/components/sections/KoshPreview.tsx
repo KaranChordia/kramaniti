@@ -6,12 +6,15 @@ import styles from './KoshPreview.module.css';
 import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
 import { AnimatedHeading } from '../ui/AnimatedHeading';
 import { KOSH_URL, SPASHT_URL } from '@/lib/seo';
+import { kindLabels, libraryItems } from '@/lib/library/libraryData';
+
+const KOSH_RESOURCE_COUNT = libraryItems.length;
 
 const KOSH_SHELF = [
-  { type: 'Agent', title: 'Research & synthesis', detail: 'Compare sources, flag conflicting claims and collect the evidence for review.' },
-  { type: 'Skill', title: 'Workflow diagnostic', detail: 'Trace a request from intake to delivery and identify the handoff that slows it down.' },
-  { type: 'Plugin guide', title: 'Evaluate before connecting', detail: 'Check what the integration can read, what it can change and how to revoke access.' },
-  { type: 'Governance', title: 'Human review gate', detail: 'Choose who reviews the draft and what needs approval before it goes out.' },
+  { type: kindLabels.Agent, title: 'Research & synthesis', detail: 'Compare sources, flag conflicting claims and collect the evidence for review.' },
+  { type: kindLabels.Skill, title: 'Workflow diagnostic', detail: 'Trace a request from intake to delivery and identify the handoff that slows it down.' },
+  { type: kindLabels['Plugin guide'], title: 'Evaluate before connecting', detail: 'Check what the integration can read, what it can change and how to revoke access.' },
+  { type: kindLabels.Governance, title: 'Human review gate', detail: 'Choose who reviews the draft and what needs approval before it goes out.' },
 ];
 
 const ECOSYSTEM_SURFACES = [
@@ -27,7 +30,7 @@ const ECOSYSTEM_SURFACES = [
     code: '[02/STANDARDIZE]',
     name: 'Kramaniti Kosh',
     role: 'Context-adaptable AI library',
-    copy: '25+ governed starter patterns across agents, skills, plugin evaluations, and human review gates—adaptable to your private operating context.',
+    copy: `${KOSH_RESOURCE_COUNT} starter templates: how-to guides, checklists, AI assistant setups and tool setup guides, adaptable to your private operating context.`,
     href: KOSH_URL,
     cta: 'Explore Kosh',
   },
@@ -80,7 +83,7 @@ export function KoshPreview() {
           <div className={styles.objectHeader}>
             <span data-seal className={styles.seal} aria-hidden="true" />
             <span>Kramaniti Kosh</span>
-            <span>Working library · 25+ patterns</span>
+            <span>Working library · {KOSH_RESOURCE_COUNT} templates</span>
           </div>
           <div className={styles.shelf}>
             {KOSH_SHELF.map((item, index) => (

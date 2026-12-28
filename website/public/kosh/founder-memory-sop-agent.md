@@ -68,7 +68,7 @@ Where the approved version lives:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample chartered accountancy practice has a founding partner who personally guides every new small-business client through document collection at the start of an engagement. An article assistant is due to take this over.
 
@@ -88,8 +88,8 @@ Collect the documents and access needed to start work for a new small-business c
 
 #### Decision points
 If the client’s books appear incomplete or disorganised, stop and bring it to the partner before any fee is discussed.
-[Fact within this demonstration] The partner said this directly.
-[Inference] “In a mess” is not defined. The partner may want examples added.
+The partner said this directly.
+“In a mess” is not defined. The partner may want examples added.
 
 #### Open questions
 - Which checklist version is current, and where is it kept?
@@ -109,4 +109,4 @@ The extractor can only capture what the founder said in one walkthrough, and a s
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Stop Treating Founder Memory as Infrastructure](/insights/stop-treating-founder-memory-as-infrastructure/). Seeing what is slowing the work, including where it depends on one person, is the focus of Kramaniti’s [Foundation Strategy](/#services) audit.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Stop Treating Founder Memory as Infrastructure](/insights/stop-treating-founder-memory-as-infrastructure/).

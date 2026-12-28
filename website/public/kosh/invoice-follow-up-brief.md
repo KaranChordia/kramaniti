@@ -108,7 +108,7 @@ When reminders can start again (and who decides):
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run corrugated box maker in Peenya supplies cartons to FMCG brands. The daughter, who runs accounts, keeps unpaid invoices in a shared sheet and chases them by phone when she remembers. She wants reminders to go out on time without upsetting buyers the business has worked with for years.
 
@@ -119,17 +119,17 @@ Demonstration inputs only. Invoice numbers, customers and amounts are placeholde
 ### Example output
 
 #### Business and owner
-[Fact within this demonstration] Approver and sender: the daughter. Backup: the father. Disputes: the father.
+Approver and sender: the daughter. Backup: the father. Disputes: the father.
 
 #### Reminder steps
-[Fact within this demonstration] Step 1: friendly email a few days before the due date. Step 2: firm WhatsApp note after the due date. Step 3: the father calls. The oldest buyer is never drafted for; the father handles that account.
+Step 1: friendly email a few days before the due date. Step 2: firm WhatsApp note after the due date. Step 3: the father calls. The oldest buyer is never drafted for; the father handles that account.
 
 #### Today's drafts
-[Inference] Invoice [INV-A] is due for step 1. Draft: "Hello [contact name], a quick note that invoice [INV-A] dated [date] for [amount] is due on [date]. Payment details are below. Please let me know if anything is needed from our side. Thanks, [daughter's name]."
+Invoice [INV-A] is due for step 1. Draft: "Hello [contact name], a quick note that invoice [INV-A] dated [date] for [amount] is due on [date]. Payment details are below. Please let me know if anything is needed from our side. Thanks, [daughter's name]."
 Invoice [INV-B] has a damage note, so no reminder is drafted. It moves to the father under the dispute route.
 
 #### Stop rules applied
-[Recommendation] The daughter reads the [INV-A] draft against the sheet before sending it. No interest or legal wording is used. Whether to mention any payment rule is for the owners to decide with their accountant. This recommendation is not the business's decision.
+The daughter reads the [INV-A] draft against the sheet before sending it. No interest or legal wording is used. Whether to mention any payment rule is for the owners to decide with their accountant. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -141,4 +141,4 @@ The template helps you chase payments politely and on time; it does not give leg
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [The Human Checkpoint Checklist](/insights/the-human-checkpoint-checklist/). Building practical AI support around one workflow, with handover and review rules, is Kramaniti's [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Human Checkpoint Checklist](/insights/the-human-checkpoint-checklist/).

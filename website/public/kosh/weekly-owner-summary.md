@@ -111,7 +111,7 @@ Look at this brief again after the first month, and whenever a source sheet chan
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run hardware and paint store keeps its numbers in three places: the billing software, a stock register the shop assistant updates every evening, and a dues sheet the owner's son keeps for contractors who buy on credit. On Sunday the owner wants to know how the week went without opening all three.
 
@@ -122,16 +122,16 @@ Demonstration inputs only. Every amount below is a placeholder, not a real figur
 ### Example output
 
 #### The numbers
-[Fact within this demonstration] Sales this week: [amount A], from the billing export, weekly total line. Contractor dues: [amount B], from the dues sheet, total row. Collections: [amount C], from the dues sheet, payments received column. Supplier payments due next week: missing, because none of the three sources lists them.
+Sales this week: [amount A], from the billing export, weekly total line. Contractor dues: [amount B], from the dues sheet, total row. Collections: [amount C], from the dues sheet, payments received column. Supplier payments due next week: missing, because none of the three sources lists them.
 
 #### Flags
-[Fact within this demonstration] The stock register was last updated on Friday, so low stock is left out this week. Supplier payments due are not in any of the sources, so they are left out too. One contractor row in the dues sheet has no date, so it cannot be marked overdue or not.
+The stock register was last updated on Friday, so low stock is left out this week. Supplier payments due are not in any of the sources, so they are left out too. One contractor row in the dues sheet has no date, so it cannot be marked overdue or not.
 
 #### What changed
-[Inference] Collections look lower than sales this week, which may only mean contractors bought on credit. The checker should confirm this from the dues sheet before the owner reads anything into it.
+Collections look lower than sales this week, which may only mean contractors bought on credit. The checker should confirm this from the dues sheet before the owner reads anything into it.
 
 #### Next step
-[Recommendation] The son fills in the missing date and the shop assistant brings the stock register up to date, then the summary is run again and checked. This recommendation is not the business's decision.
+The son fills in the missing date and the shop assistant brings the stock register up to date, then the summary is run again and checked. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -143,4 +143,4 @@ The template helps you read your own numbers in one place each week; it does not
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Documentation Is the Operating System Between Decisions](/insights/documentation-is-the-operating-system-between-decisions/), on keeping the record that decisions depend on, and [AI Observability Is Becoming the Trust Layer](/insights/ai-observability-is-becoming-the-trust-layer/), on being able to see where an AI output came from. Building an assistant like this around the sheets you already keep, with a person checking its work, is Kramaniti's [Systems Engineering](/build/) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Documentation Is the Operating System Between Decisions](/insights/documentation-is-the-operating-system-between-decisions/), on keeping the record that decisions depend on, and [AI Observability Is Becoming the Trust Layer](/insights/ai-observability-is-becoming-the-trust-layer/), on being able to see where an AI output came from.

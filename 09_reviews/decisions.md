@@ -1031,3 +1031,14 @@ This log registers the major strategic and structural decisions made during the 
 * **Rationale:** Kosh and Spasht currently share the active `website/` application while using distinct product routes and integrations. Hostname-aware routing provides independent product URLs without prematurely splitting code, deployment, authentication, and release infrastructure. A later split remains possible if independent release ownership, scaling, access control, or operational needs justify it.
 * **Guardrails:** Legacy `/kosh/...` and `/spasht/...` routes remain available during migration; DNS, Vercel domain attachment, Supabase/Auth configuration, OAuth/MCP changes, and production cutover require separate verification and explicit approval. No database split is implied by this decision.
 * **Source or Evidence:** `docs/product-domain-migration-plan.md`; `docs/product-domain-migration-inventory.md`; KC approval in conversation on 2026-11-03.
+
+### Decision 44: Publish Kosh templates under CC BY 4.0
+
+* **Date:** 2026-12-28
+* **Area:** Kosh reuse terms
+* **Status:** Owner confirmed (`[Fact]`)
+* **Decision:** Publish every Kosh template under Creative Commons Attribution 4.0 International (CC BY 4.0). Readers may use, adapt and share the templates with credit to Kramaniti Kosh. Licence URL: https://creativecommons.org/licenses/by/4.0/
+* **Rationale:** Reuse terms were previously unpublished pending the owner's pick. The owner confirmed CC BY 4.0 for the Wave 2 library release.
+* **Affected files:** `website/public/kosh/*.md`, `website/src/app/kosh/standards/page.tsx`, `website/src/lib/kosh/jsonLd.ts`
+* **Alternatives rejected:** Leaving reuse terms unpublished; inventing custom licence wording.
+* **Open questions:** None for the licence choice.

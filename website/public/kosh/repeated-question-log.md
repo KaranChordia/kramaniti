@@ -114,7 +114,7 @@ Review date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample family-run home appliance repair and service business in Bengaluru has an office run by the owner and his wife, with a small team of technicians who visit homes. Customers call and message all day, and technicians call the office from the field. The owner wants a WhatsApp bot, but nobody has yet written down which questions actually keep coming in.
 
@@ -125,10 +125,10 @@ Demonstration inputs only. No real counts, costs or customer details are used; t
 ### Example output
 
 #### Log header
-[Fact within this demonstration] Log owner: [Name the owner’s wife]. Collected from the office phone, the business WhatsApp number and technician calls over three weeks.
+Log owner: [Name the owner’s wife]. Collected from the office phone, the business WhatsApp number and technician calls over three weeks.
 
 #### Repeated questions
-[Fact within this demonstration] When will the technician come? Asked by customers. Answered by the owner’s wife, who phones the technician first. Kept in: the technicians’ heads and the day’s job list on paper. Count: [tally from the log].
+When will the technician come? Asked by customers. Answered by the owner’s wife, who phones the technician first. Kept in: the technicians’ heads and the day’s job list on paper. Count: [tally from the log].
 Is this covered under warranty? Asked by customers. Answered by the owner, from memory. Kept in: the owner’s head and brand paperwork in a file. Different answers have been given. Count: [tally from the log].
 What is the visit charge? Asked by customers. Answered by whoever picks up. Kept in: nowhere written; the owner and his wife quote it from memory. Count: [tally from the log].
 Is the spare part in stock? Asked by technicians. Answered by the owner, who checks the shelf. Kept in: the stock shelf and a notebook. Count: [tally from the log].
@@ -146,7 +146,7 @@ Repeat visit payment: only one person knows the answer; involves money.
 Visit charge: the answer changes when rates are revised.
 
 #### Answer card
-[Recommendation] Question: What is the visit charge?
+Question: What is the visit charge?
 Agreed answer: [The owner writes the current visit charge and what it includes].
 Approved by: [Name the owner].
 Where it will live: a saved reply on the business WhatsApp number and a line on the printed rate card in the office.
@@ -169,4 +169,4 @@ The log shows which questions repeat and where the answers sit; it does not prov
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Capture the Question Before Building the Answer](/insights/capture-the-question-before-building-the-answer/) and [Let the Repeated Question Pick the System](/insights/let-the-repeated-question-pick-the-system/). Turning repeated questions into a clear answer and the right place to keep it is part of Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Capture the Question Before Building the Answer](/insights/capture-the-question-before-building-the-answer/) and [Let the Repeated Question Pick the System](/insights/let-the-repeated-question-pick-the-system/).

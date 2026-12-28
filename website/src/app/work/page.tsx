@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Navbar } from '../../components/layout/Navbar';
 import { Footer } from '../../components/layout/Footer';
 import { DEFAULT_OG_IMAGE, SITE_NAME, absoluteUrl } from '../../lib/seo';
+import { libraryItems } from '../../lib/library/libraryData';
 import styles from './Work.module.css';
 
 export const metadata: Metadata = {
@@ -63,9 +64,9 @@ const velocitySignals = [
     detail: 'Kramaniti Spasht (/spasht) and Kramaniti Kosh (/kosh), designed and shipped in-house.',
   },
   {
-    metric: '25+ Patterns',
+    metric: `${libraryItems.length} Templates`,
     label: 'Governed Operating Templates',
-    detail: 'Context-adaptable agents, skills, plugin evaluation guides, and human review gates.',
+    detail: 'How-to guides, checklists, AI assistant setups and tool setup guides.',
   },
   {
     metric: '6 AI Modules',

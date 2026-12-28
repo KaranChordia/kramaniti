@@ -103,7 +103,7 @@ Change that triggers an early review (a new app, a new branch, a new AI tool, a 
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample diagnostic lab with two branches in Bengaluru collects patient names, phone numbers, ages, doctor referrals and test results. Reports go out on WhatsApp and email. The owner has heard about the new data protection rules and wants to know, before speaking to a lawyer, what the lab actually keeps and where.
 
@@ -114,7 +114,7 @@ Demonstration inputs only. No patient numbers, volumes or dates are used. From a
 ### Example output
 
 #### Map header
-[Fact within this demonstration] Map owner: [Name the lab manager]. Backup: [Name the owner]. Filled in with both front desks and the home collection lead.
+Map owner: [Name the lab manager]. Backup: [Name the owner]. Filled in with both front desks and the home collection lead.
 
 #### The data map
 Test results: kept in the lab software and sent as PDFs on WhatsApp and email. Seen by technicians, the pathologist and front desk staff. Copies also sit in the WhatsApp phone's chat history at each branch. How long they are kept: not known. Risky: yes, health details on shared phones.
@@ -122,14 +122,14 @@ Prescription photos: kept on home collection staff's personal phones. Seen by th
 Names on invoices: seen by the part-time accountant through the billing export. Risky: unclear, added to open questions.
 
 #### AI tools and outside apps
-[Fact within this demonstration] A free AI chat tool is used by one staff member with report summaries. Business account: no. Allowed for customer data: no, until the owner decides otherwise.
-[Inference] The free tool row matters most because health details are leaving the lab's own systems, not because it happens often. How often it happens has not been measured here.
+A free AI chat tool is used by one staff member with report summaries. Business account: no. Allowed for customer data: no, until the owner decides otherwise.
+The free tool row matters most because health details are leaving the lab's own systems, not because it happens often. How often it happens has not been measured here.
 
 #### Open questions for our lawyer
 How long the lab must or may keep test results and prescriptions. What patients should be told when they give their number for WhatsApp reports. What the lab needs from the software vendor and the accountant in writing.
 
 #### Stop rules applied
-[Recommendation] Stop pasting report details into the free AI tool now, move prescription photos off personal phones into the lab software, and take the open questions to a lawyer before changing any forms. This recommendation is not the business's decision.
+Stop pasting report details into the free AI tool now, move prescription photos off personal phones into the lab software, and take the open questions to a lawyer before changing any forms. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -141,4 +141,4 @@ The map shows what customer data you keep and who can reach it; it does not give
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [The Smallest Useful AI Policy Is a Workflow Note](/insights/the-smallest-useful-ai-policy-is-a-workflow-note/). Finding where customer data and AI tools meet in your daily work is part of Kramaniti's [Foundation Strategy audit](/audit/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [The Smallest Useful AI Policy Is a Workflow Note](/insights/the-smallest-useful-ai-policy-is-a-workflow-note/).

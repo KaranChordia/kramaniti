@@ -90,7 +90,7 @@ Review date (when you will check the sheet against real work again):
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample three-person physiotherapy clinic in Bengaluru wants appointment reminders. The owner, the receptionist and one physiotherapist run the clinic together. They have been looking at reminder apps and WhatsApp tools, but nobody has yet written down what "working" means for reminders before a build starts.
 
@@ -101,13 +101,13 @@ Demonstration inputs only. No patient counts, reminder rates, no-show rates or c
 ### Example output
 
 #### Sheet header
-[Fact within this demonstration] Workflow name: day-before appointment reminder for booked physiotherapy visits. Who uses it: the receptionist. Trigger: an appointment already written in the diary for the next day. Sheet owner: [Name the clinic owner].
+Workflow name: day-before appointment reminder for booked physiotherapy visits. Who uses it: the receptionist. Trigger: an appointment already written in the diary for the next day. Sheet owner: [Name the clinic owner].
 
 #### What "done" looks like
-[Inference] The receptionist can see that each next-day appointment either got a reminder or was marked as needing a human follow-up, without guessing from chat history. How often patients reply or attend has not been measured in this demonstration.
+The receptionist can see that each next-day appointment either got a reminder or was marked as needing a human follow-up, without guessing from chat history. How often patients reply or attend has not been measured in this demonstration.
 
 #### Safe sample inputs
-[Fact within this demonstration] Sample 1: a routine follow-up visit already booked for tomorrow, with a phone number on the booking.
+Sample 1: a routine follow-up visit already booked for tomorrow, with a phone number on the booking.
 Sample 2: a first visit tomorrow where the patient asked for WhatsApp only.
 Sample 3: a booking where the time was changed yesterday and the diary and spreadsheet may not match.
 Must wait for a human: any reply that asks what treatment to do, whether to stop exercises, or anything about fees or refunds.
@@ -116,7 +116,7 @@ Must wait for a human: any reply that asks what treatment to do, whether to stop
 Sample 1: send a short reminder with the date, time and clinic name; note that it was sent.
 Sample 2: send the same reminder on WhatsApp if that is the agreed channel; note the channel used.
 Sample 3: do not send until the receptionist has checked the diary and spreadsheet and confirmed the time.
-[Inference] The reminder should confirm attendance details only. It should not answer clinical questions.
+The reminder should confirm attendance details only. It should not answer clinical questions.
 
 #### Fail and stop conditions
 Stop if the diary and spreadsheet disagree on the time.
@@ -134,7 +134,7 @@ Who else must agree: [Name the receptionist and the physiotherapist].
 Review date: [Two weeks after the sheet is agreed, before any app is bought].
 
 #### Stop rules applied
-[Recommendation] Agree this sheet before shortlisting any reminder app or WhatsApp tool. Keep clinical replies, fees and rebooking with the named people. This recommendation is not the clinic’s decision.
+Agree this sheet before shortlisting any reminder app or WhatsApp tool. Keep clinical replies, fees and rebooking with the named people. This recommendation is not the clinic’s decision.
 
 ## Quality check
 
@@ -146,4 +146,4 @@ The sheet records how you will know the workflow works; it does not prove that a
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Write the Test Before the Build](/insights/write-the-test-before-the-build/). Building to a written test is part of Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Write the Test Before the Build](/insights/write-the-test-before-the-build/).

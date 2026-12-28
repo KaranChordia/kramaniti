@@ -53,9 +53,13 @@ export default function StandardsPage() {
         </p>
         <h2>Reuse terms</h2>
         <p>
-          You can read and download these resources. Formal reuse and
-          redistribution terms have not yet been published. Contact Kramaniti to
-          clarify redistribution or commercial packaging before proceeding.
+          These resources are free to use, adapt, and share with credit to
+          Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY
+          4.0,{" "}
+          <a className={styles.textLink} href="https://creativecommons.org/licenses/by/4.0/">
+            https://creativecommons.org/licenses/by/4.0/
+          </a>
+          ).
         </p>
         <h2>Report a problem</h2>
         <p>

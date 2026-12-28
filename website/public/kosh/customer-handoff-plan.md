@@ -111,7 +111,7 @@ Review date:
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample six-person home cleaning and pest control service in Bengaluru wants a WhatsApp assistant to answer booking questions. The owner takes most calls, two supervisors run the field teams, and one office person handles bookings. Nobody has written down when the assistant should stop and pass a customer to a person.
 
@@ -122,14 +122,14 @@ Demonstration inputs only. No message counts, reply times, booking numbers or pr
 ### Example output
 
 #### Plan header
-[Fact within this demonstration] Channels covered: the business WhatsApp number. The assistant may share approved slot times, the standard service list and the booking steps. It may not quote final prices for large homes, agree refunds or answer chemical safety questions. Plan owner: [Name the owner].
+Channels covered: the business WhatsApp number. The assistant may share approved slot times, the standard service list and the booking steps. It may not quote final prices for large homes, agree refunds or answer chemical safety questions. Plan owner: [Name the owner].
 
 #### Situations that must go to a person
 Complaint about a missed spot or stain: picked up by the supervisor for that job, backup [Name the owner].
 Refund or price argument: picked up by [Name the owner] only.
 Questions about chemicals near children, pets or anyone unwell: picked up by a supervisor, backup [Name the owner].
 The customer asks for a person, or the assistant has not understood twice: picked up by [Name the office person].
-[Inference] Chemical safety questions are listed separately because a wrong answer could cause harm, not because they came up often. How often they come up has not been measured here.
+Chemical safety questions are listed separately because a wrong answer could cause harm, not because they came up often. How often they come up has not been measured here.
 
 #### How fast and when
 Working hours: [The office person’s actual hours].
@@ -146,7 +146,7 @@ Urgent: "Please call [number] now so someone can help you directly."
 The customer’s name and number, the address or area, the job date, what the assistant already said, and which situation triggered the handoff.
 
 #### Stop rules applied
-[Recommendation] Keep refunds, damage claims and chemical safety answers with named people, and test the plan on past WhatsApp messages before the assistant replies to anyone live. This recommendation is not the business’s decision.
+Keep refunds, damage claims and chemical safety answers with named people, and test the plan on past WhatsApp messages before the assistant replies to anyone live. This recommendation is not the business’s decision.
 
 ## Quality check
 
@@ -158,4 +158,4 @@ The plan sets out when and how a customer is passed to a person; it does not pro
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Design the Escalation Before the Assistant](/insights/design-the-escalation-before-the-assistant/). Designing customer handoffs is part of Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Design the Escalation Before the Assistant](/insights/design-the-escalation-before-the-assistant/).

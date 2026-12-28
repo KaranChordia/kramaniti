@@ -80,7 +80,7 @@ Run at least these past cases: a clean retainer with full files, a project where
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample five-person branding and website agency in Bengaluru closes retainers and project work. Sales is run by one partner; delivery is run by another. New clients often start before delivery has the full pack.
 
@@ -92,19 +92,19 @@ Demonstration inputs only: a new brand-identity and brochure-site retainer just 
 
 #### Handoff summary
 Client: [Sample brand]. Deal type: retainer plus project site.
-[Fact within this demonstration] The proposal covers logo, guidelines and a five-page brochure site. The shop setup appears only in chat and is not in the sold scope.
+The proposal covers logo, guidelines and a five-page brochure site. The shop setup appears only in chat and is not in the sold scope.
 
 #### Scope boundary
 In: logo, brand guidelines, five-page brochure site.
 Out / unresolved: shop setup (mentioned in chat only).
-[Inference] Delivery should treat the shop as out of scope until sales writes it into an approved change.
+Delivery should treat the shop as out of scope until sales writes it into an approved change.
 
 #### Assistant action
 Draft (unapproved): kickoff agenda listing the sold items, contacts still needed, and a blank for asset handoff.
 May not: message the client that work has started, or promise the Monday date.
 
 #### Always hand to a human
-[Recommendation] Hand the shop mention and the verbal Monday date to the sales owner before delivery accepts the pack. This recommendation is not approval to change scope or timing.
+Hand the shop mention and the verbal Monday date to the sales owner before delivery accepts the pack. This recommendation is not approval to change scope or timing.
 
 #### Named owners
 Sales owner: [Name]. Delivery owner: [Name]. Pack status: incomplete until assets, written scope on the shop, and an accepted start date are filled.
@@ -119,4 +119,4 @@ This brief does not connect to your CRM, email or file store by itself, and it c
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Handoff Debt Shows Up as AI Drift](/insights/handoff-debt-shows-up-as-ai-drift/). Building the handoff into a practical system with people in charge is Kramaniti’s [Systems Engineering](/#services) work.
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Handoff Debt Shows Up as AI Drift](/insights/handoff-debt-shows-up-as-ai-drift/).

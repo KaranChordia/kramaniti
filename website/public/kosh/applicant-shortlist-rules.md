@@ -101,7 +101,7 @@ Review the rules after this hire is filled, or sooner if the role changes.
 
 ## Demonstration
 
-This is an illustrative scenario, not a client case study or a measured result. Do not reuse its details as facts about your work.
+Illustrative scenario, not a client case study.
 
 A sample rooftop solar installer in Bengaluru is hiring field sales staff to visit homes and apartment associations, explain rooftop systems and book site surveys. Applications come in from a job portal and through WhatsApp referrals. The owner wants AI to help sort them, but worries that the tool will quietly drop good people for the wrong reasons.
 
@@ -112,17 +112,17 @@ Demonstration inputs only. No applicant names, counts or results are used. Role 
 ### Example output
 
 #### Must-haves
-[Fact within this demonstration] Valid two-wheeler licence. Speaks Kannada and either English or Hindi. Willing to travel across the city daily. Any experience of speaking to customers face to face.
+Valid two-wheeler licence. Speaks Kannada and either English or Hindi. Willing to travel across the city daily. Any experience of speaking to customers face to face.
 
 #### Never counts against an applicant
-[Fact within this demonstration] Degree or college name, age, gaps in work history, and where someone is from.
+Degree or college name, age, gaps in work history, and where someone is from.
 
 #### AI sort
-[Fact within this demonstration] The retail applicant is sorted "unclear", quoting the retail experience and licence lines and noting that languages are not mentioned. The survey applicant is also sorted "unclear", quoting the door-to-door survey line and the languages line and noting that a licence is not mentioned.
-[Inference] Neither application gives enough to reject. Both missing details can be checked in a short call, which is cheaper than losing a good applicant.
+The retail applicant is sorted "unclear", quoting the retail experience and licence lines and noting that languages are not mentioned. The survey applicant is also sorted "unclear", quoting the door-to-door survey line and the languages line and noting that a licence is not mentioned.
+Neither application gives enough to reject. Both missing details can be checked in a short call, which is cheaper than losing a good applicant.
 
 #### Owner's decision
-[Recommendation] Call both, ask the same questions about languages, licence and travel, and record the reason for each decision in the log. This recommendation is not the business's decision.
+Call both, ask the same questions about languages, licence and travel, and record the reason for each decision in the log. This recommendation is not the business's decision.
 
 ## Quality check
 
@@ -134,4 +134,4 @@ The template helps you set fair rules before AI sorts applications and keeps eve
 
 ## Edition notes
 
-New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Reuse terms have not yet been published. Background reading: [Make the Decision Route Visible Before You Build](/insights/make-the-decision-route-visible-before-you-build/) and [Founder Review Should Be Conditional, Not Constant](/insights/founder-review-should-be-conditional-not-constant/), which discusses research on people following AI advice in hiring decisions. Working out where AI can help and where a person must decide is part of Kramaniti's [Foundation Strategy audit](/audit/).
+New in Kosh at version 1.1. Provider-neutral Markdown instructions; no installation or platform compatibility is implied. Runtime behaviour has not been verified across AI providers. Free to use, adapt, and share with credit to Kramaniti Kosh (Creative Commons Attribution 4.0 International, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Background reading: [Make the Decision Route Visible Before You Build](/insights/make-the-decision-route-visible-before-you-build/) and [Founder Review Should Be Conditional, Not Constant](/insights/founder-review-should-be-conditional-not-constant/), which discusses research on people following AI advice in hiring decisions.
