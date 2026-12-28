@@ -182,7 +182,7 @@ Every price, timing and policy matches what the business charges and does today;
 
 ## Limits and human review
 
-The sheet gives the assistant approved facts to answer from; it does not make the assistant's replies correct or decide when a chat should go to a person. A named person checks the sheet before it is used and reads the assistant's replies regularly, most closely in the first weeks and after every change. The sheet does not replace your handoff rules: keep those in a separate plan, such as [Decide when a customer chat gets handed to a person](/kosh/customer-handoff-plan/). Check your chat tool's own settings and terms before switching it on. A filled template is not approval to switch on an assistant, quote prices or make offers. Keep consequential actions with the named human owner.
+The sheet gives the assistant approved facts to answer from; it does not make the assistant's replies correct or decide when a chat should go to a person. A named person checks the sheet before it is used and reads the assistant's replies regularly, most closely in the first weeks and after every change. The sheet does not replace your handoff rules: keep those in a separate plan, such as [Decide when a customer chat gets handed to a person](/customer-handoff-plan/). Check your chat tool's own settings and terms before switching it on. A filled template is not approval to switch on an assistant, quote prices or make offers. Keep consequential actions with the named human owner.
 
 ## Edition notes
 

@@ -85,30 +85,30 @@ Demonstration inputs only: five ideas on a whiteboard. (1) Auto-draft replies to
 ### Example output
 
 #### Row 1: auto-draft product replies
-[Fact within this demonstration] The team already answers the same product questions by hand several times a week.
-Decision: Assist. Reason code: Already covered for the answers that are written down; Founder must decide for anything new.
+The team already answers the same product questions by hand several times a week.
+Decision: Assist. Reason code: Customer promise at stake.
 Owner: [Name the head of customer success]. Review date: [Four weeks].
-[Inference] Drafts may help if they stay inside an approved answer set. That set has not been written yet.
+Drafts may help if they stay inside an approved answer set. That set has not been written yet.
 
 #### Row 2: score trial signups
-[Fact within this demonstration] Sales still opens every trial by hand and has not named what “priority” means.
-Decision: Defer. Reason code: No clear bottleneck; Data not ready.
+Sales still opens every trial by hand and has not named what “priority” means.
+Decision: Defer. Reason code: Data not ready.
 Owner: [Name the founder who owns sales]. Review date: [Next quarter planning].
 
 #### Row 3: weekly investor updates
-Decision: Keep human-led. Reason code: Founder must decide; Attention cost too high.
+Decision: Keep human-led. Reason code: Founder must decide.
 Owner: [Name the CEO]. Review date: [After the next fundraise conversation].
 
 #### Row 4: auto-approve refunds
-[Fact within this demonstration] Refunds involve money and a customer promise.
-Decision: Reject. Reason code: Money or commitment; Customer promise at stake.
-Owner: [Name the operations lead].
-[Recommendation] Keep refunds with a named person. Do not build auto-approval. This recommendation is not a substitute for that person’s policy.
+Refunds involve money and a customer promise.
+Decision: Reject. Reason code: Money or commitment.
+Owner: [Name the operations lead]. Review date: [Next quarterly review].
+Keep refunds with a named person. Do not build auto-approval. This note is not a substitute for that person’s policy.
 
 #### Row 5: summarise support tickets
-Decision: Assist. Reason code: No stronger claim than “help prepare the meeting pack”.
+Decision: Assist. Reason code: Already covered.
 Owner: [Name the product lead]. Review date: [Two sprints].
-[Recommendation] Allow a draft summary for the meeting only. The product lead still chooses what goes on the agenda.
+The product lead already prepares the meeting pack by hand. Allow a draft summary for the meeting only. The product lead still chooses what goes on the agenda.
 
 ## Quality check
 

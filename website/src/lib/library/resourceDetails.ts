@@ -11,18 +11,19 @@ export const RESOURCE_VERSION = "1.1";
 export const resourceDetails: Record<string, ResourceDetail> = {
   "research-synthesis-agent": {
     outcome:
-      "A research brief with evidence you can trace and a decision someone can own.",
+      "A short research brief that answers one decision question from sources you approved, shows where each material point came from, names what is still unknown, and leaves the decision with a named person.",
     question:
-      "What decision will this research support, and which sources may it use?",
+      "What decision will this research support, which sources may it use, and who records the call?",
     requires: [
-      "One specific decision question",
-      "Approved documents or source links",
-      "A decision owner and deadline",
+      "One decision question written as a choice, not a topic",
+      "The documents, sheets, notes or links the brief may use, and what it must not use",
+      "A named decision owner and the date the decision is needed",
+      "Any constraint that already rules an option out",
     ],
     check:
-      "Every material claim has a source or uncertainty label; the recommendation stays within the evidence; a named person owns the decision.",
+      "The question is a real choice; every material point names its source; inferences and unknowns stay separate; conflicts are visible; the recommendation stays inside the evidence; a named owner records the decision.",
     limit:
-      "This template cannot verify sources that you have not supplied or that your chosen assistant cannot access.",
+      "This template cannot verify sources you have not supplied, or sources your chosen assistant cannot open. It does not replace professional advice on clinical, legal, tax or employment questions.",
     related: ["source-checking-skill", "human-review-gate"],
   },
   "weekly-owner-summary": {
@@ -44,97 +45,88 @@ export const resourceDetails: Record<string, ResourceDetail> = {
   },
   "workflow-diagnostic-skill": {
     outcome:
-      "A clear process map and the smallest useful improvement to investigate.",
+      "A map of one real process as it actually ran, a short list of where work waited, repeated or depended on one person, and one small next fix with an owner and a review date.",
     question:
-      "Which recurring process is causing friction, and where does work wait or repeat?",
+      "Which recurring process is stuck, what happened on a real recent instance, and what is the smallest next fix to test?",
     requires: [
-      "The current steps and handoffs",
-      "People responsible for each step",
-      "Examples of delays or exceptions",
+      "One recurring process that already feels slow, unclear or dependent on one person",
+      "A recent real instance walked through with the people who did the work",
+      "The names of the people who own each step, including handoffs",
+      "Examples of delays, rework or exceptions from that instance",
     ],
     check:
-      "The map reflects a real instance; observed friction is separate from suspected causes; the next intervention has an owner and a review point.",
+      "The map follows a real instance; observed friction is separate from suspected causes; missing owners stay visible; one next fix has an owner and a review date; the people who do the work have reviewed the map.",
     limit:
-      "A process description alone does not establish the cause, cost, or frequency of a delay.",
-    related: ["agent-brief-template", "human-review-gate"],
-  },
-  "premium-ui": {
-    outcome:
-      "A brand-adapted interaction contract and implementation brief for an interface that changes shape while preserving orientation and unfinished work.",
-    question:
-      "Which compact control should reveal which next workspace, and what context must survive the transition?",
-    requires: [
-      "One primary user task and the current product surface",
-      "The selected object, mode, filters or draft that must persist",
-      "The target brand's existing visual and accessibility constraints",
-    ],
-    check:
-      "The compact and expanded states are useful without motion; focus returns predictably; inactive surfaces cannot receive input; narrow-screen, reduced-motion and unavailable-dependency paths remain usable.",
-    limit:
-      "An interaction brief does not prove usability, performance or accessibility in every environment. Test the real product with representative content, devices and users before treating it as ready.",
-    related: ["workflow-diagnostic-skill", "human-review-gate"],
+      "A process description does not establish the cause, cost or frequency of a delay. This template does not choose software or approve a change to customer promises.",
+    related: ["constraint-pick-sheet", "agent-brief-template", "human-review-gate"],
   },
   "source-checking-skill": {
-    outcome: "A draft whose claims are traceable, qualified, or removed.",
+    outcome:
+      "A claim register for one draft, where every material claim is tied to an approved source, softened, or removed, and a named reviewer decides what may go out.",
     question:
-      "Which draft needs checking, and what evidence is approved for its claims?",
+      "Which draft needs checking, which sources are approved for its claims, and who decides what may go out?",
     requires: [
-      "The exact draft to check",
-      "Source documents or links",
-      "A named reviewer for public or sensitive claims",
+      "The exact draft to check, in the wording that would be sent or published",
+      "The source documents, sheets, certificates or links approved for this draft",
+      "A named reviewer for public, customer, legal, financial or commitment claims",
+      "A note of what this draft is for",
     ],
     check:
-      "No stronger claim survives than the source supports; source links are retained; public permission and factual support are considered separately.",
+      "Every material claim is in the register; each source is named or the claim is marked unknown; no stronger wording survives than the source supports; permission to publish is considered separately from factual support; the named reviewer records a decision before anything goes out.",
     limit:
-      "A source can support a claim without granting permission to publish it. This method is not specialist legal or financial review.",
+      "A source can support a claim without granting permission to publish it. This method is not specialist legal, tax, medical or certification review.",
     related: ["research-synthesis-agent", "human-review-gate"],
   },
   "plugin-evaluation-guide": {
     outcome:
-      "A recorded connection decision with permissions, ownership and a failure plan.",
+      "A written connection decision for one app or plugin: the job it would do, the access it asks for, the data it would see, what happens if it fails, who can switch it off, and whether a bounded test is allowed.",
     question:
-      "What job would this connection perform, and what access does it request?",
+      "What job would this connection perform, what access does it request, and who can switch it off?",
     requires: [
-      "The specific plugin and current documentation",
-      "Requested permissions and intended data",
-      "An owner who can approve and revoke access",
+      "The specific app or plugin, its current permission screen, and the provider’s current help pages",
+      "The exact workflow job it is meant to improve",
+      "A list of the systems and folders it would reach",
+      "A named owner who can approve, pause and revoke the connection",
     ],
     check:
-      "Every permission has a reason; unknown retention or access behaviour stays visible; a named owner can disable the connection.",
+      "The job is written in one sentence; every permission has a reason or is refused; unknown retention or revoke behaviour stays visible; least access is named; a named owner can disable the connection; live approval is separate from a bounded test.",
     limit:
-      "Permissions and provider behaviour change. Recheck current documentation before connecting; no plugin compatibility is implied.",
-    related: ["agent-brief-template", "human-review-gate"],
+      "Permissions and provider behaviour change. Recheck current documentation before connecting. This guide does not certify that an app is secure, lawful or compatible with your other tools.",
+    related: ["agent-brief-template", "human-review-gate", "ai-tool-subscription-audit"],
   },
   "agent-brief-template": {
     outcome:
-      "An accountable agent brief with a bounded job and a clear handoff.",
+      "A one-job brief that says what the assistant is for, which inputs it may use, what it must return, when it must stop, and who receives the work, written before anyone chooses a tool or connects live data.",
     question:
-      "What recurring job should the agent support, and what must remain with a person?",
+      "What recurring job should the assistant support, which inputs may it use, and who takes over when it must stop?",
     requires: [
-      "One recurring job and its outcome",
-      "Approved inputs and exclusions",
-      "An owner and a receiving person or team",
+      "One recurring job and the business result it should support",
+      "The approved inputs the assistant may use, and the inputs it must not use",
+      "A named owner of the brief and a named person who receives the output",
+      "A safe sample, with no live customer send, payment or system change",
     ],
     check:
-      "The job is specific; inputs and exclusions are explicit; the sample test includes a stop condition; the receiving owner is named.",
+      "The job is one recurring task; approved inputs and exclusions are explicit; stop and handover rules name a person; a sample test includes a stop case; the receiving owner is named.",
     limit:
-      "A well-written brief does not prove runtime reliability or grant access to tools. Test it in the intended environment.",
-    related: ["plugin-evaluation-guide", "human-review-gate"],
+      "A well-written brief does not prove that a tool will follow it, and it does not grant access to WhatsApp, email, sheets or customer records. Test it in the intended environment with safe samples.",
+    related: ["plugin-evaluation-guide", "human-review-gate", "enquiry-triage-agent"],
   },
   "human-review-gate": {
-    outcome: "An explicit approval decision with evidence and a next owner.",
+    outcome:
+      "A lightweight sign-off on one live action: the exact wording or change, the evidence the approver needs, a recorded decision, and a next owner.",
     question:
-      "What exact action needs approval, and who is authorised to decide?",
+      "What exact action is waiting to go out, and who is authorised to approve, return or reject it?",
     requires: [
-      "The proposed action or final wording",
-      "Evidence, assumptions and unresolved questions",
-      "An authorised decision owner",
+      "The exact action waiting to go out, with the final wording or change",
+      "The evidence, assumptions and open questions the approver needs",
+      "A named person authorised to approve this kind of action",
+      "A note of what happens if that person is away",
     ],
     check:
-      "The exact action is visible; recommendations and approvals are distinct; the decision record is completed by the authorised owner.",
+      "The exact action and final wording are visible; the recommendation is separate from the decision; the authorised approver records one of the four decisions; a changed version comes back through the gate; silence is not treated as sign-off.",
     limit:
-      "The template records a decision. It does not establish a person\u2019s authority or replace approval required by the organisation.",
-    related: ["source-checking-skill", "workflow-diagnostic-skill"],
+      "This gate records a decision on one live action. It does not prove that the person is authorised, that the wording is true, or replace standing review rules or a lasting decision record.",
+    related: ["conditional-founder-review-rules", "decision-record", "source-checking-skill"],
   },
   "exception-log": {
     outcome:

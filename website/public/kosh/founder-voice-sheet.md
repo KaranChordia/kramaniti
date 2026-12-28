@@ -170,7 +170,7 @@ Every rule comes from a real example the founder agreed with; the sheet has at l
 
 ## Limits and human review
 
-The sheet helps people and AI sound like the founder; it does not make a draft accurate, and it does not decide what the business promises or claims. The person sending each draft checks its facts and its tone against the sheet, and the founder still checks the kinds of writing listed above. To decide which other work needs the founder's review and which does not, use [Decide when the founder needs to review work](/kosh/conditional-founder-review-rules/). A filled template is not approval to send, post or make claims in the founder's name. Keep consequential actions with the named human owner.
+The sheet helps people and AI sound like the founder; it does not make a draft accurate, and it does not decide what the business promises or claims. The person sending each draft checks its facts and its tone against the sheet, and the founder still checks the kinds of writing listed above. To decide which other work needs the founder's review and which does not, use [Decide when the founder needs to review work](/conditional-founder-review-rules/). A filled template is not approval to send, post or make claims in the founder's name. Keep consequential actions with the named human owner.
 
 ## Edition notes
 
