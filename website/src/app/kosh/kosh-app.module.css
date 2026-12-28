@@ -5,7 +5,7 @@
   --muted: var(--color-silver-mist);
   --line: rgba(240, 240, 245, 0.16);
   --gold: var(--color-burnished-gold);
-  width: min(1180px, calc(100% - 40px));
+  width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
   padding: 28px 0 48px;
   color: var(--ink);
@@ -67,7 +67,7 @@
   min-height: 28px;
   padding: 0 10px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 22px;
   color: var(--muted);
   font-size: 11px;
 }
@@ -85,7 +85,7 @@
   gap: 8px;
   min-height: 46px;
   padding: 0 18px;
-  border-radius: 8px;
+  border-radius: 22px;
   font: inherit;
   font-size: 13px;
   cursor: pointer;
@@ -117,7 +117,7 @@
   min-height: 188px;
   padding: 18px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 22px;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 32%),
     var(--surface);
@@ -161,7 +161,7 @@
   margin: 22px 0 8px;
   padding: 16px 18px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 22px;
   background: color-mix(in srgb, var(--surface) 80%, transparent);
   color: var(--muted);
   font-size: 13px;
@@ -200,7 +200,7 @@
   gap: 10px;
   padding: 20px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 22px;
   background: var(--surface);
 }
 .collectionCard h3,
@@ -225,7 +225,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 40px;
+  min-height: 44px;
   color: var(--gold) !important;
   font-size: 13px;
 }
@@ -239,7 +239,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 40px;
+  min-height: 44px;
   color: var(--muted) !important;
   font-size: 13px;
 }
@@ -278,7 +278,7 @@
 }
 @media (max-width: 700px) {
   .page {
-    width: min(100% - 28px, 1180px);
+    width: min(100% - 28px, 1120px);
     padding-top: 16px;
   }
   .startGrid,
@@ -298,3 +298,9 @@
     transform: none;
   }
 }
+.pageHeader{padding-bottom:24px}
+.pageHeader h1{text-wrap:balance}
+.pageHeader .eyebrow,.collectionCard .eyebrow,.stepCard .eyebrow{color:var(--gold);font-size:11px}
+.prose{padding:0 clamp(16px,4vw,32px) 28px;background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.page:has(>.prose){max-width:760px}
+.collectionCard h3,.stepCard h2{line-height:1.35}

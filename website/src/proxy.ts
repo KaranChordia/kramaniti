@@ -109,6 +109,12 @@ export function proxy(request: NextRequest) {
 
   const destination = request.nextUrl.clone();
   destination.pathname = pathname;
+  if (product === "kosh") {
+    // Preserve clean product links even when the rewrite changes the internal host.
+    const headers = new Headers(request.headers);
+    headers.set("x-kosh-host", hostname);
+    return NextResponse.rewrite(destination, { request: { headers } });
+  }
   return NextResponse.rewrite(destination);
 }
 

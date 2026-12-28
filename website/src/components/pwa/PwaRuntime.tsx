@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { isKoshHost, koshPathPrefix } from "@/lib/kosh/href";
 import styles from "./PwaRuntime.module.css";
 
 const LOCAL_HOSTS = new Set(["localhost", "127.0.0.1", "::1"]);
@@ -27,6 +29,7 @@ const isMobileInstallSurface = () =>
   window.matchMedia("(pointer: coarse)").matches;
 
 export function PwaRuntime() {
+  const koshRoute = Boolean(koshPathPrefix(usePathname()));
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isInstallVisible, setIsInstallVisible] = useState(false);
 
@@ -111,7 +114,7 @@ export function PwaRuntime() {
   }, []);
 
   useEffect(() => {
-    if (isStandaloneApp() || !isMobileInstallSurface()) {
+    if (koshRoute || isKoshHost(location.host) || isStandaloneApp() || !isMobileInstallSurface()) {
       return;
     }
 
@@ -143,7 +146,7 @@ export function PwaRuntime() {
       window.removeEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
       window.removeEventListener("appinstalled", handleAppInstalled);
     };
-  }, []);
+  }, [koshRoute]);
 
   const dismissInstallPrompt = () => {
     setIsInstallVisible(false);
@@ -162,7 +165,7 @@ export function PwaRuntime() {
     }
   };
 
-  if (!installPrompt || !isInstallVisible) {
+  if (koshRoute || !installPrompt || !isInstallVisible) {
     return null;
   }
 

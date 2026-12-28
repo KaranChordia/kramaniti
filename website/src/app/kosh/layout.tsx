@@ -14,6 +14,7 @@ export default async function KoshLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const host = (await headers()).get("host") ?? "";
+  const request = await headers();
+  const host = request.get("x-kosh-host") ?? request.get("host") ?? "";
   return <KoshWorld host={host}>{children}</KoshWorld>;
 }

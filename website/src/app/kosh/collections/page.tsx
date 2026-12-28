@@ -39,10 +39,9 @@ export default async function CollectionsIndexPage() {
       </Link>
       <header className={styles.pageHeader}>
         <p className={styles.eyebrow}>Collections</p>
-        <h1>Follow one job through a few templates.</h1>
+        <h1>Choose a task</h1>
         <p>
-          Each collection is a sequence, not an automated workflow. Open the
-          first resource, then carry its output into the next.
+          Use each template’s result to start the next step.
         </p>
       </header>
       <div className={styles.collectionGrid}>

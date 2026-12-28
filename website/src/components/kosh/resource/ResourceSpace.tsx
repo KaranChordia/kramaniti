@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { koshContentHref } from "@/lib/seo";
+import { KoshDock } from "../world/KoshDock";
 import Link from "next/link";
 import ReactMarkdown, { defaultUrlTransform } from "react-markdown";
 import { ArrowLeft, ArrowUpRight, Check, Download } from "lucide-react";
@@ -93,6 +94,7 @@ export function ResourceSpace({
   );
 
   return (
+    <>
     <main className={styles.page} data-disable-global-shockwave="true">
       <nav className={styles.back} aria-label="Back">
         <BackToExplore>
@@ -268,5 +270,10 @@ export function ResourceSpace({
         </footer>
       ) : null}
     </main>
+    <KoshDock pathname={"/"+item.id+"/"} detail={{item,related,sections:workspaceSections,copy:copyTemplate,status:copied,edit:()=>{
+      setYourCopyOpen(true);
+      yourCopy.current?.scrollIntoView({ block:"start" });
+    }}}/>
+    </>
   );
 }

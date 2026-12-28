@@ -22,12 +22,8 @@ export default function KoshAssistantPage() {
     >
       <header className={assistant.hero}>
         <p className={assistant.eyebrow}>Kosh Assistant</p>
-        <h1>Start with the work.<br /><em>Find the right template.</em></h1>
-        <p>
-          Describe what is getting stuck, what you are deciding, or what you
-          want your team to handle more clearly. I’ll suggest a practical
-          starting point from the Kosh library.
-        </p>
+        <h1>What’s the task?</h1>
+        <p>Describe the task and I’ll suggest a template to start with.</p>
       </header>
       <section className={assistant.workspace} aria-label="Kosh Assistant">
         <TemplateGuide />

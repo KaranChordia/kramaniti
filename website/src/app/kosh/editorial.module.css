@@ -1628,3 +1628,11 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+.page .resourceHero{padding:36px 0 24px;max-width:720px;margin:auto}
+.page .resourceHero h1{font-size:clamp(29px,5vw,44px);line-height:1.25;margin:14px 0}
+.page .resourceHero>p:not(.eyebrow){font-size:15px;line-height:1.7}
+.page>.form,.page>.notice{max-width:720px;margin:auto;padding:clamp(16px,4vw,32px);border:1px solid var(--line);background:var(--surface);border-radius:22px}
+.page>.actions{max-width:720px;margin:auto;display:flex;padding:3px;gap:3px;border:1px solid var(--line);border-radius:22px}
+.page>.actions button{flex:1;border:0;border-radius:18px 6px 6px 18px}
+.page>.actions button:last-child{border-radius:6px 18px 18px 6px}
+.page>.actions button[aria-pressed=true]{background:var(--tint);color:var(--gold)}

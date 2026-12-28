@@ -42,15 +42,12 @@ export function CreationEntry({
   }
   return (
     <section className={styles.arrival}>
-      <p className={styles.eyebrow}>Kosh assistant / Create</p>
+      <p className={styles.eyebrow}>Create a skill</p>
       <h1>
-        What would you like
-        <br className={styles.desktopBreak} /> to make repeatable?
+        Build a reusable skill.
       </h1>
       <p className={styles.arrivalLead}>
-        Answer five concise questions.
-        <br />
-        Shape a skill you can refine, review and take with you.
+        Answer five questions to build a skill you can edit, test and export.
       </p>
       <form
         onSubmit={(e) => {

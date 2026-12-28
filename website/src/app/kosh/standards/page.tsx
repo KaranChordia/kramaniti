@@ -19,11 +19,9 @@ export default async function StandardsPage() {
       <JsonLd data={koshPageJsonLd("Resource standards", "/kosh/standards/", "How Kosh resources describe scope, examples, versions and human review.")} />
       <header className={styles.pageHeader}>
         <p className={styles.eyebrow}>The editorial standard</p>
-        <h1>Know what you are starting with.</h1>
+        <h1>How we review templates</h1>
         <p>
-          Every Kosh resource should help you understand its purpose, use it
-          with appropriate context and recognise where human judgement is
-          required.
+          Check the scope, examples and limits before you use a template.
         </p>
       </header>
       <article className={styles.prose}>

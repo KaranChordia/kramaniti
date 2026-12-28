@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" fill="none" stroke="#C9A84C">
+<defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".8" fill="#C9A84C" stroke="none"/></pattern>
+<linearGradient id="sheet" x2="1" y2="1"><stop stop-color="#C9A84C" stop-opacity=".32"/><stop offset="1" stop-color="#C9A84C" stop-opacity=".02"/></linearGradient>
+<path id="page" d="M129 70 Q120 65 131 60 L251 17 Q260 14 268 19 L334 54 Q345 60 332 65 L212 109 Q203 112 194 107 Z" fill="url(#sheet)"/>
+<path id="star" d="M0-12Q1 0 10 0Q1 1 0 12Q-1 1-10 0Q-1 0 0-12" fill="#C9A84C"/>
+</defs>
+<rect x="26" y="15" width="380" height="170" fill="url(#dots)" opacity=".3" stroke="none"/>
+<g transform="rotate(-16 225 100)"><ellipse cx="225" cy="100" rx="193" ry="58" opacity=".42"/><ellipse cx="225" cy="100" rx="169" ry="47" opacity=".35" stroke-dasharray="3 6"/><circle cx="32" cy="100" r="3" fill="#C9A84C"/><circle cx="418" cy="100" r="3" fill="#C9A84C"/></g>
+<use href="#page" y="72" opacity=".48"/><use href="#page" y="48" opacity=".65"/><use href="#page" y="24" opacity=".8"/><use href="#page"/>
+<path d="M164 64l51-18m-39 25 95-34m-83 41 95-34m-82 41 65-23" stroke-width="2" stroke-linecap="round"/>
+<use href="#star" x="100" y="52"/><use href="#star" x="357" y="127"/><use href="#star" transform="translate(374 113) scale(.48)"/>
+</svg>

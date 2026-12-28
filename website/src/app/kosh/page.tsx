@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { koshLandingJsonLd } from "@/lib/kosh/jsonLd";
 import { LibraryLanding } from "./LibraryLanding";
-import { parseLibrarySort } from "@/lib/library/libraryData";
+
 import { KOSH_URL, OG_BASE } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -13,19 +13,11 @@ export const metadata: Metadata = {
     "Practical templates and guides for research, workflows and accountable AI, with examples and setup guidance.",
 };
 
-export default async function LibraryPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string; sort?: string }>;
-}) {
-  const { q, sort } = await searchParams;
+export default function LibraryPage() {
   return (
     <>
       <JsonLd data={koshLandingJsonLd()} />
-    <LibraryLanding
-      initialQuery={typeof q === "string" ? q.slice(0, 200) : ""}
-      initialSort={parseLibrarySort(sort)}
-    />
+      <LibraryLanding />
     </>
   );
 }

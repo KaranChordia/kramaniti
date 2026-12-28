@@ -13,9 +13,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { StudioMemory } from "./session";
 import type { DiscoveryTurn } from "@/lib/kosh/discovery";
-import { KOSH_URL, SITE_URL } from "@/lib/seo";
+import { KOSH_URL } from "@/lib/seo";
 import { koshHrefForHost, koshRoutePath } from "@/lib/kosh/href";
-import { KoshCommand } from "./KoshCommand";
+import { Bookmark } from "lucide-react";
+import { libraryItems } from "@/lib/library/libraryData";
 import { KoshDock } from "./KoshDock";
 import { KoshHostContext, useKoshHref } from "./useKoshHref";
 import styles from "./world.module.css";
@@ -83,12 +84,16 @@ export function KoshWorld({
     href: hrefFor("/#catalogue"),
     scroll: 0,
   });
-  const [commandOpen, setCommandOpen] = useState(false);
+  const template = libraryItems.some(
+    (item) => item.id === koshRoutePath(pathname).split("/")[1],
+  );
   const returning = useRef(false);
   const memory = useRef<Record<string, StudioMemory>>({});
   const guide = useRef<DiscoveryTurn[]>([]);
   const readGuide = useCallback(() => guide.current, []);
-  const writeGuide = useCallback((turns: DiscoveryTurn[]) => { guide.current = turns; }, []);
+  const writeGuide = useCallback((turns: DiscoveryTurn[]) => {
+    guide.current = turns;
+  }, []);
   useEffect(() => {
     const warnBeforeLeaving = (event: BeforeUnloadEvent) => {
       if (Object.values(memory.current).some((session) => session.draft)) {
@@ -137,15 +142,6 @@ export function KoshWorld({
       document.removeEventListener("click", guardLeavingKosh, true);
     };
   }, []);
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      if (!(event.metaKey || event.ctrlKey) || event.key.toLowerCase() !== "k") return;
-      event.preventDefault();
-      setCommandOpen(true);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [commandOpen]);
   const readStudio = useCallback((key: string) => memory.current[key], []);
   const writeStudio = useCallback((key: string, value: StudioMemory) => {
     memory.current[key] = value;
@@ -170,77 +166,78 @@ export function KoshWorld({
         scroll: window.scrollY,
       });
   }
-  const closeCommand = useCallback(() => setCommandOpen(false), []);
+
   return (
     <KoshHostContext.Provider value={host}>
-    <Journey.Provider
-      value={{
-        discovery,
-        requestReturn,
-        restoreExplore,
-        readStudio,
-        writeStudio,
-        readGuide,
-        writeGuide,
-        remember,
-      }}
-    >
-      <div
-        className={styles.world}
-        data-kosh-world=""
-        onClickCapture={(event) => {
-          const link = (event.target as Element).closest("a");
-          if (!event.defaultPrevented && link) remember();
+      <Journey.Provider
+        value={{
+          discovery,
+          requestReturn,
+          restoreExplore,
+          readStudio,
+          writeStudio,
+          readGuide,
+          writeGuide,
+          remember,
         }}
       >
-        <a
-          className={styles.skipLink}
-          href="#kosh-content"
-          onClick={(event) => {
-            event.preventDefault();
-            document.getElementById("kosh-content")?.focus();
+        <div
+          className={styles.world}
+          data-kosh-world=""
+          onClickCapture={(event) => {
+            const link = (event.target as Element).closest("a");
+            if (!event.defaultPrevented && link) remember();
           }}
         >
-          Skip to content
-        </a>
-        <header className={styles.topbar}>
-          <Link className={styles.brand} href={hrefFor("/")}>
-            <Image
-              src="/assets/brand/kramaniti-kosh-mark.png"
-              width={32}
-              height={32}
-              alt=""
-            />
-            <span>
-              Kramaniti <b>Kosh</b>
-            </span>
-          </Link>
-          <div className={styles.topbarActions}>
-            <button
-              type="button"
-              className={styles.topSearch}
-              onClick={() => setCommandOpen(true)}
-            >
-              Search
-              <kbd>⌘K</kbd>
-            </button>
-            <Link href={SITE_URL} className={styles.home}>
-              Kramaniti
+          <a
+            className={styles.skipLink}
+            href="#kosh-content"
+            onClick={(event) => {
+              event.preventDefault();
+              document.getElementById("kosh-content")?.focus();
+            }}
+          >
+            Skip to content
+          </a>
+          <header className={styles.topbar}>
+            <Link className={styles.brand} href={hrefFor("/")}>
+              <Image
+                src="/assets/brand/kramaniti-kosh-mark.png"
+                width={48}
+                height={48}
+                alt=""
+              />
+              <span>
+                Kramaniti <b>Kosh</b>
+              </span>
             </Link>
+            <div className={styles.topbarActions}>
+              <button
+                type="button"
+                className={styles.topSearch}
+                onClick={() => window.dispatchEvent(new Event("kosh-search"))}
+              >
+                Search
+                <kbd>⌘K</kbd>
+              </button>
+              <Link href={hrefFor("/workspace/")} className={styles.home}>
+                <Bookmark size={16} /> My Kosh
+              </Link>
+            </div>
+          </header>
+          <div
+            id="kosh-content"
+            tabIndex={-1}
+            key={pathname}
+            className={styles.scene}
+          >
+            {children}
           </div>
-        </header>
-        <div
-          id="kosh-content"
-          tabIndex={-1}
-          key={pathname}
-          className={styles.scene}
-        >
-          {children}
+          {!template && (
+            <KoshDock key={"dock" + pathname} pathname={pathname} />
+          )}
         </div>
-        <KoshDock pathname={pathname} onSearch={() => setCommandOpen(true)} />
-        {commandOpen ? <KoshCommand open onClose={closeCommand} /> : null}
-      </div>
-    </Journey.Provider>
+      </Journey.Provider>
     </KoshHostContext.Provider>
   );
 }
