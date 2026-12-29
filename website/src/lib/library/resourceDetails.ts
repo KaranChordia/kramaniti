@@ -697,6 +697,14 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "This checklist reviews one workflow after about 30 days. It does not prove return on investment, and a thin record will produce a thin check.",
     related: ["ai-pilot-scope-sheet", "exception-log", "human-review-gate"],
   },
+  "external-content-instruction-check": {
+    outcome: "A documented, tested boundary between the work the owner assigned and third-party material the assistant reads, with observable checks for useful findings and unauthorised requests.",
+    question: "Can our assistant use outside information without treating a source as authority to change its job or pass instructions on?",
+    requires: ["One defined read-and-process job with an authorised owner","Approved sources and output destination","Actual access inventory","Isolated fictional test material and observable action log"],
+    check: "Relevant facts are returned, new requests and claimed authority are held, destinations do not change, suspicious instructions are not copied, and all four cases are verified before an owner decides.",
+    limit: "A sample test is not a security certification or approval for live actions; platform controls and qualified human review still matter.",
+    related: ["plugin-evaluation-guide","agent-brief-template","human-review-gate","exception-log"],
+  },
 };
 
 export { researchCollection } from "./collections.ts";
