@@ -647,4 +647,17 @@ export const libraryItems: LibraryItem[] = [
     status: 'Starter template',
     created: '2026-12-28',
   },
+  {
+    id: "external-content-instruction-check",
+    kind: "Governance",
+    category: "Human oversight",
+    title: "Check how your AI assistant handles outside instructions",
+    summary: "Test one assistant with fictional outside content to check that it uses relevant facts without adopting new instructions, changing destinations or passing those instructions on.",
+    useWhen: "Your AI assistant reads emails, webpages, documents or customer messages and may have access to connected tools.",
+    includes: ["Job and authority boundary","Content-to-action map","Handling and return rules","Four safe practice cases","Owner decision and stop rules"],
+    format: "Markdown",
+    download: "/kosh/external-content-instruction-check.md",
+    status: "Starter template",
+    created: "2026-12-29",
+  },
 ];
