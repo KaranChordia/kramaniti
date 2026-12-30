@@ -705,6 +705,24 @@ export const resourceDetails: Record<string, ResourceDetail> = {
     limit: "A sample test is not a security certification or approval for live actions; platform controls and qualified human review still matter.",
     related: ["plugin-evaluation-guide","agent-brief-template","human-review-gate","exception-log"],
   },
+  "ai-visual-origin-review": {
+    outcome: "A reviewed list of exact visual assets for one campaign, with origin, changes, permission, factual context and named release approval recorded.",
+    question: "What will the audience think is real, what did the AI change, and who can confirm this exact visual is cleared for its intended use?",
+    requires: [
+      "One campaign and intended channels",
+      "Original assets and approved references where available",
+      "Creation, editing and permission records",
+      "Named factual, rights and release reviewers"
+    ],
+    check: "Each retained asset has a known or explicitly recorded origin, factual checks, permission and disclosure reviewed; unresolved or misleading versions stay out of the approved list.",
+    limit: "A provenance signal cannot establish truth, authorship or rights. This sheet does not certify a detector, decide legal obligations or publish an asset.",
+    related: [
+      "content-from-real-work-plan",
+      "source-checking-skill",
+      "human-review-gate",
+      "plugin-evaluation-guide"
+    ]
+  },
 };
 
 export { researchCollection } from "./collections.ts";
