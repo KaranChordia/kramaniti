@@ -660,4 +660,23 @@ export const libraryItems: LibraryItem[] = [
     status: "Starter template",
     created: "2026-12-29",
   },
+  {
+    id: "ai-visual-origin-review",
+    kind: "Skill",
+    category: "Client work",
+    title: "Check AI-made visuals before you publish them",
+    summary: "Keep a record of where each visual came from, what AI changed, whether it represents the real thing accurately, and who approved the exact version for use.",
+    useWhen: "Your team uses AI-assisted images or videos in client, product or social content and needs to check origins, accuracy and permission before release.",
+    includes: [
+      "Asset and origin register",
+      "Provenance result record",
+      "Audience and accuracy review",
+      "Permission and disclosure check",
+      "Final version approval"
+    ],
+    format: "Markdown",
+    download: "/kosh/ai-visual-origin-review.md",
+    status: "Starter template",
+    created: "2026-12-30"
+  },
 ];
