@@ -679,4 +679,23 @@ export const libraryItems: LibraryItem[] = [
     status: "Starter template",
     created: "2026-12-30"
   },
+  {
+    "id": "ai-workflow-spend-boundary",
+    "kind": "Governance",
+    "category": "Tools & connections",
+    "title": "Set a spending limit for one AI workflow",
+    "summary": "Agree how much one AI job may consume, reserve enough for each next action, account for failures and uncertain charges, and stop before exceeding an approved budget.",
+    "useWhen": "Your AI workflow uses multiple model calls, tools, retries or shared usage allowances, and you need a cost boundary before the next action starts.",
+    "includes": [
+      "Fixed and incremental cost map",
+      "Job and period budget",
+      "Pre-action reservation check",
+      "Run and settlement ledger",
+      "Owner decision and fallback"
+    ],
+    "format": "Markdown",
+    "download": "/kosh/ai-workflow-spend-boundary.md",
+    "status": "Starter template",
+    "created": "2026-12-31"
+  },
 ];
