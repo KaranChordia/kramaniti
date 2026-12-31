@@ -723,6 +723,24 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "plugin-evaluation-guide"
     ]
   },
+  "ai-workflow-spend-boundary": {
+    "outcome": "A one-job spending boundary with separately recorded fixed costs, incremental usage, pending charges, permitted next actions and a named owner decision.",
+    "question": "Can the team tell whether another AI action is worth doing and within budget before it starts?",
+    "requires": [
+      "One defined job with a useful result",
+      "Approved usage records and current cost evidence",
+      "Named workflow owner and spending approver",
+      "Safe sample jobs and known fallback"
+    ],
+    "check": "Job and period ceilings are explicit, costs and reservations reconcile, over-budget actions are held before dispatch, timeouts remain pending, and accepted unique results define the cost measure.",
+    "limit": "The worksheet is not an installed spending controller, an invoice, or authorisation to buy credits. Provider limits and actual usage must be verified separately.",
+    "related": [
+      "ai-tool-subscription-audit",
+      "ai-pilot-scope-sheet",
+      "recurring-ai-run-check",
+      "thirty-day-workflow-check"
+    ]
+  },
 };
 
 export { researchCollection } from "./collections.ts";
