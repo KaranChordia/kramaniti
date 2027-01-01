@@ -741,6 +741,19 @@ export const resourceDetails: Record<string, ResourceDetail> = {
       "thirty-day-workflow-check"
     ]
   },
+  "ai-narration-review": {
+    outcome: "A version-specific listening review of one AI-narrated or dubbed asset, with meaning, term pronunciation, captions, voice permission, corrections and release decision recorded.",
+    question: "Does the listener hear the intended meaning, in the intended language, using an authorised voice and the exact reviewed export?",
+    requires: [
+      "One approved script or timed transcript and target-language audience",
+      "A fluent listener and required subject reviewer",
+      "Approved voice and pronunciation references",
+      "Actual audio/video render, captions and named release owner"
+    ],
+    check: "Every intended segment is accounted for and listened to; names, facts, conditions and pronunciation pass; permission, caption agreement and final version are checked; missing or failed checks stay held.",
+    limit: "A worksheet cannot certify language accuracy, voice rights, tool compatibility or pronunciation. No installed controls, generation, or automatic publication.",
+    related: ["local-language-reply-check", "source-checking-skill", "ai-visual-origin-review", "human-review-gate", "exception-log"]
+  },
 };
 
 export { researchCollection } from "./collections.ts";

@@ -698,4 +698,23 @@ export const libraryItems: LibraryItem[] = [
     "status": "Starter template",
     "created": "2026-12-31"
   },
+  {
+    id: "ai-narration-review",
+    kind: "Skill",
+    category: "Client work",
+    title: "Check AI narration and dubbing before you publish",
+    summary: "Review what listeners actually hear against an approved script, confirm local and specialist terms, check the exact final audio and captions, and hold any errors or unresolved permissions.",
+    useWhen: "Your team makes AI-narrated or dubbed videos, tutorials or announcements and needs to protect meaning, pronunciation and voice authenticity before release.",
+    includes: [
+      "Source script and audience",
+      "Voice permission record",
+      "Pronunciation and meaning register",
+      "Timed listening and correction log",
+      "Final export approval"
+    ],
+    format: "Markdown",
+    download: "/kosh/ai-narration-review.md",
+    status: "Starter template",
+    created: "2027-01-01"
+  },
 ];
